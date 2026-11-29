@@ -305,7 +305,10 @@ $$
 **读取器很差时**。由方差公式，预测驱动估计比只用金标更准，当且仅当 $\operatorname{Var}(T)/N+\operatorname{Var}(Z-T)/n<\operatorname{Var}(Z)/n$。反例：$Z\sim\mathrm{Bern}(0.5)$，读取器总答反，$T=1-Z$。只用金标方差是 $1/(4n)$；$N$ 再大，$\hat\theta$ 的方差也有 $\operatorname{Var}(2Z-1)/n=1/n$，大四倍。补救是给读数项配一个系数（Angelopoulos、Duchi 与 Zrnic 2023 的 PPI++）：
 
 $$
-\hat\theta_\lambda=\frac1n\sum_{i=1}^nZ_i+\lambda\Big(\frac1N\sum_{j=1}^NT'_j-\frac1n\sum_{i=1}^nT_i\Big).
+\begin{aligned}
+\hat\theta_\lambda={}&\frac1n\sum_{i=1}^nZ_i\\
+&+\lambda\Big(\frac1N\sum_{j=1}^NT'_j-\frac1n\sum_{i=1}^nT_i\Big).
+\end{aligned}
 $$
 
 **怎么读**：$\lambda$ 事先固定时它仍无偏；$\lambda=0$ 就是只用金标，$\lambda=1$ 就是命题 47.5。照同样的方法算方差再求最小，得 $\lambda^*=\frac{N}{N+n}\cdot\frac{\operatorname{Cov}(Z,T)}{\operatorname{Var}(T)}$。上面的例子里 $\lambda^*\approx0.78$，标准差降到约 0.0163，约合 600 个金标；总答反的读取器 $\lambda^*\approx-0.99$，读数反而几乎全用上了。$\lambda$ 从同一批数据估计时，保证要按 PPI++ 原文的条件陈述。

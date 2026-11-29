@@ -284,7 +284,10 @@ $$
 **为什么分组是对的**：将来要判的是新订单、新描述，独立同分布只在组的层次上成立。算区间时也要把组当作独立单位，但先要定下**估计什么**。若每组同等重要（比如改写只是人为扩充，一组就是一个原始描述），就把每组的平均代价当作一个观测、用组数作 $m$。若每一笔申请同等重要而各组大小不同，要估计的是逐行的平均代价
 
 $$
-\hat\mu=\frac{\sum_gT_g}{\sum_gn_g},\qquad\widehat{\mathrm{se}}\approx\frac{\sqrt{\sum_g\big(T_g-\hat\mu\,n_g\big)^2}}{\sum_gn_g} .
+\begin{aligned}
+\hat\mu&=\frac{\sum_gT_g}{\sum_gn_g},\\
+\widehat{\mathrm{se}}&\approx\frac{\sqrt{\sum_g\big(T_g-\hat\mu\,n_g\big)^2}}{\sum_gn_g} .
+\end{aligned}
 $$
 
 **怎么读**：$T_g$、$n_g$ 是第 $g$ 组的总代价和行数；标准误按组求和，组内的相关就不会被当成独立信息（也可以用组级重采样：每次有放回地抽整组）。两种目标不能混用：A 组 100 行全错、B 组 1 行全对时，组平均是 0.5，逐行平均是 $100/101\approx0.990$。
