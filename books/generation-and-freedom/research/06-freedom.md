@@ -42,6 +42,7 @@
 - 原书转录：[英文全文](https://dokumen.pub/freedoms-right-the-social-foundations-of-democratic-life-pilot-project-ebook-available-to-selected-us-libraries-only-9780231530859.html)。
 - 支持：自由的实现需要能够相互支持的社会实践；规范重构检查制度自身承诺与现实运行之间的距离。
 - 使用：第31章共同自由。原书明确以现代自由民主社会为主要范围；本部不将其经验对象扩展为所有文化的同一历史。
+- 版本衔接：2.2版将本书与〔VI-32〕的2026年回应对读，区分社会自由的目标与其在劳动领域的证成路线。
 
 ### 〔VI-06〕G. W. F. Hegel，1807，*Phenomenology of Spirit*
 
@@ -258,3 +259,97 @@
 | 32 | 自由与技术多样性、价值捕获 | 自由方向转为有条件机制；指标也可改变评价者，共同标准须向其遗漏的生活保持可修订性 |
 
 本轮保留核心定义，改变其证明负担。能力、地位、目的内生及公共修订都已有重要理论；新的综合要靠它们如何共同解释一段自由关系而成立。正文以可接续的能力、可辨认的委托与可回应的共同规则展开这项工作，接受具体反例，而不以对前人缺点的罗列宣布已经完成超越。
+
+## 2.2版增补：社会自由、劳动与生活形式
+
+本轮把思想传统的承继落实为不同的证明任务。制度能够支持自由，不等于它因为存在便具有约束力；参与制定规则，也不单独保证规则正当。劳动民主、基本保障、照护与能力接续需要各自的理由，并在同一生活过程中接受检验。以下新增文献统一编号，第35、37章及其他相关章节可跨部引用。
+
+### 〔VI-30〕G. W. F. Hegel，1821，*Elements of the Philosophy of Right*，§§243—245
+
+- 原文：[§243](https://grundlinien.de/en/243/)、[§244](https://grundlinien.de/en/244/)、[§245](https://grundlinien.de/en/245/)。与〔VI-12〕为同一著作的不同部分。
+- 实际读取：三个网页顶部的正文段落，重点§245；页面下方的讲课记录和现代评论未混作出版正文。
+- 使用：第35章对照财富积累、贫困与劳动中介的生活维持。这里的“自己的劳动”不直接等同工资就业，亦不据此断言黑格尔否定全部现代福利安排。基本地位与被雇用分离，是本书进一步作出的规范选择。
+
+### 〔VI-31〕Karl Marx，1894，*Capital*，第三卷第48章第三节末
+
+- 原文：[“The Trinity Formula”](https://www.marxists.org/archive/marx/works/1894-c3/ch48.htm)。
+- 实际读取：第三节关于生产关系再生产、剩余劳动、必要生产的共同调节、能力发展与缩短工作日的段落。
+- 使用：第35章区分必要活动中的共同控制与以活动本身为目的的发展。无偿照护不因无工资便属于自由王国；必要劳动的分担及保障安排由本书继续论证。
+
+### 〔VI-32〕Axel Honneth，2026，“Rejoinder to my Critics (The Working Sovereign)”
+
+- 刊载：*Filosofia e questioni pubbliche – Philosophy and Public Issues*，1/2026：43—56。[正式原文](https://www.fqpjournal.com/Article/Archive/index_html?ida=67&idi=-1&idn=6&idu=-1)；[DOI](https://doi.org/10.17473/2240-7987-2026-1-5)。
+- 实际读取：第I—III节的相关论证，重点是对〔VI-05〕的回顾、适用范围限定及对三篇评论的答复。
+- 使用：第31、32章。所讨论的 *The Working Sovereign* 英文版为2024年；2026年新材料是回应与同期评论。
+
+### 〔VI-33〕Jean-Philippe Deranty，2026，“How To Critique Work Objectively? Evaluating Axel Honneth’s historical-normative approach in The Working Sovereign”
+
+- 刊载：*Filosofia e questioni pubbliche – Philosophy and Public Issues*，1/2026：9—22。[正式原文](https://www.fqpjournal.com/Article/Archive/index_html?ida=64&idi=-1&idn=6&idu=-1)；[DOI](https://doi.org/10.17473/2240-7987-2026-1-2)。
+- 实际读取：导论、第I节及第IV—V节的相关段落，重点核查对工具性证成及“客观”批判的讨论；未把文章提及的 *The Case for Work* 当作已通读的独立来源。
+- 使用：第31章检验劳动中的直接损害是否需要先转换为公民参与受损，具体构造与规范论证由本书承担。
+
+### 〔VI-34〕Timo Jütten，2026，“Why Workplace Democracy?”
+
+- 刊载：*Filosofia e questioni pubbliche – Philosophy and Public Issues*，1/2026：23—34。[正式原文](https://www.fqpjournal.com/Article/Archive/index_html?ida=65&idi=-1&idn=6&idu=-1)；[DOI](https://doi.org/10.17473/2240-7987-2026-1-3)。
+- 实际读取：第I节、第II节及第III节关于社会不透明性、功能分化、制度未确定性和劳动质量的相关论证。
+- 使用：第31章检查民主参与论证的经验前提，第37章讨论竞争条件。正文的合作社、行业训练及后来者构造并非本文的实证发现；不把合作事实本身当作平等规范的充分证明。
+
+### 〔VI-35〕Nicholas H. Smith，2026，“Which Norm is Sovereign?”
+
+- 刊载：*Filosofia e questioni pubbliche – Philosophy and Public Issues*，1/2026：35—42。[正式原文](https://www.fqpjournal.com/Article/Archive/index_html?ida=66&idi=-1&idn=6&idu=-1)；[DOI](https://doi.org/10.17473/2240-7987-2026-1-4)。
+- 实际读取：正文关于三种批判范式、社会自由与公民地位的讨论。网页版权模板出现2025，但正式建议引文与卷期均为2026，本稿采用正式引文年份。
+- 使用：第31章检验为何不能让自我发展和自主只通过民主参与取得价值；第35章据此展开活动支持，而非重复文章的全部解释。
+
+### 〔VI-36〕Nancy Fraser、Axel Honneth，2003，*Redistribution or Recognition? A Political-Philosophical Exchange*
+
+- 版本：Verso；Joel Golb、James Ingram、Christiane Wilke英译。[2003年版本记录](https://books.google.com/books/about/Redistribution_Or_Recognition.html?id=wYUOccBhYmoC)；[出版社后出平装书目](https://www.versobooks.com/en-ca/products/1885-redistribution-or-recognition)；[原文转录镜像](https://pdfcoffee.com/nancy-fraser-axel-honneth-redistribution-or-recognition-a-political-philosophical-exchange-pages-1-197-pdf-pdf-free.html)。
+- 实际读取：双方合写的导论1—4页，核查对分歧及共同立场的概括；不宣称通读全书。参与平等及双重视角的展开继续依据〔VI-17〕。
+- 使用：第31章准确界定承认的规范一元论与视角二元论。两方都讨论物质制度，争论不能缩为金钱与赞美；本书继续区分规范评价与机制解释。
+
+### 〔VI-37〕Rahel Jaeggi，2015，“Towards an Immanent Critique of Forms of Life”
+
+- 刊载：*Raisons politiques* 57(1)：13—29。[DOI](https://doi.org/10.3917/rai.057.0013)；[作者上传原文](https://www.researchgate.net/publication/277620772_Towards_an_Immanent_Critique_of_Forms_of_Life)。上传日期为2017年，论文发表年份仍为2015。
+- 实际读取：导论；第3部分关于问题的规范性质、既给定又被解释的段落；第4部分及结论关于学习、经验阻塞和实验性多元论的相关内容。
+- 使用：第32章由兑现旧承诺推进到规范与实践共同改变；职业训练入口与控制技术的构造是本书的检验，不把作者的学习概念简化为适应效率。
+
+### 〔VI-38〕Theodor W. Adorno，1966；E. B. Ashton英译1973，*Negative Dialectics*
+
+- 原文：[英文PDF](https://platypus1917.org/wp-content/uploads/adorno_negativedialectics.pdf)，所读电子版为Routledge 2004年版。
+- 实际读取：导论印刷4—6页“Dialectics Not a Standpoint”及相邻段落，17—18页关于受苦经验与表达的段落；没有把这一选读声称为全书的完整重构。
+- 使用：第29章的分类遗漏与第32章的理论自检。夜校资助案例、对可修订分类及自由指标的要求属于本书推演，不将阿多诺的非同一性等同于拒绝全部概念或量化。
+
+### 〔VI-39〕Hannah Arendt，1958，*The Human Condition*
+
+- 原文：[第二版扫描PDF](https://pensarelespaciopublico.wordpress.com/wp-content/uploads/2012/02/arendt-hanna-the-human-condition.pdf)，University of Chicago Press，1998；另附Margaret Canovan导论，正文不将导论作者的概括混作阿伦特原话。
+- 实际读取：序言印刷4—5页；第一章§1关于劳动、工作和行动的开头段落；第二章§5关于社会与政治界限的相关段落。
+- 使用：第35章区分非就业活动的不同意义。照护组织案例及对生活维持之政治意义的立场由本书提出；不把三种活动直接对应三类职业，也不把这一区分等同马克思的必然王国与自由王国。
+
+### 〔VI-40〕Rosalie Waelen、Jean-Philippe Deranty，2026，“Making AI Work: A Critical Theory of AI Production”
+
+- 刊载：*Constellations* 33(2)：285—296，2026年4月6日在线，6月卷期。[DOI](https://doi.org/10.1111/1467-8675.70053)；[机构出版记录](https://researchers.mq.edu.au/en/publications/making-ai-work-a-critical-theory-of-ai-production/)；[作者上传原文](https://www.researchgate.net/publication/403567215_Making_AI_Work_A_Critical_Theory_of_AI_Production)。
+- 实际读取：作者上传的首次在线版，重点第3.1.5、3.3.1—3.3.2、4.1和4.3节；该版内部页码1—12与正式285—296页不混用。
+- 使用：第31章及AI相关章节的生产链、承认与权力问题。它已包含资本关系和制度保护；本书进一步以具体收益权、争议能力及接续条件进行检验。
+
+### 〔VI-41〕William Chan，2026，“The boundary problem of democratising AI in the corporation”
+
+- 刊载：*Cambridge Forum on AI: Law and Governance* 2，e4：1—15，2026年5月20日在线。[正式原文](https://www.cambridge.org/core/journals/cambridge-forum-on-ai-law-and-governance/article/boundary-problem-of-democratising-ai-in-the-corporation/AC2088F9B5A5094AEA5BE5E15D768905)；[DOI](https://doi.org/10.1017/cfl.2026.10045)。
+- 实际读取：导论，第2节关于成员、非成员与不同参与范围，第3节及结论关于工作场所权力与外部公共约束。
+- 使用：第37章区分企业内部民主和外部受影响者的地位；不同事项应有怎样的资料、申诉和决定权限，是本书进一步提出的制度安排。
+
+### 〔VI-42〕Wouter Wiersma，2026，“Hegel, Autonomy, and Social Freedom”
+
+- 刊载：*Hegel Bulletin*，First View：1—25，2026年9月22日在线。[正式原文](https://www.cambridge.org/core/journals/hegel-bulletin/article/hegel-autonomy-and-social-freedom/580C8FCDE5195A4F31B264914176A3E0)；[DOI](https://doi.org/10.1017/hgl.2026.10102)。
+- 实际读取：导论关于必要条件与充分条件的限定，第四节结尾、第五节及其关于批判的分节，并核查注3对规范构成行动条件的说明。
+- 使用：第31章区分自由实践的构成、修订地位的保障和规范约束力的根据。此为对黑格尔的争论性解释；后来成员与仁慈专家是本书构造，不是论文的经验材料。
+
+### 本轮修订的具体推理
+
+| 章节 | 保留的论证 | 新增检验与本书立场 |
+| --- | --- | --- |
+| 29 | 能力转换与稳定地位相互支持 | 一般分类须允许具体经验进入；有资格要求检查分类，不等于每项特殊要求自动获胜 |
+| 31 | 承认、照护、非支配与平等回应 | 共同修订不单独产生正当性；民主参与的理由与劳动中的直接损害分别成立；基本地位不等待既有制度许可 |
+| 32 | 历史解释与规范辩护不相互代替 | 内在批判可以改变问题和规范；组织学习不得以封闭受影响者的经验来证明成功；综合概念保留无法被总量抹去的损失 |
+| 35 | 将就业承担的功能分开再连接 | 基本生活不随劳动购买资格取消；必要劳动应共同组织和分担；活动的价值不由是否有偿决定 |
+| 37 | 可执行责任、资源约束和修订资格 | 内部民主、竞争条件、外部地位与能力接续分层承担；相同当期表现仍须检查未来支持是否可维持 |
+
+这些比较不把思想史写成逐人补足缺点的单线进步。黑格尔的制度中介、马克思对生产关系的批判、承认理论对社会关系的评价，以及生活形式和非同一性对批判方法的限制，回答不同问题。本书将它们连接的根据，是具体的人怎样形成能力、承受负担、取得回应并改变生活条件；连接是否成立，仍由正文的理由、构造及后续经验判断承担。

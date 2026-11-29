@@ -148,7 +148,7 @@ Charles I. Jones, Christopher Tonetti. 2020. “Nonrivalry and the Economics of 
 
 核对数据可被多方使用、共享激励和产权比较的模型问题。用于第 33 章区分可复制知识与排他性控制。本书关于使用、权限、公共地位的分层比较并非该论文已经证明的制度结论；也未据其特定模型宣布一种数据产权适用于所有情境。
 
-## 2026年11月29日新增：与近期原作的实质对话
+## 2.1版新增：与近期原作的实质对话
 
 本轮新增六项作品，与第四部新增的两项不同作品合计八项；〔VII-27〕、〔VII-28〕在第四部亦有对应条目。筛选优先考虑能够改变问题设置和区分预测的研究，而非重复加入就业数字。正文只简述直接使用的论点，另行展开本书的构造和检验。
 
@@ -188,7 +188,47 @@ Amit Raphael Zoran. 2026. “More Than We Can Make: Generative AI, Artistic Form
 
 读取导言、第3—6节及结论，重点为制作、接受和文化三个层次及脱钩的限定。第三十五章作跨领域机制比较，不把艺术论说或作者的实践展示当训练因果证据。原作不把旧工艺当唯一有效路径；本稿也不以生产更多成果或保留更多手工步骤单独证明能力形成。
 
-## 本轮修订与可推翻的比较
+## 2.2版新增：判断责任、能力形成与招聘的竞争解释
+
+本轮把哲学论证、短时实验、持续现场研究与劳动市场观察并置。以下六项新增条目分别承担有限的证据责任；AI生产链及企业民主的两项2026年研究，统一列在〔VI-40；VI-41〕，第三十三、三十七章跨部引用。
+
+### VII-31　Noller：判断责任与不可算法化之间的争论
+
+Jörg Noller. 2026. *AI Maturity*. Cambridge Elements in Generative AI in Education。2026年11月10日在线；纸本预定12月17日。DOI 10.1017/9781009779951。[在线正文](https://www.cambridge.org/core/elements/ai-maturity/4AF2C6587175E622E9F818467EFC0949)。
+
+核查导论、有关认识自主与教育条件的论证，重点为第4节印刷页52—53关于问题生成、算法和责任的连接。第三十三章接受其对判断归属的追问，并区分保证成功的预定方案与一般有效程序。作者已讨论制度条件，不能把其观点写成仅要求个人自律。第七章的枚举构造和本书关于规范授权的反例属于本稿分析，不是原书已证明的结论。
+
+### VII-32　Wiles等：辅助能力与知识保留
+
+Emma Wiles, Lisa Krayer, Mohamed Abbadi, Urvi Awasthi, Ryan Kennedy, Pamela Mishkin, Daniel Sack, Francois Candelon. 2026. “Generative AI and the Temporary Upskilling of Knowledge Workers.” *Nature Human Behaviour*，10月26日。DOI 10.1038/s41562-026-02566-6。[正式论文](https://www.nature.com/articles/s41562-026-02566-6)；[作者稿](https://www.emmawiles.com/storage/reskill.pdf)。
+
+核查正式摘要、出版信息，以及作者稿的实验设计、样本流程和后测。正式摘要的487人与作者稿摘要的573人对应不同流程位置：后者开始实验，前者完成两项任务并进入主要分析；实验实施于2024年。第三十五章使用辅助表现改善与无辅助知识题未检出提升的区别，不把零结果当作证明没有任何学习，也不把短时研究扩展为职业生涯结论。
+
+### VII-33　Autor等：持续使用的效果随既有专业知识而异
+
+David Autor, Tanya Rodchenko, Josh Martin, Zanna Iscenko, Scott Strand, David Pearl, Melissa Ferere. 2026. “Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting.” NBER Working Paper 35720，9月。DOI 10.3386/w35720。[论文记录](https://www.nber.org/papers/w35720)；[作者10月7日研究说明](https://research.google/blog/does-better-work-always-mean-better-workers/)。
+
+核查官方摘要、论文元数据和作者说明中的随机分组、三个月观察及无辅助审校任务；全文访问受限，未独立复核全部估计。第三十五章据此保留资深者与初级者的差异。初级人员平均未改善并不表示每位初级人员都退步；任务表现、后续判断和长期职业形成也不是同一个结果。本文保留工作论文身份。
+
+### VII-34　Brosch等：进入任务范围的扩展
+
+Hanna Brosch, Christina Langer, Philipp Lergetporer, Sandra Mueller, Harald Pfeifer, Nele Tschöpe. 2026. “Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers.” 10月7日机构发布的工作论文；亦为IZA Discussion Paper 18999及CESifo Working Paper 13045。[机构记录](https://digitaleconomy.stanford.edu/publication/task-expansion-with-generative-aiexperimental-evidence-on-middle-skilled-early-career-workers/)；[所用全文](https://digitaleconomy.stanford.edu/app/uploads/2026/10/AI_Task_Expansion_07102026.pdf)。
+
+核查随机分配、任务范围、理解测验与限制。处理组可用AI和互联网，比较组原则上不能联网；论文也检查其他网站使用及执行偏差。第三十五章据此承认任务进入范围扩大，但不将结果写成AI相对于普通联网的纯增量。即时理解不代表长期保留，工作论文未建立整个职业培养周期的结果。
+
+### VII-35　Contractor、Reyes：学习收益与使用方式
+
+Zara Contractor, Germán Reyes. 2026. “Experimental Evidence on the Learning Impact of Generative AI.” IZA Discussion Paper 18792，7月。[机构记录](https://www.iza.org/publications/dp/18792/experimental-evidence-on-the-learning-impact-of-generative-ai)；[全文](https://docs.iza.org/dp18792.pdf)。
+
+核查设计与主要结果：本科生在受监考条件下学习陌生主题，AI访问随机分配，随后有即时和一周后的无辅助测验。第三十五章使用知识收益的正向证据，并将使用方式的事后分组与随机处理区别开。不能把善于采用解释性用法者的较好结果，直接当作随机规定这种用法必然产生同样效果的证明。
+
+### VII-36　Lambert、Schindler：远程工作与新人招聘
+
+Peter John Lambert, Yannick Schindler. 2026. “The Broken Ladder: AI, Remote Work, and Early-Career Hiring.” CEP Discussion Paper 2193，6月10日。[机构摘要与全文入口](https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12306)；[论文](https://cep.lse.ac.uk/pubs/download/dp2193.pdf)。
+
+核查官方摘要、主要比较和识别讨论。资料覆盖2017—2025年四国招聘及岗位发布；AI暴露与远程工作暴露共同进入估计后，前者系数明显减弱。第三十六章据此下调第一项预测的相对把握，分开招聘调整顺序与AI因果贡献，增记远程安排、带教和人数构成。该文为观察性工作论文，不能据此宣布未来没有AI替代。论文早于原预测，本轮记录的是新增核查，不改写成后来才发生的证据。
+
+## 2.1版修订与可推翻的比较
 
 第三十三章不再只比较能力是否扩散，而加入执行实例、控制来源、责任和公共地位的分离。第三十四章将人机组合的基线和任务边界变化补入替代模型；错误率随复核时间下降被明确保留为需检验的模型假设。第三十五章说明产出可以失去作为训练经历的可靠代理作用，却不因此证明实践必然消失。
 
