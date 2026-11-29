@@ -1,0 +1,1160 @@
+# 附录 C　文献表
+
+这份文献表汇总了全书各章"文献"小节里出现过的全部条目，去掉了重复，按第一作者的姓排序。每条末尾的括号列出引用它的章节，方便从一篇文献反查它在书里被用来讲什么；各章原处还有一句说明，告诉你这篇文献适合读哪一部分、在那一章里起什么作用。
+
+括号里的"0.4"指卷零的 0.4 节，"17"指第 17 章。同一本教材的不同版本、同一工作的会议版与期刊版分列为不同条目。卷期页码只在作者有把握时给出；不确定的细节宁可省略，引用前请以原文为准。
+
+这份表由脚本 `scripts/theory_appendices.py` 从各章自动生成；修改文献时请改各章，再重新生成。
+
+## A
+
+- Kjersti Aas, Martin Jullum, Anders Løland. Explaining Individual Predictions When Features Are Dependent: More Accurate Approximations to Shapley Values. *Artificial Intelligence*, 298, 2021.（36）
+- Alberto Abadie, Guido W. Imbens. Large Sample Properties of Matching Estimators for Average Treatment Effects. *Econometrica*, 74(1), 2006.（35）
+- Yasin Abbasi-Yadkori, Dávid Pál, Csaba Szepesvári. Improved Algorithms for Linear Stochastic Bandits. *NeurIPS*, 2011.（39）
+- Rui Abreu, Peter Zoeteweij, Arjan J. C. van Gemund. On the Accuracy of Spectrum-based Fault Localization. *TAICPART-MUTATION*, 2007.（32）
+- Alekh Agarwal, Daniel Hsu, Satyen Kale, John Langford, Lihong Li, Robert E. Schapire. Taming the Monster: A Fast and Simple Algorithm for Contextual Bandits. *ICML*, 2014.（39）
+- Sina Aghaei, Andrés Gómez, Phebe Vayanos. Strong Optimal Classification Trees. *Operations Research*, 2024（arXiv 2021）.（11）
+- Gaël Aglin, Siegfried Nijssen, Pierre Schaus. Learning Optimal Decision Trees Using Caching Branch-and-Bound Search. *AAAI*, 2020.（11）
+- Lakshya A. Agrawal, Shangyin Tan, Dilara Soylu 等. GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning. *ICLR*, 2026.（44）
+- Rajeev Agrawal. Sample Mean Based Index Policies with O(log n) Regret for the Multi-Armed Bandit Problem. *Advances in Applied Probability*, 1995.（39）
+- Rakesh Agrawal, Ramakrishnan Srikant. Fast Algorithms for Mining Association Rules. *Proceedings of VLDB*, 1994.（12）
+- Rakesh Agrawal, Tomasz Imieliński, Arun Swami. Mining Association Rules between Sets of Items in Large Databases. *Proceedings of ACM SIGMOD*, 1993.（12）
+- Shipra Agrawal, Navin Goyal. Analysis of Thompson Sampling for the Multi-armed Bandit Problem. *COLT*, 2012.（39）
+- Alan Agresti, Brent Coull. Approximate Is Better than "Exact" for Interval Estimation of Binomial Proportions. *The American Statistician*, 52(2), 1998.（0.3）
+- Ehud Aharoni, Saharon Rosset. Generalized α-Investing: Definitions, Optimality Results and Application to Public Databases. *Journal of the Royal Statistical Society, Series B*, 2014.（38）
+- Ulrich Aïvodji 等. Fairwashing: The Risk of Rationalization. *ICML*, 2019.（8、20）
+- Aws Albarghouthi, Sumit Gulwani, Zachary Kincaid. Recursive Program Synthesis. *CAV*, 2013.（29）
+- Zeyuan Allen-Zhu, Yuanzhi Li. Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning. *ICLR*, 2023.（19）
+- Eric Allender, Lisa Hellerstein, Paul McCabe, Toniann Pitassi, Michael Saks. Minimizing Disjunctive Normal Form Formulas and AC0 Circuits Given a Truth Table. *SIAM Journal on Computing*, 2008.（0.6）
+- Elizabeth Allman, Catherine Matias, John Rhodes. Identifiability of Parameters in Latent Structure Models with Many Observed Variables. *Annals of Statistics*, 37(6A), 2009.（16、47）
+- Rajeev Alur 等. Syntax-Guided Synthesis. *FMCAD*, 2013.（29）
+- David Alvarez-Melis, Tommi Jaakkola. On the Robustness of Interpretability Methods. ICML Workshop on Human Interpretability, 2018.（8）
+- Christophe Ambroise, Geoffrey McLachlan. Selection Bias in Gene Extraction on the Basis of Microarray Gene-Expression Data. *PNAS*, 99(10), 2002.（4、14）
+- Dario Amodei et al. Concrete Problems in AI Safety. arXiv:1606.06565, 2016.（45）
+- Robert Andrews, Joachim Diederich, Alan Tickle. Survey and Critique of Techniques for Extracting Rules from Trained Artificial Neural Networks. *Knowledge-Based Systems*, 8(6), 1995.（20）
+- Elaine Angelino, Nicholas Larus-Stone, Daniel Alabi, Margo Seltzer, Cynthia Rudin. Learning Certifiably Optimal Rule Lists for Categorical Data. *Journal of Machine Learning Research*, 18, 2018.（8）
+- Elaine Angelino, Nicholas Larus-Stone, Daniel Alabi, Margo Seltzer, Cynthia Rudin. Learning Certifiably Optimal Rule Lists. *Proceedings of KDD*, 2017；完整版 Learning Certifiably Optimal Rule Lists for Categorical Data. *Journal of Machine Learning Research*, 18, 2018.（12）
+- Anastasios Angelopoulos 等. Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control. arXiv:2110.01052, 2021.（7）
+- Anastasios Angelopoulos, Stephen Bates. A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification. arXiv:2107.07511, 2021.（7）
+- Anastasios Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, Tal Schuster. Conformal Risk Control. arXiv:2208.02814, 2022（*ICLR* 2024）.（7）
+- Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, Tijana Zrnic. Prediction-Powered Inference. *Science*, 2023.（47）
+- Anastasios N. Angelopoulos, Stephen Bates, Emmanuel J. Candès, Michael I. Jordan, Lihua Lei. Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control. arXiv:2110.01052, 2021.（38）
+- Dana Angluin. Learning Regular Sets from Queries and Counterexamples. *Information and Computation*, 75(2), 1987.（21、30）
+- Dana Angluin. Queries and Concept Learning. *Machine Learning*, 2(4), 1988.（21、29、46）
+- Dana Angluin, Philip Laird. Learning from Noisy Examples. *Machine Learning*, 2(4), 1988.（15）
+- Joshua D. Angrist, Guido W. Imbens, Donald B. Rubin. Identification of Causal Effects Using Instrumental Variables. *Journal of the American Statistical Association*, 91(434), 1996.（35）
+- Joshua D. Angrist, Jörn-Steffen Pischke. *Mostly Harmless Econometrics*. Princeton University Press, 2009.（35）
+- András Antos, Luc Devroye, László Györfi. Lower Bounds for Bayes Error Estimation. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 1999.（47）
+- Eric Arazo, Diego Ortego, Paul Albert, Noel O'Connor, Kevin McGuinness. Pseudo-Labeling and Confirmation Bias in Deep Semi-Supervised Learning. *IJCNN*, 2020.（17）
+- Martin Arjovsky, Léon Bottou, Ishaan Gulrajani, David Lopez-Paz. Invariant Risk Minimization. arXiv:1907.02893, 2019.（6）
+- Peter Armitage, C. K. McPherson, B. C. Rowe. Repeated Significance Tests on Accumulating Data. *Journal of the Royal Statistical Society, Series A*, 132(2), 1969.（37、40）
+- Sanjeev Arora, Boaz Barak. *Computational Complexity: A Modern Approach*. Cambridge University Press, 2009.（0.6）
+- Simran Arora, Avanika Narayan, Mayee Chen, Laurel Orr, Neel Guha, Kush Bhatia, Ines Chami, Frederic Sala, Christopher Ré. Ask Me Anything: A Simple Strategy for Prompting Language Models. *ICLR*, 2023.（17）
+- Susan Athey, Julie Tibshirani, Stefan Wager. Generalized Random Forests. *Annals of Statistics*, 47(2), 2019.（35）
+- Anthony C. Atkinson, Alexander N. Donev, Randall D. Tobias. *Optimum Experimental Designs, with SAS*. Oxford University Press, 2007.（37）
+- Jean-Yves Audibert, Rémi Munos, Csaba Szepesvári. Exploration–Exploitation Tradeoff Using Variance Estimates in Multi-Armed Bandits. *Theoretical Computer Science*, 410(19), 2009.（0.2）
+- Jean-Yves Audibert, Sébastien Bubeck, Rémi Munos. Best Arm Identification in Multi-Armed Bandits. *COLT*, 2010.（40、43）
+- Peter Auer, Nicolò Cesa-Bianchi, Paul Fischer. Finite-time Analysis of the Multiarmed Bandit Problem. *Machine Learning*, 47(2–3), 2002.（39）
+- Peter Auer, Nicolò Cesa-Bianchi, Yoav Freund, Robert E. Schapire. The Nonstochastic Multiarmed Bandit Problem. *SIAM Journal on Computing*, 32(1), 2002.（39）
+- Kazuoki Azuma. Weighted Sums of Certain Dependent Random Variables. *Tohoku Mathematical Journal*, 19(3), 1967.（0.2）
+## B
+
+- Jimmy Ba, Rich Caruana. Do Deep Nets Really Need to be Deep? *NIPS*, 2014.（19）
+- Stephen Bach, Bryan He, Alexander Ratner, Christopher Ré. Learning the Structure of Generative Models without Labeled Data. *ICML*, 2017.（17）
+- Stephen Bach, Matthias Broecheler, Bert Huang, Lise Getoor. Hinge-Loss Markov Random Fields and Probabilistic Soft Logic. *Journal of Machine Learning Research*, 18, 2017.（25）
+- Ashwinkumar Badanidiyuru, Robert Kleinberg, Aleksandrs Slivkins. Bandits with Knapsacks. *FOCS*, 2013（期刊版 *Journal of the ACM*, 2018）.（39）
+- Samy Badreddine, Artur d'Avila Garcez, Luciano Serafini, Michael Spranger. Logic Tensor Networks. *Artificial Intelligence*, 303, 2022.（25）
+- Christel Baier, Joost-Pieter Katoen. *Principles of Model Checking*. MIT Press, 2008.（30）
+- Maria-Florina Balcan, Alina Beygelzimer, John Langford. Agnostic Active Learning. *ICML*, 2006. A² 算法（期刊版发表于 *Journal of Computer and System Sciences*, 2009）。（21）
+- Alexander Balke, Judea Pearl. Counterfactual Probabilities: Computational Methods, Bounds and Applications. *UAI*, 1994.（34）
+- Alexander Balke, Judea Pearl. Probabilistic Evaluation of Counterfactual Queries. *AAAI*, 1994.（34）
+- Thomas Ball, Sriram Rajamani. Automatically Validating Temporal Safety Properties of Interfaces. *SPIN Workshop*, 2001.（30）
+- Matej Balog, Alexander Gaunt, Marc Brockschmidt, Sebastian Nowozin, Daniel Tarlow. DeepCoder: Learning to Write Programs. *ICLR*, 2017.（29）
+- Heejung Bang, James M. Robins. Doubly Robust Estimation in Missing Data and Causal Inference Models. *Biometrics*, 61(4), 2005.（35）
+- Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas, Ryan Tibshirani. The Limits of Distribution-Free Conditional Predictive Inference. *Information and Inference*, 10(2), 2021.（7）
+- Rina Foygel Barber, Emmanuel J. Candès. Controlling the False Discovery Rate via Knockoffs. *Annals of Statistics*, 43, 2015.（38）
+- Elias Bareinboim, Jin Tian, Judea Pearl. Recovering from Selection Bias in Causal and Statistical Inference. *AAAI*, 2014.（33）
+- Elias Bareinboim, Juan D. Correa, Duligur Ibeling, Thomas Icard. On Pearl's Hierarchy and the Foundations of Causal Inference. 收于 *Probabilistic and Causal Inference: The Works of Judea Pearl*, ACM Books, 2022.（33、34）
+- Peter Bartlett, Shahar Mendelson. Rademacher and Gaussian Complexities: Risk Bounds and Structural Results. *Journal of Machine Learning Research*, 3, 2002.（2）
+- Raef Bassily, Kobbi Nissim, Adam Smith, Thomas Steinke, Uri Stemmer, Jonathan Ullman. Algorithmic Stability for Adaptive Data Analysis. *STOC*, 2016.（5）
+- Osbert Bastani, Carolyn Kim, Hamsa Bastani. Interpreting Blackbox Models via Model Extraction. arXiv:1705.08504, 2017.（20）
+- Stephen Bates 等. Distribution-Free, Risk-Controlling Prediction Sets. *Journal of the ACM*, 68(6), 2021.（7）
+- Stephen Bates, Trevor Hastie, Robert Tibshirani. Cross-Validation: What Does It Estimate and How Well Does It Do It? *Journal of the American Statistical Association*, 2024.（4）
+- Roberto Battiti. Using Mutual Information for Selecting Features in Supervised Neural Net Learning. *IEEE Transactions on Neural Networks*, 5(4), 1994.（14）
+- Eric Baum, Kenneth Lang. Query Learning Can Work Poorly when a Human Oracle is Used. *IJCNN*, 1992.（21）
+- Thomas Bayes. An Essay towards Solving a Problem in the Doctrine of Chances. *Philosophical Transactions of the Royal Society of London*, 53, 1763.（0.1）
+- Sander Beckers, Joseph Y. Halpern. Abstracting Causal Models. *AAAI*, 2019.（36）
+- Sara Beery, Grant Van Horn, Pietro Perona. Recognition in Terra Incognita. *ECCV*, 2018.（6）
+- Mikhail Belkin, Daniel Hsu, Siyuan Ma, Soumik Mandal. Reconciling Modern Machine-Learning Practice and the Classical Bias–Variance Trade-off. *Proceedings of the National Academy of Sciences*, 116(32), 2019.（3）
+- Richard Bellman. *Dynamic Programming*. Princeton University Press, 1957.（0.5）
+- Nuel Belnap. A Useful Four-Valued Logic. In J. M. Dunn, G. Epstein (eds.), *Modern Uses of Multiple-Valued Logic*, Reidel, 1977.（0.7）
+- Shai Ben-David, John Blitzer, Koby Crammer, Alex Kulesza, Fernando Pereira, Jennifer Wortman Vaughan. A Theory of Learning from Different Domains. *Machine Learning*, 79, 2010.（6、46）
+- Clément Bénard, Gérard Biau, Sébastien Da Veiga, Erwan Scornet. Interpretable Random Forests via Rule Extraction. *AISTATS*, 2021.（20）
+- Clément Bénard, Gérard Biau, Sébastien Da Veiga, Erwan Scornet. SIRUS: Stable and Interpretable RUle Set for Classification. *Electronic Journal of Statistics*, 15(1), 2021.（20）
+- Emily Bender, Alexander Koller. Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data. *ACL*, 2020.（23）
+- Yoshua Bengio. From System 1 Deep Learning to System 2 Deep Learning. NeurIPS 2019 特邀报告.（23）
+- Yoshua Bengio, Yves Grandvalet. No Unbiased Estimator of the Variance of K-Fold Cross-Validation. *Journal of Machine Learning Research*, 5, 2004.（4）
+- Yoav Benjamini, Daniel Yekutieli. False Discovery Rate–Adjusted Multiple Confidence Intervals for Selected Parameters. *Journal of the American Statistical Association*, 100, 2005.（38）
+- Yoav Benjamini, Daniel Yekutieli. The Control of the False Discovery Rate in Multiple Testing under Dependency. *Annals of Statistics*, 29, 2001.（38）
+- Yoav Benjamini, Yosef Hochberg. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *Journal of the Royal Statistical Society, Series B*, 57, 1995.（38）
+- George Bennett. Probability Inequalities for the Sum of Independent Random Variables. *Journal of the American Statistical Association*, 57(297), 1962.（0.2）
+- James Bergstra, Rémi Bardenet, Yoshua Bengio, Balázs Kégl. Algorithms for Hyper-Parameter Optimization. *NeurIPS*, 2011.（42、44）
+- James Bergstra, Yoshua Bengio. Random Search for Hyper-Parameter Optimization. *Journal of Machine Learning Research*, 13, 2012.（0.5、42）
+- Joseph Berkson. Limitations of the Application of Fourfold Table Analysis to Hospital Data. *Biometrics Bulletin*, 2(3), 1946.（33）
+- Dimitris Bertsimas, Jack Dunn. Optimal Classification Trees. *Machine Learning*, 106(7), 2017.（11）
+- Dimitris Bertsimas, John Tsitsiklis. *Introduction to Linear Optimization*. Athena Scientific, 1997.（0.5）
+- Tarek Besold 等. Neural-Symbolic Learning and Reasoning: A Survey and Interpretation. arXiv:1711.03902, 2017.（23）
+- Christian Bessiere, Emmanuel Hebrard, Barry O'Sullivan. Minimising Decision Tree Size as Combinatorial Optimisation. *CP*, 2009.（11）
+- Nicola Beume, Boris Naujoks, Michael Emmerich. SMS-EMOA: Multiobjective Selection Based on Dominated Hypervolume. *European Journal of Operational Research*, 181(3), 2007.（42）
+- Lucas Beyer, Xiaohua Zhai, Amélie Royer, Larisa Markeeva, Rohan Anil, Alexander Kolesnikov. Knowledge Distillation: A Good Teacher Is Patient and Consistent. *CVPR*, 2022.（19）
+- Alina Beygelzimer, Sanjoy Dasgupta, John Langford. Importance Weighted Active Learning. *ICML*, 2009.（21、41）
+- Armin Biere, Marijn Heule, Hans van Maaren, Toby Walsh (eds.). *Handbook of Satisfiability*. IOS Press, 2009（2021 年第 2 版）.（0.7、11）
+- National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. *The Belmont Report*, 1979.（48）
+- Mauro Birattari, Thomas Stützle, Luis Paquete, Klaus Varrentrapp. A Racing Algorithm for Configuring Metaheuristics. *GECCO*, 2002.（40）
+- Christopher Bishop. *Pattern Recognition and Machine Learning*. Springer, 2006.（16）
+- Emily Black, Manish Raghavan, Solon Barocas. Model Multiplicity: Opportunities, Concerns, and Solutions. *ACM FAccT*, 2022.（13）
+- David Blackwell. Equivalent Comparisons of Experiments. *Annals of Mathematical Statistics*, 1953.（41）
+- Joseph Blitzstein, Jessica Hwang. *Introduction to Probability*, 2nd ed. CRC Press, 2019.（0.1）
+- Avrim Blum. Rank-$r$ Decision Trees Are a Subclass of $r$-Decision Lists. *Information Processing Letters*, 42(4), 1992.（9）
+- Avrim Blum, Adam Kalai, Hal Wasserman. Noise-Tolerant Learning, the Parity Problem, and the Statistical Query Model. *Journal of the ACM*, 50(4), 2003.（9）
+- Avrim Blum, Merrick Furst, Jeffrey Jackson, Michael Kearns, Yishay Mansour, Steven Rudich. Weakly Learning DNF and Characterizing Statistical Query Learning Using Fourier Analysis. *STOC*, 1994.（9）
+- Avrim Blum, Moritz Hardt. The Ladder: A Reliable Leaderboard for Machine Learning Competitions. *ICML*, 2015.（5、45、47）
+- Avrim Blum, Tom Mitchell. Combining Labeled and Unlabeled Data with Co-Training. *COLT*, 1998.（17）
+- Anselm Blumer, Andrzej Ehrenfeucht, David Haussler, Manfred K. Warmuth. Occam's Razor. *Information Processing Letters*, 24(6), 1987.（2、46）
+- Anselm Blumer, Andrzej Ehrenfeucht, David Haussler, Manfred Warmuth. Learnability and the Vapnik–Chervonenkis Dimension. *Journal of the ACM*, 36(4), 1989.（2）
+- Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams. *The Craft of Research*. University of Chicago Press（第 1 版 1995，后有多次修订）.（48）
+- Léon Bottou, Jonas Peters, Joaquin Quiñonero-Candela, Denis X. Charles, D. Max Chickering, Elon Portugaly, Dipankar Ray, Patrice Simard, Ed Snelson. Counterfactual Reasoning and Learning Systems: The Example of Computational Advertising. *Journal of Machine Learning Research*, 14, 2013.（35）
+- Léon Bottou, Olivier Bousquet. The Tradeoffs of Large Scale Learning. *Advances in Neural Information Processing Systems 20*（NIPS 2007）.（1、46）
+- Stéphane Boucheron, Gábor Lugosi, Pascal Massart. *Concentration Inequalities: A Nonasymptotic Theory of Independence*. Oxford University Press, 2013.（0.2、45）
+- Xavier Bouthillier 等. Accounting for Variance in Machine Learning Benchmarks. *MLSys*, 2021.（48）
+- G. E. P. Box, J. S. Hunter. The $2^{k-p}$ Fractional Factorial Designs. *Technometrics*, 3, 1961.（37）
+- George E. P. Box, J. Stuart Hunter, William G. Hunter. *Statistics for Experimenters: Design, Innovation, and Discovery*. Wiley, 第 2 版 2005.（37）
+- Stephen Boyd, Lieven Vandenberghe. *Convex Optimization*. Cambridge University Press, 2004.（0.5）
+- Pierre Boyeau 等. AutoEval Done Right: Using Synthetic Data for Model Evaluation. *ICML*, 2025.（47）
+- Leo Breiman. Bagging Predictors. *Machine Learning*, 24(2), 1996（文中记为 1996a）.（10）
+- Leo Breiman. Heuristics of Instability and Stabilization in Model Selection. *Annals of Statistics*, 24(6), 1996（文中记为 1996b）.（10）
+- Leo Breiman. Random Forests. *Machine Learning*, 45(1), 2001.（10、13）
+- Leo Breiman. Statistical Modeling: The Two Cultures. *Statistical Science*, 16(3), 2001.（13、46）
+- Leo Breiman, Jerome Friedman, Richard Olshen, Charles Stone. *Classification and Regression Trees*. Wadsworth, 1984.（3、4、10、11）
+- Leo Breiman, Nong Shang. Born Again Trees. Technical report, University of California, Berkeley, 1996.（10、20）
+- Robert L. Brennan. *Generalizability Theory*. Springer, 2001.（37）
+- J. Bretagnolle, C. Huber. Estimation des densités: risque minimax. *Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete*, 1979.（39）
+- Frank Bretz, Torsten Hothorn, Peter Westfall. *Multiple Comparisons Using R*. CRC Press, 2010.（38）
+- Frank Bretz, Willi Maurer, Werner Brannath, Martin Posch. A Graphical Approach to Sequentially Rejective Multiple Test Procedures. *Statistics in Medicine*, 28, 2009.（38）
+- Glenn Brier. Verification of Forecasts Expressed in Terms of Probability. *Monthly Weather Review*, 78(1), 1950.（7）
+- Andrei Broder. On the Resemblance and Containment of Documents. *Compression and Complexity of Sequences*, 1997.（0.8）
+- Irwin Bross. Misclassification in 2×2 Tables. *Biometrics*, 10(4), 1954.（15）
+- Lawrence Brown, T. Tony Cai, Anirban DasGupta. Interval Estimation for a Binomial Proportion. *Statistical Science*, 16(2), 2001.（0.1、0.3、4）
+- Tom B. Brown et al. Language Models are Few-Shot Learners. *NeurIPS*, 2020.（45）
+- Randal Bryant. Graph-Based Algorithms for Boolean Function Manipulation. *IEEE Transactions on Computers*, C-35(8), 1986.（25）
+- Sébastien Bubeck, Nicolò Cesa-Bianchi. Regret Analysis of Stochastic and Nonstochastic Multi-armed Bandit Problems. *Foundations and Trends in Machine Learning*, 5(1), 2012.（39）
+- Sébastien Bubeck, Rémi Munos, Gilles Stoltz. Pure Exploration in Multi-armed Bandits Problems. *ALT*, 2009.（39、40）
+- Cristian Buciluǎ, Rich Caruana, Alexandru Niculescu-Mizil. Model Compression. *KDD*, 2006.（19、20）
+- Apostolos N. Burnetas, Michael N. Katehakis. Optimal Adaptive Policies for Sequential Allocation Problems. *Advances in Applied Mathematics*, 1996.（39）
+- Tom Bylander, Dean Allemang, Michael Tanner, John Josephson. The Computational Complexity of Abduction. *Artificial Intelligence*, 49, 1991.（26）
+- Ted Byrt, Janet Bishop, John Carlin. Bias, Prevalence and Kappa. *Journal of Clinical Epidemiology*, 46(5), 1993.（15）
+## C
+
+- Donald Campbell, Donald Fiske. Convergent and Discriminant Validation by the Multitrait-Multimethod Matrix. *Psychological Bulletin*, 56(2), 1959.（15）
+- Donald T. Campbell. Assessing the Impact of Planned Social Change. *Evaluation and Program Planning*, 2(1), 1979.（45）
+- Emmanuel Candès, Yingying Fan, Lucas Janson, Jinchi Lv. Panning for Gold: "Model-X" Knockoffs for High Dimensional Controlled Variable Selection. *Journal of the Royal Statistical Society, Series B*, 80, 2018.（38）
+- E. C. Capen, R. V. Clapp, W. M. Campbell. Competitive Bidding in High-Risk Situations. *Journal of Petroleum Technology*, 1971.（45）
+- David Card, Alan B. Krueger. Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania. *American Economic Review*, 84(4), 1994.（35）
+- Nicholas Carlini 等. Extracting Training Data from Large Language Models. *USENIX Security Symposium*, 2021.（48）
+- Raymond Carroll, David Ruppert, Leonard Stefanski, Ciprian Crainiceanu. *Measurement Error in Nonlinear Models*, 2nd ed. Chapman & Hall/CRC, 2006.（15）
+- J. Lawrence Carter, Mark Wegman. Universal Classes of Hash Functions. *Journal of Computer and System Sciences*, 18(2), 1979.（0.8）
+- George Casella, Roger Berger. *Statistical Inference*, 2nd ed. Duxbury, 2002.（0.3、19）
+- Daniel Castro, Ian Walker, Ben Glocker. Causality Matters in Medical Imaging. *Nature Communications*, 11, 2020.（6）
+- Olivier Catoni. *PAC-Bayesian Supervised Classification: The Thermodynamics of Statistical Learning*. IMS Lecture Notes Monograph Series, 56, 2007.（3）
+- Gavin C. Cawley, Nicola L. C. Talbot. On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation. *Journal of Machine Learning Research*, 11, 2010.（4、42、45）
+- Gilles Celeux, Gérard Govaert. A Classification EM Algorithm for Clustering and Two Stochastic Versions. *Computational Statistics & Data Analysis*, 14(3), 1992.（26）
+- Vladimír Černý. Thermodynamical Approach to the Traveling Salesman Problem: An Efficient Simulation Algorithm. *Journal of Optimization Theory and Applications*, 45(1), 1985.（42）
+- Nicolò Cesa-Bianchi, Gábor Lugosi. *Prediction, Learning, and Games*. Cambridge University Press, 2006.（39）
+- Kathryn Chaloner, Isabella Verdinelli. Bayesian Experimental Design: A Review. *Statistical Science*, 10(3), 1995.（41）
+- T. C. Chamberlin. The Method of Multiple Working Hypotheses. *Science*, 15, 1890.（48）
+- Satish Chandra, Emina Torlak, Shaon Barman, Rastislav Bodik. Angelic Debugging. *ICSE*, 2011.（32）
+- Vira Chankong, Yacov Y. Haimes. *Multiobjective Decision Making: Theory and Methodology*. North-Holland, 1983.（42）
+- Olivier Chapelle, Bernhard Schölkopf, Alexander Zien (eds.). *Semi-Supervised Learning*. MIT Press, 2006.（17）
+- Olivier Chapelle, Lihong Li. An Empirical Evaluation of Thompson Sampling. *NeurIPS*, 2011.（39）
+- Kushal Chauhan, Rishabh Tiwari, Jan Freyberg, Pradeep Shenoy, Krishnamurthy Dvijotham. Interactive Concept Bottleneck Models. *AAAI*, 2023.（27）
+- Mark Chavira, Adnan Darwiche. On Probabilistic Inference by Weighted Model Counting. *Artificial Intelligence*, 172(6–7), 2008.（25）
+- Bei Chen et al. CodeT: Code Generation with Generated Tests. *ICLR*, 2023.（45）
+- Hugh Chen, Joseph Janizek, Scott Lundberg, Su-In Lee. True to the Model or True to the Data? arXiv, 2020.（36）
+- Lingjiao Chen, Matei Zaharia, James Zou. FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance. *Transactions on Machine Learning Research*, 2024（预印本 2023）.（39、44）
+- Lingjiao Chen, Matei Zaharia, James Zou. How is ChatGPT's Behavior Changing over Time? arXiv:2307.09009, 2023.（18、45）
+- Mark Chen 等. Evaluating Large Language Models Trained on Code. arXiv:2107.03374, 2021.（29）
+- Ching-An Cheng, Allen Nie, Adith Swaminathan. Trace is the Next AutoDiff: Generative Optimization with Rich Feedback, Execution Traces, and LLMs. *NeurIPS*, 2024.（44）
+- Herman Chernoff. A Measure of Asymptotic Efficiency for Tests of a Hypothesis Based on the Sum of Observations. *Annals of Mathematical Statistics*, 23(4), 1952.（0.2、2）
+- Victor Chernozhukov, Denis Chetverikov, Mert Demirer, Esther Duflo, Christian Hansen, Whitney Newey, James Robins. Double/Debiased Machine Learning for Treatment and Structural Parameters. *The Econometrics Journal*, 21(1), 2018.（35）
+- Silvia Chiappa. Path-Specific Counterfactual Fairness. *AAAI*, 2019.（34）
+- David Maxwell Chickering. Optimal Structure Identification with Greedy Search. *Journal of Machine Learning Research*, 3, 2002.（33）
+- Mia Chiquier, Utkarsh Mall, Carl Vondrick. Evolving Interpretable Visual Classifiers with Large Language Models. *ECCV*, 2024（arXiv:2404.09941）.（28）
+- Jang Hyun Cho, Bharath Hariharan. On the Efficacy of Knowledge Distillation. *ICCV*, 2019.（19）
+- Hana Chockler, Joseph Y. Halpern. Responsibility and Blame: A Structural-Model Approach. *Journal of Artificial Intelligence Research*, 22, 2004.（36）
+- C. K. Chow. An Optimum Character Recognition System Using Decision Functions. *IRE Transactions on Electronic Computers*, EC-6(4), 1957.（1）
+- C. K. Chow. On Optimum Recognition Error and Reject Tradeoff. *IEEE Transactions on Information Theory*, 16(1), 1970.（1、7）
+- Yuan Shih Chow, Herbert Robbins, David Siegmund. *Great Expectations: The Theory of Optimal Stopping*. Houghton Mifflin, 1971.（41）
+- Vašek Chvátal. A Greedy Heuristic for the Set-Covering Problem. *Mathematics of Operations Research*, 4(3), 1979.（0.6）
+- Domenic Cicchetti, Alvan Feinstein. High Agreement but Low Kappa: II. Resolving the Paradoxes. *Journal of Clinical Epidemiology*, 43(6), 1990.（15）
+- Peter Clark, Robin Boswell. Rule Induction with CN2: Some Recent Improvements. *EWSL-91*, Lecture Notes in Computer Science 482, Springer, 1991.（12）
+- Peter Clark, Tim Niblett. The CN2 Induction Algorithm. *Machine Learning*, 3(4), 1989.（12）
+- Edmund Clarke, Orna Grumberg, Doron Peled. *Model Checking*. MIT Press, 1999.（30）
+- Edmund Clarke, Orna Grumberg, Somesh Jha, Yuan Lu, Helmut Veith. Counterexample-Guided Abstraction Refinement. *CAV*, 2000；期刊版 *Journal of the ACM*, 50(5), 2003.（30、46）
+- Evolving LLM-Generated Features for Interpretable Classification. arXiv:2610.03951, 2026.（28）
+- Charles Clopper, Egon Pearson. The Use of Confidence or Fiducial Limits Illustrated in the Case of the Binomial. *Biometrika*, 26(4), 1934.（0.2、0.3、7、21）
+- William G. Cochran. *Sampling Techniques*. Wiley, 第 3 版 1977.（37）
+- William G. Cochran, Gertrude M. Cox. *Experimental Designs*. Wiley, 第 2 版 1957.（37）
+- E. F. Codd. Extending the Database Relational Model to Capture More Meaning. *ACM Transactions on Database Systems*, 4(4), 1979.（0.7）
+- Jacob Cohen. A Coefficient of Agreement for Nominal Scales. *Educational and Psychological Measurement*, 20(1), 1960.（15、18）
+- Jacob Cohen. *Statistical Power Analysis for the Behavioral Sciences*. Lawrence Erlbaum, 第 2 版 1988.（37）
+- Jacob Cohen. Weighted Kappa. *Psychological Bulletin*, 70(4), 1968.（15）
+- Paul R. Cohen. *Empirical Methods for Artificial Intelligence*. MIT Press, 1995.（48）
+- William Cohen. Fast Effective Rule Induction. *Proceedings of ICML*, 1995.（12）
+- William Cohen. Pac-Learning Recursive Logic Programs: Efficient Algorithms；Negative Results. *Journal of Artificial Intelligence Research*, 2, 1995.（24）
+- William W. Cohen, Yoram Singer. A Simple, Fast, and Effective Rule Learner. *AAAI*, 1999.（28）
+- David Cohn, Les Atlas, Richard Ladner. Improving Generalization with Active Learning. *Machine Learning*, 15(2), 1994.（21）
+- Open Science Collaboration. Estimating the Reproducibility of Psychological Science. *Science*, 349(6251), 2015.（48）
+- Katherine Collins, Matthew Barker, Mateo Espinosa Zarlenga, Naveen Raman, Umang Bhatt, Mateja Jamnik, Ilia Sucholutsky, Adrian Weller, Krishnamurthy Dvijotham. Human Uncertainty in Concept-Based AI Systems. *AIES*, 2023.（27）
+- Marquis de Condorcet. *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. 1785.（16）
+- Roger J. Connor. Sample Size for Testing Differences in Proportions for the Paired-Sample Design. *Biometrics*, 43(1), 1987.（37）
+- Luca Console, Gerhard Friedrich, Daniele Theseider Dupré. Model-Based Diagnosis Meets Error Diagnosis in Logic Programs. *IJCAI*, 1993.（31）
+- Luca Console, Pietro Torasso. A Spectrum of Logical Definitions of Model-Based Diagnosis. *Computational Intelligence*, 1991.（31）
+- Stephen Cook. The Complexity of Theorem-Proving Procedures. *STOC*, 1971.（0.6、0.7）
+- Thomas Cormen, Charles Leiserson, Ronald Rivest, Clifford Stein. *Introduction to Algorithms*, 3rd ed. MIT Press, 2009.（0.5、0.8）
+- Corinna Cortes, Yishay Mansour, Mehryar Mohri. Learning Bounds for Importance Weighting. *NIPS*, 2010.（6）
+- Patrick Cousot. *Principles of Abstract Interpretation*. MIT Press, 2021.（30）
+- Patrick Cousot, Radhia Cousot. Abstract Interpretation: A Unified Lattice Model for Static Analysis of Programs by Construction or Approximation of Fixpoints. *POPL*, 1977.（30）
+- Thomas M. Cover, Joy A. Thomas. *Elements of Information Theory*, 2nd ed. Wiley, 2006.（0.4、19、46）
+- D. R. Cox. A Note on Data-Splitting for the Evaluation of Significance Levels. *Biometrika*, 62(2), 1975.（5）
+- William Craig. Linear Reasoning. A New Form of the Herbrand–Gentzen Theorem. *Journal of Symbolic Logic*, 22(3), 1957；William Craig. Three Uses of the Herbrand–Gentzen Theorem in Relating Model Theory and Proof Theory. *Journal of Symbolic Logic*, 22(3), 1957.（30）
+- Mark Craven. *Extracting Comprehensible Models from Trained Neural Networks*. PhD thesis, University of Wisconsin–Madison, 1996.（20）
+- Mark Craven, Jude Shavlik. Extracting Tree-Structured Representations of Trained Networks. *Advances in Neural Information Processing Systems 8*（NIPS 1995）, 1996.（20）
+- Mark Craven, Jude Shavlik. Using Sampling and Queries to Extract Rules from Trained Neural Networks. *ICML*, 1994.（20）
+- Linda Crocker, James Algina. *Introduction to Classical and Modern Test Theory*. Holt, Rinehart and Winston, 1986.（15）
+- Lee Cronbach. Coefficient Alpha and the Internal Structure of Tests. *Psychometrika*, 16(3), 1951.（15）
+- Lee Cronbach, Paul Meehl. Construct Validity in Psychological Tests. *Psychological Bulletin*, 52(4), 1955.（15）
+- Lee J. Cronbach, Goldine C. Gleser, Harinder Nanda, Nageswari Rajaratnam. *The Dependability of Behavioral Measurements: Theory of Generalizability for Scores and Profiles*. Wiley, 1972.（37）
+- Andrew Cropper, Rolf Morel. Learning Programs by Learning from Failures. *Machine Learning*, 110(4), 2021.（24）
+- Andrew Cropper, Sebastijan Dumančić. Inductive Logic Programming at 30: A New Introduction. *Journal of Artificial Intelligence Research*, 74, 2022.（24）
+- Marek Cygan 等. *Parameterized Algorithms*. Springer, 2015.（0.6）
+## D
+
+- Alexander D'Amour 等. Underspecification Presents Challenges for Credibility in Modern Machine Learning. *Journal of Machine Learning Research*, 23, 2022.（13）
+- Wang-Zhou Dai, Qiuling Xu, Yang Yu, Zhi-Hua Zhou. Bridging Machine Learning and Logical Reasoning by Abductive Learning. *NeurIPS*, 2019.（26）
+- D. A. Darling, Herbert Robbins. Confidence Sequences for Mean, Variance, and Median. *Proceedings of the National Academy of Sciences*, 58, 1967.（40）
+- Adnan Darwiche. *Modeling and Reasoning with Bayesian Networks*. Cambridge University Press, 2009.（25）
+- Adnan Darwiche. On the Tractable Counting of Theory Models and Its Application to Truth Maintenance and Belief Revision. *Journal of Applied Non-Classical Logics*, 11(1–2), 2001.（25）
+- Adnan Darwiche. SDD: A New Canonical Representation of Propositional Knowledge Bases. *IJCAI*, 2011.（25）
+- Adnan Darwiche, Pierre Marquis. A Knowledge Compilation Map. *Journal of Artificial Intelligence Research*, 17, 2002.（25）
+- Abhimanyu Das, David Kempe. Submodular Meets Spectral: Greedy Algorithms for Subset Selection, Sparse Approximation and Dictionary Selection. *ICML*, 2011.（14）
+- Indraneel Das, John E. Dennis. A Closer Look at Drawbacks of Minimizing Weighted Sums of Objectives for Pareto Set Generation in Multicriteria Optimization Problems. *Structural Optimization*, 14(1), 1997.（42）
+- Sanjoy Dasgupta. Analysis of a Greedy Active Learning Strategy. *NIPS*, 2004.（41）
+- Sanjoy Dasgupta. Coarse Sample Complexity Bounds for Active Learning. *NIPS*, 2005.（21）
+- Sanjoy Dasgupta. Two Faces of Active Learning. *Theoretical Computer Science*, 412(19), 2011.（21、41）
+- Sanjoy Dasgupta, Daniel Hsu. Hierarchical Sampling for Active Learning. *ICML*, 2008.（41）
+- Sanjoy Dasgupta, Daniel Hsu, Claire Monteleoni. A General Agnostic Active Learning Algorithm. *NIPS*, 2007.（21）
+- Sanjeeb Dash, Oktay Günlük, Dennis Wei. Boolean Decision Rules via Column Generation. *Advances in Neural Information Processing Systems* (NeurIPS), 2018.（12）
+- B. A. Davey, H. A. Priestley. *Introduction to Lattices and Order*, 2nd ed. Cambridge University Press, 2002.（0.8）
+- Martin Davis, Hilary Putnam. A Computing Procedure for Quantification Theory. *Journal of the ACM*, 7(3), 1960；Martin Davis, George Logemann, Donald Loveland. A Machine Program for Theorem-Proving. *Communications of the ACM*, 5(7), 1962.（0.7）
+- Randall Davis. Diagnostic Reasoning Based on Structure and Behavior. *Artificial Intelligence*, 24, 1984.（31）
+- A. Philip Dawid. Causal Inference without Counterfactuals. *Journal of the American Statistical Association*, 95, 2000.（34）
+- A. Philip Dawid, Allan Skene. Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm. *Journal of the Royal Statistical Society, Series C (Applied Statistics)*, 28(1), 1979.（16、17、26）
+- Thomas Dean, Mark Boddy. An Analysis of Time-Dependent Planning. *AAAI*, 1988.（0.5、42）
+- Kalyanmoy Deb. *Multi-Objective Optimization Using Evolutionary Algorithms*. Wiley, 2001.（42）
+- Kalyanmoy Deb, Amrit Pratap, Sameer Agarwal, T. Meyarivan. A Fast and Elitist Multiobjective Genetic Algorithm: NSGA-II. *IEEE Transactions on Evolutionary Computation*, 6(2), 2002.（42）
+- Morris DeGroot. *Optimal Statistical Decisions*. McGraw-Hill, 1970.（41）
+- Morris DeGroot, Stephen Fienberg. The Comparison and Evaluation of Forecasters. *The Statistician*, 32, 1983.（7）
+- Emir Demirović, Anna Lukina, Emmanuel Hebrard, Jeffrey Chan, James Bailey, Christopher Leckie, Kotagiri Ramamohanarao, Peter Stuckey. MurTree: Optimal Decision Trees via Dynamic Programming and Search. *Journal of Machine Learning Research*, 23, 2022.（11）
+- Emir Demirović, Emmanuel Hebrard, Louis Jean. Blossom: An Anytime Algorithm for Computing Optimal Decision Trees. *ICML*, 2023.（11）
+- Arthur Dempster, Nan Laird, Donald Rubin. Maximum Likelihood from Incomplete Data via the EM Algorithm. *Journal of the Royal Statistical Society, Series B*, 39(1), 1977.（16、17）
+- Alex Deng, Ya Xu, Ron Kohavi, Toby Walker. Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data. *WSDM*, 2013.（35）
+- Houtao Deng. Interpreting Tree Ensembles with inTrees. *International Journal of Data Science and Analytics*, 7, 2019.（20）
+- Mingkai Deng, Jianyu Wang, Cheng-Ping Hsieh, Yihan Wang, Han Guo, Tianmin Shu, Meng Song, Eric P. Xing, Zhiting Hu. RLPrompt: Optimizing Discrete Text Prompts with Reinforcement Learning. *EMNLP*, 2022.（43）
+- Luc Devroye, László Györfi, Gábor Lugosi. *A Probabilistic Theory of Pattern Recognition*. Springer, 1996.（1、2、47）
+- Amit Dhurandhar 等. Explanations Based on the Missing: Towards Contrastive Explanations with Pertinent Negatives. *NeurIPS*, 2018.（8、34）
+- Thorsten Dickhaus. *Simultaneous Statistical Inference*. Springer, 2014.（38）
+- Thomas Dietterich. Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms. *Neural Computation*, 10(7), 1998.（0.3、4）
+- Peng Ding. *A First Course in Causal Inference*. Chapman & Hall/CRC, 2024.（35）
+- Irit Dinur, David Steurer. Analytical Approach to Parallel Repetition. *STOC*, 2014.（0.6）
+- Jesse Dodge, Suchin Gururangan, Dallas Card, Roy Schwartz, Noah A. Smith. Show Your Work: Improved Reporting of Experimental Results. *EMNLP*, 2019.（48）
+- Pedro Domingos. A Unified Bias-Variance Decomposition and its Applications. *ICML*, 2000.（3）
+- Pedro Domingos. Knowledge Acquisition from Examples via Multiple Models. *ICML*, 1997.（20）
+- Pedro Domingos. The Role of Occam's Razor in Knowledge Discovery. *Data Mining and Knowledge Discovery*, 3(4), 1999.（3）
+- Jiayun Dong, Cynthia Rudin. Exploring the Cloud of Variable Importance for the Set of All Good Models. *Nature Machine Intelligence*, 2, 2020.（13）
+- Jon Donnelly, Srikar Katta, Cynthia Rudin, Edward Browne. The Rashomon Importance Distribution: Getting RID of Unstable, Single Model-based Variable Importance. *NeurIPS*, 2023.（13）
+- Allan Donner, Neil Klar. *Design and Analysis of Cluster Randomization Trials in Health Research*. Arnold, 2000.（37）
+- Finale Doshi-Velez, Been Kim. Towards A Rigorous Science of Interpretable Machine Learning. arXiv:1702.08608, 2017.（8）
+- James Dougherty, Ron Kohavi, Mehran Sahami. Supervised and Unsupervised Discretization of Continuous Features. *ICML*, 1995.（14）
+- William Dowling, Jean Gallier. Linear-Time Algorithms for Testing the Satisfiability of Propositional Horn Formulae. *Journal of Logic Programming*, 1(3), 1984.（0.7）
+- Stefan Droste, Thomas Jansen, Ingo Wegener. On the Analysis of the (1+1) Evolutionary Algorithm. *Theoretical Computer Science*, 276(1–2), 2002.（42）
+- Devdatt Dubhashi, Alessandro Panconesi. *Concentration of Measure for the Analysis of Randomized Algorithms*. Cambridge University Press, 2009.（0.2）
+- Miroslav Dudík, John Langford, Lihong Li. Doubly Robust Policy Evaluation and Learning. *ICML*, 2011.（35）
+- Olive Jean Dunn. Multiple Comparisons among Means. *Journal of the American Statistical Association*, 56, 1961.（38）
+- Charles W. Dunnett. A Multiple Comparison Procedure for Comparing Several Treatments with a Control. *Journal of the American Statistical Association*, 50, 1955.（38）
+- Cynthia Dwork, Aaron Roth. The Algorithmic Foundations of Differential Privacy. *Foundations and Trends in Theoretical Computer Science*, 9(3–4), 2014.（5、48）
+- Cynthia Dwork, Frank McSherry, Kobbi Nissim, Adam Smith. Calibrating Noise to Sensitivity in Private Data Analysis. *TCC*, 2006.（5）
+- Cynthia Dwork, Vitaly Feldman, Moritz Hardt, Toniann Pitassi, Omer Reingold, Aaron Roth. Preserving Statistical Validity in Adaptive Data Analysis. *STOC*, 2015（差分隐私蕴含自适应泛化）；Generalization in Adaptive Data Analysis and Holdout Reuse. *NIPS*, 2015（描述长度论证与 Thresholdout 的分析）；The Reusable Holdout: Preserving Validity in Adaptive Data Analysis. *Science*, 349(6248), 2015（面向一般读者）。（5）
+- Cynthia Dwork, Vitaly Feldman, Moritz Hardt, Toniann Pitassi, Omer Reingold, Aaron Roth. The Reusable Holdout: Preserving Validity in Adaptive Data Analysis. *Science*, 349, 2015.（46、47）
+- Sašo Džeroski, Stephen Muggleton, Stuart Russell. PAC-Learnability of Determinate Logic Programs. *Proceedings of COLT*, 1992.（24）
+- Gintare Karolina Dziugaite, Daniel M. Roy. Computing Nonvacuous Generalization Bounds for Deep (Stochastic) Neural Networks with Many More Parameters than Training Data. *UAI*, 2017.（3）
+## E
+
+- Bradley Efron. Bootstrap Methods: Another Look at the Jackknife. *Annals of Statistics*, 7(1), 1979.（0.3）
+- Bradley Efron. *Large-Scale Inference*. Cambridge University Press, 2010.（38）
+- Bradley Efron. *Large-Scale Inference: Empirical Bayes Methods for Estimation, Testing, and Prediction*. Cambridge University Press, 2010.（45）
+- Bradley Efron. Tweedie's Formula and Selection Bias. *Journal of the American Statistical Association*, 106, 2011.（45）
+- Bradley Efron, Robert Tibshirani. *An Introduction to the Bootstrap*. Chapman & Hall, 1993.（0.3）
+- Andrzej Ehrenfeucht, David Haussler. Learning Decision Trees from Random Examples. *Information and Computation*, 82(3), 1989.（9）
+- Matthias Ehrgott. *Multicriteria Optimization*, 2nd ed. Springer, 2005.（42）
+- Thomas Eiter, Georg Gottlob. Identifying the Minimal Transversals of a Hypergraph and Related Problems. *SIAM Journal on Computing*, 24(6), 1995.（31、47）
+- Thomas Eiter, Georg Gottlob. The Complexity of Logic-Based Abduction. *Journal of the ACM*, 42(1), 1995.（26）
+- Ran El-Yaniv, Yair Wiener. On the Foundations of Noise-free Selective Classification. *Journal of Machine Learning Research*, 11, 2010.（7）
+- Charles Elkan. The Foundations of Cost-Sensitive Learning. *IJCAI*, 2001.（1、10）
+- Charles Elkan, Keith Noto. Learning Classifiers from Only Positive and Unlabeled Data. *KDD*, 2008.（17）
+- Kevin Ellis 等. DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning. *PLDI*, 2021.（29）
+- Tapio Elomaa, Matti Kääriäinen. An Analysis of Reduced Error Pruning. *Journal of Artificial Intelligence Research*, 15, 2001.（10）
+- Maarten van Emden, Robert Kowalski. The Semantics of Predicate Logic as a Programming Language. *Journal of the ACM*, 23(4), 1976.（24）
+- Herbert Enderton. *A Mathematical Introduction to Logic*, 2nd ed. Academic Press, 2001.（0.7）
+- Kave Eshghi, Robert Kowalski. Abduction Compared with Negation by Failure. *ICLP*, 1989.（26）
+- Saher Esmeir, Shaul Markovitch. Anytime Learning of Decision Trees. *Journal of Machine Learning Research*, 8, 2007.（10）
+- Floriana Esposito, Donato Malerba, Giovanni Semeraro. A Comparative Analysis of Methods for Pruning Decision Trees. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 19(5), 1997.（10）
+- Jonathan Evans, Keith Stanovich. Dual-Process Theories of Higher Cognition: Advancing the Debate. *Perspectives on Psychological Science*, 8(3), 2013.（23）
+- Richard Evans, Edward Grefenstette. Learning Explanatory Rules from Noisy Data. *Journal of Artificial Intelligence Research*, 61, 2018.（24）
+- Eyal Even-Dar, Shie Mannor, Yishay Mansour. Action Elimination and Stopping Conditions for the Multi-Armed Bandit and Reinforcement Learning Problems. *Journal of Machine Learning Research*, 7, 2006.（40）
+- Eyal Even-Dar, Shie Mannor, Yishay Mansour. PAC Bounds for Multi-armed Bandit and Markov Decision Processes. *COLT*, 2002.（40）
+## F
+
+- Usama Fayyad, Keki Irani. Multi-Interval Discretization of Continuous-Valued Attributes for Classification Learning. *IJCAI*, 1993.（14）
+- Usama Fayyad, Keki Irani. On the Handling of Continuous-Valued Attributes in Decision Tree Generation. *Machine Learning*, 8(1), 1992.（10、11、14）
+- Uriel Feige. A Threshold of ln n for Approximating Set Cover. *Journal of the ACM*, 45(4), 1998.（0.6、14）
+- Uriel Feige, Vahab Mirrokni, Jan Vondrák. Maximizing Non-monotone Submodular Functions. *SIAM Journal on Computing*, 40(4), 2011.（12）
+- Alvan Feinstein, Domenic Cicchetti. High Agreement but Low Kappa: I. The Problems of Two Paradoxes. *Journal of Clinical Epidemiology*, 43(6), 1990.（15）
+- William Feller. *An Introduction to Probability Theory and Its Applications*, Vol. 1, 3rd ed. Wiley, 1968.（0.1）
+- Jean Feng, Avni Kothari, Luke Zier, Chandan Singh, Yan Shuo Tan. Bayesian Concept Bottleneck Models with LLM Priors. *NeurIPS*, 2025（arXiv:2410.15555）.（28）
+- Chrisantha Fernando, Dylan Banarse, Henryk Michalewski, Simon Osindero, Tim Rocktäschel. Promptbreeder: Self-Referential Self-Improvement via Prompt Evolution. *ICML*, 2024.（43）
+- Daan Fierens, Guy Van den Broeck, Joris Renkens, Dimitar Shterionov, Bernd Gutmann, Ingo Thon, Gerda Janssens, Luc De Raedt. Inference and Learning in Probabilistic Logic Programs Using Weighted Boolean Formulas. *Theory and Practice of Logic Programming*, 15(3), 2015.（25）
+- D. J. Finney. The Fractional Replication of Factorial Arrangements. *Annals of Eugenics*, 12, 1945.（37）
+- Aaron Fisher, Cynthia Rudin, Francesca Dominici. All Models are Wrong, but Many are Useful: Learning a Variable's Importance by Studying an Entire Class of Prediction Models Simultaneously. *Journal of Machine Learning Research*, 20, 2019.（13）
+- R. A. Fisher. The Arrangement of Field Experiments. *Journal of the Ministry of Agriculture of Great Britain*, 1926.（37）
+- Ronald Fisher. *The Design of Experiments*. Oliver and Boyd, 1935.（0.3、35、37）
+- William Fithian, Dennis Sun, Jonathan Taylor. Optimal Inference After Model Selection. arXiv:1410.2597, 2014.（5）
+- Peter Flach, Antonis Kakas (eds.). *Abduction and Induction: Essays on their Relation and Integration*. Kluwer, 2000.（26）
+- Joseph Fleiss. Measuring Nominal Scale Agreement among Many Raters. *Psychological Bulletin*, 76(5), 1971.（15）
+- Joseph Fleiss, Bruce Levin, Myunghee Cho Paik. *Statistical Methods for Rates and Proportions*, 3rd ed. Wiley, 2003.（15）
+- Joseph L. Fleiss, Jacob Cohen. The Equivalence of Weighted Kappa and the Intraclass Correlation Coefficient as Measures of Reliability. *Educational and Psychological Measurement*, 33(3), 1973.（15、37）
+- Jerry Fodor, Zenon Pylyshyn. Connectionism and Cognitive Architecture: A Critical Analysis. *Cognition*, 28(1–2), 1988.（23）
+- Kenneth Forbus, Johan de Kleer. *Building Problem Solvers*. MIT Press, 1993.（31）
+- George Forman. Quantifying Counts and Costs via Classification. *Data Mining and Knowledge Discovery*, 17(2), 2008.（6）
+- Dean P. Foster, Robert A. Stine. α-Investing: A Procedure for Sequential Control of Expected False Discoveries. *Journal of the Royal Statistical Society, Series B*, 70, 2008.（38）
+- Peter Frazier, Warren Powell. Paradoxes in Learning and the Marginal Value of Information. *Decision Analysis*, 2010.（41）
+- Peter Frazier, Warren Powell, Savas Dayanik. A Knowledge-Gradient Policy for Sequential Information Collection. *SIAM Journal on Control and Optimization*, 2008.（41）
+- Michael Fredman, Leonid Khachiyan. On the Complexity of Dualization of Monotone Disjunctive Normal Forms. *Journal of Algorithms*, 21, 1996.（31、47）
+- David A. Freedman. On Regression Adjustments to Experimental Data. *Advances in Applied Mathematics*, 40(2), 2008.（35）
+- David Freedman. A Note on Screening Regression Equations. *The American Statistician*, 37(2), 1983.（5）
+- David Freedman. On Tail Probabilities for Martingales. *Annals of Probability*, 3(1), 1975.（21）
+- P. R. Freeman. The Performance of the Two-Stage Analysis of Two-Treatment, Two-Period Crossover Trials. *Statistics in Medicine*, 8, 1989.（37）
+- Benoît Frénay, Michel Verleysen. Classification in the Presence of Label Noise: A Survey. *IEEE Transactions on Neural Networks and Learning Systems*, 25(5), 2014.（15）
+- Yoav Freund, H. Sebastian Seung, Eli Shamir, Naftali Tishby. Selective Sampling Using the Query by Committee Algorithm. *Machine Learning*, 28(2–3), 1997.（21）
+- Yoav Freund, Robert Schapire. A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting. *Journal of Computer and System Sciences*, 55(1), 1997.（10）
+- Jerome Friedman. Greedy Function Approximation: A Gradient Boosting Machine. *Annals of Statistics*, 29(5), 2001.（10）
+- Jerome Friedman, Bogdan Popescu. Predictive Learning via Rule Ensembles. *Annals of Applied Statistics*, 2(3), 2008.（20）
+- Christopher Frye, Colin Rowat, Ilya Feige. Asymmetric Shapley Values: Incorporating Causal Knowledge into Model-Agnostic Explainability. *NeurIPS*, 2020.（36）
+- Christopher Frye, Damien de Mijolla, Tom Begley, Laurence Cowton, Megan Stanley, Ilya Feige. Shapley Explainability on the Data Manifold. *ICLR*, 2021.（36）
+- Daniel Fu, Mayee Chen, Frederic Sala, Sarah Hooper, Kayvon Fatahalian, Christopher Ré. Fast and Three-rious: Speeding Up Weak Supervision with Triplet Methods. *ICML*, 2020.（17）
+- Tommaso Furlanello, Zachary Lipton, Michael Tschannen, Laurent Itti, Anima Anandkumar. Born-Again Neural Networks. *ICML*, 2018.（19）
+- Johannes Fürnkranz. Separate-and-Conquer Rule Learning. *Artificial Intelligence Review*, 13(1), 1999.（12）
+- Johannes Fürnkranz, Dragan Gamberger, Nada Lavrač. *Foundations of Rule Learning*. Springer, 2012.（12）
+- Johannes Fürnkranz, Gerhard Widmer. Incremental Reduced Error Pruning. *Proceedings of ICML*, 1994.（12）
+## G
+
+- Yarin Gal, Riashat Islam, Zoubin Ghahramani. Deep Bayesian Active Learning with Image Data. *ICML*, 2017.（41）
+- Bernard Galler, Michael Fischer. An Improved Equivalence Algorithm. *Communications of the ACM*, 7(5), 1964.（0.8）
+- David Galles, Judea Pearl. An Axiomatic Characterization of Causal Counterfactuals. *Foundations of Science*, 1998.（34）
+- Leo Gao, John Schulman, Jacob Hilton. Scaling Laws for Reward Model Overoptimization. *ICML*, 2023.（45）
+- Artur d'Avila Garcez, Krysia Broda, Dov Gabbay. *Neural-Symbolic Learning Systems: Foundations and Applications*. Springer, 2002.（23）
+- Artur d'Avila Garcez, Luís Lamb. Neurosymbolic AI: The 3rd Wave. *Artificial Intelligence Review*, 56, 2023.（23）
+- Matt Gardner 等. Evaluating Models' Local Decision Boundaries via Contrast Sets. *Findings of EMNLP*, 2020.（6、47）
+- Michael Garey, David Johnson. *Computers and Intractability: A Guide to the Theory of NP-Completeness*. W. H. Freeman, 1979.（0.6）
+- Aurélien Garivier, Emilie Kaufmann. Optimal Best Arm Identification with Fixed Confidence. *COLT*, 2016.（40）
+- Aurélien Garivier, Eric Moulines. On Upper-Confidence Bound Policies for Switching Bandit Problems. *ALT*, 2011.（39）
+- Aurélien Garivier, Olivier Cappé. The KL-UCB Algorithm for Bounded Stochastic Bandits and Beyond. *COLT*, 2011.（39）
+- Roman Garnett. *Bayesian Optimization*. Cambridge University Press, 2023.（42、44）
+- Damien Garreau, Ulrike von Luxburg. Explaining the Explainer: A First Theoretical Analysis of LIME. *AISTATS*, 2020.（8）
+- Yonatan Geifman, Ran El-Yaniv. Selective Classification for Deep Neural Networks. *NeurIPS*, 2017.（7）
+- Atticus Geiger, Hanson Lu, Thomas Icard, Christopher Potts. Causal Abstractions of Neural Networks. *NeurIPS*, 2021.（36）
+- Dan Geiger, Thomas Verma, Judea Pearl. Identifying Independence in Bayesian Networks. *Networks*, 1990.（33）
+- Robert Geirhos 等. Shortcut Learning in Deep Neural Networks. *Nature Machine Intelligence*, 2, 2020.（6）
+- Andrew Gelman 等. *Bayesian Data Analysis*, 3rd ed. CRC Press, 2013.（0.1、7、16）
+- Andrew Gelman, Donald Rubin. Inference from Iterative Simulation Using Multiple Sequences. *Statistical Science*, 7(4), 1992.（7）
+- Andrew Gelman, Eric Loken. The Statistical Crisis in Science. *American Scientist*, 102(6), 2014.（5）
+- Andrew Gelman, John Carlin. Beyond Power Calculations: Assessing Type S (Sign) and Type M (Magnitude) Errors. *Perspectives on Psychological Science*, 9(6), 2014.（48）
+- Stuart Geman, Donald Geman. Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 6(6), 1984.（7）
+- Stuart Geman, Elie Bienenstock, René Doursat. Neural Networks and the Bias/Variance Dilemma. *Neural Computation*, 4(1), 1992.（3）
+- Michael Genesereth, Nils Nilsson. *Logical Foundations of Artificial Intelligence*. Morgan Kaufmann, 1987.（26）
+- Arthur M. Geoffrion. Proper Efficiency and the Theory of Vector Maximization. *Journal of Mathematical Analysis and Applications*, 22(3), 1968.（42）
+- Lise Getoor, Ben Taskar (eds.). *Introduction to Statistical Relational Learning*. MIT Press, 2007.（25）
+- Amirata Ghorbani, Abubakar Abid, James Zou. Interpretation of Neural Networks Is Fragile. *AAAI*, 2019.（8）
+- Isaac Gibbs, Emmanuel Candès. Adaptive Conformal Inference Under Distribution Shift. *NeurIPS*, 2021.（7）
+- Fabrizio Gilardi, Meysam Alizadeh, Maël Kubli. ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks. *PNAS*, 120(30), 2023.（18、22）
+- J. C. Gittins. Bandit Processes and Dynamic Allocation Indices. *Journal of the Royal Statistical Society, Series B*, 1979.（39）
+- Fred Glover. Future Paths for Integer Programming and Links to Artificial Intelligence. *Computers & Operations Research*, 13(5), 1986.（42）
+- Tilmann Gneiting, Adrian Raftery. Strictly Proper Scoring Rules, Prediction, and Estimation. *Journal of the American Statistical Association*, 102(477), 2007.（7）
+- Shahriar Golchin, Mihai Surdeanu. Time Travel in LLMs: Tracing Data Contamination in Large Language Models. *ICLR*, 2024.（45）
+- Daniel Golovin, Andreas Krause. Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization. *Journal of Artificial Intelligence Research*, 42, 2011.（41）
+- Daniel Golovin, Andreas Krause, Debajyoti Ray. Near-Optimal Bayesian Active Learning with Noisy Observations. *NIPS*, 2010.（41）
+- Ian Goodfellow, Yoshua Bengio, Aaron Courville. *Deep Learning*. MIT Press, 2016.（19）
+- Charles Goodhart. Problems of Monetary Management: The U.K. Experience. *Papers in Monetary Economics*, Reserve Bank of Australia, 1975.（45）
+- Bryce Goodman, Seth Flaxman. European Union Regulations on Algorithmic Decision-Making and a "Right to Explanation". *AI Magazine*, 38(3), 2017；Sandra Wachter, Brent Mittelstadt, Luciano Floridi. Why a Right to Explanation of Automated Decision-Making Does Not Exist in the General Data Protection Regulation. *International Data Privacy Law*, 7(2), 2017.（8）
+- Steven N. Goodman. A Comment on Replication, P-values and Evidence. *Statistics in Medicine*, 11(7), 1992.（48）
+- Jianping Gou, Baosheng Yu, Stephen Maybank, Dacheng Tao. Knowledge Distillation: A Survey. *International Journal of Computer Vision*, 2021.（19）
+- Claire Le Goues, Michael Dewey-Vogt, Stephanie Forrest, Westley Weimer. A Systematic Study of Automated Program Repair: Fixing 55 out of 105 Bugs for &#36;8 Each. *ICSE*, 2012.（32）
+- Claire Le Goues, Michael Pradel, Abhik Roychoudhury. Automated Program Repair. *Communications of the ACM*, 62(12), 2019.（32）
+- Claire Le Goues, ThanhVu Nguyen, Stephanie Forrest, Westley Weimer. GenProg: A Generic Method for Automatic Software Repair. *IEEE Transactions on Software Engineering*, 38(1), 2012.（32）
+- Susanne Graf, Hassen Saïdi. Construction of Abstract State Graphs with PVS. *CAV*, 1997.（30）
+- Ronald Graham, Donald Knuth, Oren Patashnik. *Concrete Mathematics*, 2nd ed. Addison-Wesley, 1994.（0.8）
+- Todd Green, Grigoris Karvounarakis, Val Tannen. Provenance Semirings. *PODS*, 2007.（25）
+- Russell Greiner, Barbara Smith, Ralph Wilkerson. A Correction to the Algorithm in Reiter's Theory of Diagnosis. *Artificial Intelligence*, 41(1), 1989.（31）
+- Arthur Gretton, Karsten Borgwardt, Malte Rasch, Bernhard Schölkopf, Alexander Smola. A Kernel Two-Sample Test. *JMLR*, 13, 2012.（6）
+- Geoffrey Grimmett, David Stirzaker. *Probability and Random Processes*. Oxford University Press（多个版本）.（0.1）
+- James E. Grizzle. The Two-Period Change-Over Design and Its Use in Clinical Trials. *Biometrics*, 21(2), 1965.（37）
+- Peter D. Grünwald. *The Minimum Description Length Principle*. MIT Press, 2007.（0.4、3、46）
+- Riccardo Guidotti 等. A Survey of Methods for Explaining Black Box Models. *ACM Computing Surveys*, 51(5), 2018.（20）
+- Ishaan Gulrajani, David Lopez-Paz. In Search of Lost Domain Generalization. *ICLR*, 2021.（6）
+- Sumit Gulwani. Automating String Processing in Spreadsheets Using Input-Output Examples. *POPL*, 2011.（29）
+- Sumit Gulwani, Oleksandr Polozov, Rishabh Singh. *Program Synthesis*. Foundations and Trends in Programming Languages, 4(1–2), 2017.（29）
+- Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Weinberger. On Calibration of Modern Neural Networks. *ICML*, 2017.（7、19）
+- Qingyan Guo, Rui Wang, Junliang Guo, Bei Li, Kaitao Song, Xu Tan, Guoqing Liu, Jiang Bian, Yujiu Yang. Connecting Large Language Models with Evolutionary Algorithms Yields Powerful Prompt Optimizers. *ICLR*, 2024.（43）
+- Shanti Gupta, Klaus Miescke. Bayesian Look Ahead One-Stage Sampling Allocations for Selection of the Best Population. *Journal of Statistical Planning and Inference*, 1996.（41）
+- Suchin Gururangan 等. Annotation Artifacts in Natural Language Inference Data. *NAACL*, 2018；Tom McCoy, Ellie Pavlick, Tal Linzen. Right for the Wrong Reasons. *ACL*, 2019.（6）
+- Isabelle Guyon, André Elisseeff. An Introduction to Variable and Feature Selection. *Journal of Machine Learning Research*, 3, 2003.（14）
+- Isabelle Guyon, Steve Gunn, Masoud Nikravesh, Lotfi Zadeh (eds.). *Feature Extraction: Foundations and Applications*. Springer, 2006.（14）
+- Kilem Gwet. *Handbook of Inter-Rater Reliability*. Advanced Analytics（多个版本）.（15）
+## H
+
+- Yacov Y. Haimes, Leon S. Lasdon, David A. Wismer. On a Bicriterion Formulation of the Problems of Integrated System Identification and System Optimization. *IEEE Transactions on Systems, Man, and Cybernetics*, 1(3), 1971.（42）
+- Bruce Hajek. Cooling Schedules for Optimal Annealing. *Mathematics of Operations Research*, 13(2), 1988.（42）
+- Petr Hájek. *Metamathematics of Fuzzy Logic*. Kluwer, 1998.（25）
+- Joseph Y. Halpern. *Actual Causality*. MIT Press, 2016.（36）
+- Joseph Y. Halpern. A Modification of the Halpern-Pearl Definition of Causality. *IJCAI*, 2015.（36）
+- Joseph Y. Halpern, Christopher Hitchcock. Graded Causation and Defaults. *British Journal for the Philosophy of Science*, 66(2), 2015.（36）
+- Joseph Y. Halpern, Judea Pearl. Causes and Explanations: A Structural-Model Approach. Part I: Causes. *British Journal for the Philosophy of Science*, 56(4), 2005.（36）
+- Walter Hamscher, Luca Console, Johan de Kleer (eds.). *Readings in Model-Based Diagnosis*. Morgan Kaufmann, 1992.（31）
+- Jiawei Han, Jian Pei, Yiwen Yin. Mining Frequent Patterns without Candidate Generation. *Proceedings of ACM SIGMOD*, 2000.（12）
+- Jiawei Han, Micheline Kamber, Jian Pei. *Data Mining: Concepts and Techniques*, 3rd ed. Morgan Kaufmann, 2011.（12）
+- Thomas Hancock, Tao Jiang, Ming Li, John Tromp. Lower Bounds on Learning Decision Lists and Trees. *Information and Computation*, 126, 1996.（0.6）
+- David Hand. *Measurement Theory and Practice: The World Through Quantification*. Arnold, 2004.（15）
+- James Hanley, Abby Lippman-Hand. If Nothing Goes Wrong, Is Everything All Right? Interpreting Zero Numerators. *JAMA*, 249(13), 1983.（0.3、21）
+- Steve Hanneke. A Bound on the Label Complexity of Agnostic Active Learning. *ICML*, 2007.（21）
+- Steve Hanneke. The Optimal Sample Complexity of PAC Learning. *Journal of Machine Learning Research*, 17, 2016.（2）
+- Steve Hanneke. Theory of Disagreement-Based Active Learning. *Foundations and Trends in Machine Learning*, 7(2–3), 2014.（21）
+- Moritz Hardt, Benjamin Recht. *Patterns, Predictions, and Actions*. Princeton University Press, 2022.（5）
+- Moritz Hardt, Jonathan Ullman. Preventing False Discovery in Interactive Data Analysis Is Hard. *FOCS*, 2014；Thomas Steinke, Jonathan Ullman. Interactive Fingerprinting Codes and the Hardness of Preventing False Discovery. *COLT*, 2015.（5、47）
+- Moritz Hardt, Nimrod Megiddo, Christos Papadimitriou, Mary Wootters. Strategic Classification. *ITCS*, 2016.（8、47）
+- Stevan Harnad. The Symbol Grounding Problem. *Physica D*, 42(1–3), 1990.（23）
+- Johan Håstad. On the Size of Weights for Threshold Gates. *SIAM Journal on Discrete Mathematics*, 7(3), 1994.（9）
+- Trevor Hastie, Robert Tibshirani, Jerome Friedman. *The Elements of Statistical Learning*, 2nd ed. Springer, 2009.（1、3、4、10、13、14）
+- W. K. Hastings. Monte Carlo Sampling Methods Using Markov Chains and Their Applications. *Biometrika*, 57(1), 1970.（7、28）
+- David Haussler. Decision Theoretic Generalizations of the PAC Model for Neural Net and Other Learning Applications. *Information and Computation*, 100(1), 1992.（2）
+- David Haussler. Learning Conjunctive Concepts in Structural Domains. *Machine Learning*, 4(1), 1989.（24）
+- Marton Havasi, Sonali Parbhoo, Finale Doshi-Velez. Addressing Leakage in Concept Bottleneck Models. *NeurIPS*, 2022.（27）
+- Andrew Hayes, Klaus Krippendorff. Answering the Call for a Standard Reliability Measure for Coding Data. *Communication Methods and Measures*, 1(1), 2007.（15）
+- Horace He, Thinking Machines Lab. Defeating Nondeterminism in LLM Inference. Thinking Machines Lab 技术博客, 2025.（18）
+- David Heckerman, Eric Horvitz, Blackford Middleton. An Approximate Nonmyopic Computation for Value of Information. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 1993.（41）
+- Thomas Henzinger, Ranjit Jhala, Rupak Majumdar, Grégoire Sutre. Lazy Abstraction. *POPL*, 2002.（30）
+- Thomas Henzinger, Ranjit Jhala, Rupak Majumdar, Kenneth McMillan. Abstractions from Proofs. *POPL*, 2004.（30）
+- Miguel A. Hernán, James M. Robins. *Causal Inference: What If*. Chapman & Hall/CRC, 2020.（33、34、35）
+- Miguel A. Hernán, John Hsu, Brian Healy. A Second Chance to Get Causal Inference Right: A Classification of Data Science Tasks. *CHANCE*, 32(1), 2019.（46）
+- Tom Heskes, Evi Sijben, Ioan Gabriel Bucur, Tom Claassen. Causal Shapley Values: Exploiting Causal Knowledge to Explain Individual Predictions of Complex Models. *NeurIPS*, 2020.（36）
+- Colin de la Higuera. *Grammatical Inference: Learning Automata and Grammars*. Cambridge University Press, 2010.（30）
+- Geoffrey Hinton, Oriol Vinyals, Jeff Dean. Distilling the Knowledge in a Neural Network. arXiv:1503.02531, 2015（NIPS 2014 深度学习研讨会）.（19、22）
+- Pascal Hitzler, Md Kamruzzaman Sarker（编）. *Neuro-Symbolic Artificial Intelligence: The State of the Art*. IOS Press, 2022.（23）
+- Namgyu Ho, Laura Schmid, Se-Young Yun. Large Language Models Are Reasoning Teachers. *ACL*, 2023.（22）
+- Jerry Hobbs, Mark Stickel, Douglas Appelt, Paul Martin. Interpretation as Abduction. *Artificial Intelligence*, 63, 1993.（26）
+- Yosef Hochberg. A Sharper Bonferroni Procedure for Multiple Tests of Significance. *Biometrika*, 75, 1988.（38）
+- Yosef Hochberg, Ajit C. Tamhane. *Multiple Comparison Procedures*. Wiley, 1987.（38）
+- Céline Hocquette, Andreas Niskanen, Matti Järvisalo, Andrew Cropper. Learning MDL Logic Programs from Noisy Data. *Proceedings of AAAI*, 2024.（24）
+- Wassily Hoeffding. Probability Inequalities for Sums of Bounded Random Variables. *Journal of the American Statistical Association*, 58(301), 1963.（0.2、2）
+- John H. Holland. *Adaptation in Natural and Artificial Systems*. University of Michigan Press, 1975.（42）
+- Paul Holland, Howard Wainer (eds.). *Differential Item Functioning*. Lawrence Erlbaum, 1993.（15）
+- Paul W. Holland. Statistics and Causal Inference. *Journal of the American Statistical Association*, 81(396), 1986.（34、35）
+- Noah Hollmann, Samuel Müller, Frank Hutter. Large Language Models for Automated Data Science: Introducing CAAFE for Context-Aware Automated Feature Engineering. *NeurIPS*, 2023.（14、28）
+- Sture Holm. A Simple Sequentially Rejective Multiple Test Procedure. *Scandinavian Journal of Statistics*, 6, 1979.（38）
+- Gerhard Hommel. A Stagewise Rejective Multiple Test Procedure Based on a Modified Bonferroni Test. *Biometrika*, 75, 1988.（38）
+- Holger H. Hoos, Thomas Stützle. *Stochastic Local Search: Foundations and Applications*. Morgan Kaufmann, 2004.（42）
+- John Hopcroft. An $n\log n$ Algorithm for Minimizing States in a Finite Automaton. In *Theory of Machines and Computations*, Academic Press, 1971.（30）
+- Daniel Horvitz, Donovan Thompson. A Generalization of Sampling Without Replacement from a Finite Universe. *Journal of the American Statistical Association*, 47(260), 1952.（21、35）
+- Neil Houlsby, Ferenc Huszár, Zoubin Ghahramani, Máté Lengyel. Bayesian Active Learning for Classification and Preference Learning. arXiv, 2011.（41）
+- Dirk Hovy, Taylor Berg-Kirkpatrick, Ashish Vaswani, Eduard Hovy. Learning Whom to Trust with MACE. *NAACL-HLT*, 2013.（16）
+- Ronald Howard. Information Value Theory. *IEEE Transactions on Systems Science and Cybernetics*, 2(1), 1966.（18、41）
+- Steven R. Howard, Aaditya Ramdas, Jon McAuliffe, Jasjeet Sekhon. Time-uniform Chernoff Bounds via Nonnegative Supermartingales. *Probability Surveys*, 17, 2020.（40）
+- Steven R. Howard, Aaditya Ramdas, Jon McAuliffe, Jasjeet Sekhon. Time-uniform, Nonparametric, Nonasymptotic Confidence Sequences. *Annals of Statistics*, 49(2), 2021.（40）
+- Patrik O. Hoyer, Dominik Janzing, Joris M. Mooij, Jonas Peters, Bernhard Schölkopf. Nonlinear Causal Discovery with Additive Noise Models. *NIPS*, 2008.（33）
+- Cheng-Yu Hsieh, Chun-Liang Li, Chih-Kuan Yeh, Hootan Nakhost, Yasuhisa Fujii, Alexander Ratner, Ranjay Krishna, Chen-Yu Lee, Tomas Pfister. Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes. *Findings of ACL*, 2023.（22）
+- Hsiang Hsu, Flavio Calmon. Rashomon Capacity: A Metric for Predictive Multiplicity in Classification. *NeurIPS*, 2022.（13）
+- Hao Hu, Mohamed Siala, Emmanuel Hebrard, Marie-José Huguet. Learning Optimal Decision Trees with MaxSAT and its Integration in AdaBoost. *IJCAI*, 2020.（11）
+- Shengran Hu, Cong Lu, Jeff Clune. Automated Design of Agentic Systems. *ICLR*, 2025.（44）
+- Wen-Chao Hu 等. Efficient Rectification of Neuro-Symbolic Reasoning Inconsistencies by Abductive Reflection. *AAAI*, 2025.（26）
+- Xiyang Hu, Cynthia Rudin, Margo Seltzer. Optimal Sparse Decision Trees. *NeurIPS*, 2019.（0.5、11）
+- Jiani Huang, Ziyang Li, Binghong Chen, Karan Samel, Mayur Naik, Le Song, Xujie Si. Scallop: From Probabilistic Deductive Databases to Scalable Differentiable Reasoning. *NeurIPS*, 2021.（25）
+- Yimin Huang, Marco Valtorta. Pearl's Calculus of Intervention Is Complete. *UAI*, 2006.（33）
+- Yu-Xuan Huang 等. Enabling Abductive Learning to Exploit Knowledge Graph. *IJCAI*, 2023.（26）
+- Yu-Xuan Huang 等. Semi-Supervised Abductive Learning and Its Application to Theft Judicial Sentencing. *ICDM*, 2020.（26）
+- Yu-Xuan Huang, Wang-Zhou Dai, Le-Wen Cai, Stephen Muggleton, Yuan Jiang. Fast Abductive Learning by Similarity-based Consistency Optimization. *NeurIPS*, 2021.（26）
+- Michael G. Hudgens, M. Elizabeth Halloran. Toward Causal Inference with Interference. *Journal of the American Statistical Association*, 103(482), 2008.（35）
+- David Huffman. A Method for the Construction of Minimum-Redundancy Codes. *Proceedings of the IRE*, 40(9), 1952.（0.4）
+- Eyke Hüllermeier, Willem Waegeman. Aleatoric and Epistemic Uncertainty in Machine Learning. *Machine Learning*, 110, 2021.（7）
+- Earl Hunt, Janet Marin, Philip Stone. *Experiments in Induction*. Academic Press, 1966.（10）
+- Michael Huth, Mark Ryan. *Logic in Computer Science: Modelling and Reasoning about Systems*, 2nd ed. Cambridge University Press, 2004.（0.7）
+- Johan Huysmans 等. An Empirical Evaluation of the Comprehensibility of Decision Table, Tree and Rule Based Predictive Models. *Decision Support Systems*, 51(1), 2011.（8）
+- Laurent Hyafil, Ronald Rivest. Constructing Optimal Binary Decision Trees is NP-Complete. *Information Processing Letters*, 5(1), 1976.（0.6、2、11）
+## I
+
+- Guido W. Imbens, Donald B. Rubin. *Causal Inference for Statistics, Social, and Biomedical Sciences: An Introduction*. Cambridge University Press, 2015.（34、35、37）
+- Guido W. Imbens, Joshua D. Angrist. Identification and Estimation of Local Average Treatment Effects. *Econometrica*, 62(2), 1994.（35）
+- John P. A. Ioannidis. Why Most Published Research Findings Are False. *PLoS Medicine*, 2(8), 2005.（48）
+- Panagiotis Ipeirotis, Foster Provost, Jing Wang. Quality Management on Amazon Mechanical Turk. *HCOMP Workshop*, 2010.（16）
+## J
+
+- Jeffrey Jackson. An Efficient Membership-Query Algorithm for Learning DNF with Respect to the Uniform Distribution. *Journal of Computer and System Sciences*, 55(3), 1997.（9）
+- Alon Jacovi, Avi Caciularu, Omer Goldman, Yoav Goldberg. Stop Uploading Test Data in Plain Text: Practical Strategies for Mitigating Data Contamination by Evaluation Benchmarks. *EMNLP*, 2023.（45）
+- Alon Jacovi, Yoav Goldberg. Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness? *ACL*, 2020.（8、22）
+- Kevin Jamieson, Ameet Talwalkar. Non-stochastic Best Arm Identification and Hyperparameter Optimization. *AISTATS*, 2016.（40）
+- Kevin Jamieson, Matthew Malloy, Robert Nowak, Sébastien Bubeck. lil' UCB: An Optimal Exploration Algorithm for Multi-Armed Bandits. *COLT*, 2014.（40）
+- Dominik Janzing, Lenon Minorics, Patrick Blöbaum. Feature Relevance Quantification in Explainable AI: A Causal Problem. *AISTATS*, 2020.（8、36）
+- Adel Javanmard, Andrea Montanari. Online Rules for Control of False Discovery Rate and False Discovery Exceedance. *Annals of Statistics*, 46, 2018.（38）
+- Christopher Jennison, Bruce W. Turnbull. *Group Sequential Methods with Applications to Clinical Trials*. Chapman & Hall/CRC, 2000.（40）
+- Johan Jensen. Sur les fonctions convexes et les inégalités entre les valeurs moyennes. *Acta Mathematica*, 30, 1906.（0.1）
+- Susmit Jha, Sanjit Seshia. A Theory of Formal Synthesis via Inductive Learning. *Acta Informatica*, 54(7), 2017.（29）
+- Susmit Jha, Sumit Gulwani, Sanjit Seshia, Ashish Tiwari. Oracle-Guided Component-Based Program Synthesis. *ICSE*, 2010.（29）
+- Jiantao Jiao, Yanjun Han, Tsachy Weissman. Minimax Estimation of the $L_1$ Distance. 2017.（47）
+- Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan. SWE-bench: Can Language Models Resolve Real-World GitHub Issues? *ICLR*, 2024.（32）
+- Ramesh Johari, Pete Koomen, Leonid Pekelis, David Walsh. Peeking at A/B Tests: Why It Matters, and What to Do about It. *KDD*, 2017.（40）
+- David Johnson. Approximation Algorithms for Combinatorial Problems. *Journal of Computer and System Sciences*, 9(3), 1974；László Lovász. On the Ratio of Optimal Integral and Fractional Covers. *Discrete Mathematics*, 13(4), 1975.（0.6）
+- Justin Johnson, Bharath Hariharan, Laurens van der Maaten, Li Fei-Fei, C. Lawrence Zitnick, Ross Girshick. CLEVR: A Diagnostic Dataset for Compositional Language and Elementary Visual Reasoning. *CVPR*, 2017.（23）
+- Donald R. Jones, Matthias Schonlau, William J. Welch. Efficient Global Optimization of Expensive Black-Box Functions. *Journal of Global Optimization*, 13(4), 1998.（42）
+- James A. Jones, Mary Jean Harrold, John Stasko. Visualization of Test Information to Assist Fault Localization. *ICSE*, 2002.（32）
+- John Josephson, Susan Josephson (eds.). *Abductive Inference: Computation, Philosophy, Technology*. Cambridge University Press, 1994.（26）
+- Stasys Jukna. *Boolean Function Complexity: Advances and Frontiers*. Springer, 2012.（9）
+- Ulrich Junker. QUICKXPLAIN: Preferred Explanations and Relaxations for Over-Constrained Problems. *AAAI*, 2004.（31）
+- René Just, Darioush Jalali, Michael D. Ernst. Defects4J: A Database of Existing Faults to Enable Controlled Testing Studies for Java Programs. *ISSTA*, 2014.（32）
+- Mika Juuti, Sebastian Szyller, Samuel Marchal, N. Asokan. PRADA: Protecting Against DNN Model Stealing Attacks. *IEEE EuroS&P*, 2019.（21）
+## K
+
+- Matti Kääriäinen. Active Learning in the Non-realizable Case. *ALT*, 2006.（21）
+- Saurav Kadavath 等. Language Models (Mostly) Know What They Know. arXiv:2207.05221, 2022.（7、18）
+- Daniel Kahneman. *Thinking, Fast and Slow*. Farrar, Straus and Giroux, 2011.（23）
+- Antonis Kakas, Robert Kowalski, Francesca Toni. Abductive Logic Programming. *Journal of Logic and Computation*, 2(6), 1992.（26）
+- Markus Kalisch, Peter Bühlmann. Estimating High-Dimensional Directed Acyclic Graphs with the PC-Algorithm. *Journal of Machine Learning Research*, 8, 2007.（33）
+- Shivaram Kalyanakrishnan, Ambuj Tewari, Peter Auer, Peter Stone. PAC Subset Selection in Stochastic Multi-armed Bandits. *ICML*, 2012.（40）
+- Pritish Kamath, Akilesh Tangella, Danica Sutherland, Nathan Srebro. Does Invariant Risk Minimization Capture Invariance? *AISTATS*, 2021.（6）
+- Michael Kane. Validating the Interpretations and Uses of Test Scores. *Journal of Educational Measurement*, 50(1), 2013.（15）
+- James Max Kanter, Kalyan Veeramachaneni. Deep Feature Synthesis: Towards Automating Data Science Endeavors. *IEEE DSAA*, 2015.（14）
+- Amir-Hossein Karimi, Bernhard Schölkopf, Isabel Valera. Algorithmic Recourse: From Counterfactual Explanations to Interventions. *FAccT*, 2021.（36）
+- Amir-Hossein Karimi, Julius von Kügelgen, Bernhard Schölkopf, Isabel Valera. Algorithmic Recourse under Imperfect Causal Knowledge: A Probabilistic Approach. *NeurIPS*, 2020.（36）
+- Zohar Karnin, Tomer Koren, Oren Somekh. Almost Optimal Exploration in Multi-Armed Bandits. *ICML*, 2013.（40、43）
+- Richard Karp. Reducibility Among Combinatorial Problems. In *Complexity of Computer Computations*, Plenum, 1972.（0.6、24）
+- Shachar Kaufman, Saharon Rosset, Claudia Perlich. Leakage in Data Mining: Formulation, Detection, and Avoidance. *KDD*, 2011.（1、4）
+- Emilie Kaufmann, Nathaniel Korda, Rémi Munos. Thompson Sampling: An Asymptotically Optimal Finite-Time Analysis. *ALT*, 2012.（39）
+- Emilie Kaufmann, Olivier Cappé, Aurélien Garivier. On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models. *Journal of Machine Learning Research*, 17, 2016.（40）
+- Emilie Kaufmann, Shivaram Kalyanakrishnan. Information Complexity in Bandit Subset Selection. *COLT*, 2013.（40）
+- Divyansh Kaushik, Eduard Hovy, Zachary C. Lipton. Learning the Difference That Makes a Difference with Counterfactually-Augmented Data. *ICLR*, 2020.（6、47）
+- Henry Kautz. The Third AI Summer: AAAI Robert S. Engelmore Memorial Lecture. *AI Magazine*, 43(1), 2022.（23）
+- Michael Kearns. Efficient Noise-Tolerant Learning from Statistical Queries. *Journal of the ACM*, 45(6), 1998.（9）
+- Michael Kearns, Umesh Vazirani. *An Introduction to Computational Learning Theory*. MIT Press, 1994.（2、9）
+- Michael Kearns, Yishay Mansour, Andrew Ng, Dana Ron. An Experimental and Theoretical Comparison of Model Selection Methods. *Machine Learning*, 27(1), 1997.（3）
+- S. Keshav. How to Read a Paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 2007.（48）
+- Daniel Keysers 等. Measuring Compositional Generalization: A Comprehensive Method on Realistic Data. *ICLR*, 2020.（23）
+- Daniel Khashabi, Xinxi Lyu, Sewon Min, Lianhui Qin, Kyle Richardson, Sean Welleck, Hannaneh Hajishirzi, Tushar Khot, Ashish Sabharwal, Sameer Singh, Yejin Choi. Prompt Waywardness: The Curious Case of Discretized Interpretation of Continuous Prompts. *NAACL*, 2022.（43）
+- Omar Khattab, Arnav Singhvi, Paridhi Maheshwari 等. DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines. *ICLR*, 2024.（44）
+- Samir Khuller, Anna Moss, Joseph Naor. The Budgeted Maximum Coverage Problem. *Information Processing Letters*, 70(1), 1999.（14）
+- J. Kiefer. Optimum Experimental Designs. *Journal of the Royal Statistical Society, Series B*, 21(2), 1959.（37）
+- J. Kiefer, J. Wolfowitz. The Equivalence of Two Extremum Problems. *Canadian Journal of Mathematics*, 12, 1960.（37）
+- Niki Kilbertus, Mateo Rojas-Carulla, Giambattista Parascandolo, Moritz Hardt, Dominik Janzing, Bernhard Schölkopf. Avoiding Discrimination through Causal Reasoning. *NeurIPS*, 2017.（34）
+- Been Kim, Martin Wattenberg, Justin Gilmer, Carrie Cai, James Wexler, Fernanda Viégas, Rory Sayres. Interpretability Beyond Feature Attribution: Quantitative Testing with Concept Activation Vectors (TCAV). *ICML*, 2018.（27）
+- Hyun-Chul Kim, Zoubin Ghahramani. Bayesian Classifier Combination. *AISTATS*, 2012.（16）
+- Najoung Kim, Tal Linzen. COGS: A Compositional Generalization Challenge Based on Semantic Interpretation. *EMNLP*, 2020.（23）
+- Scott Kirkpatrick, C. Daniel Gelatt, Mario P. Vecchi. Optimization by Simulated Annealing. *Science*, 220(4598), 1983.（42）
+- Andreas Kirsch, Joost van Amersfoort, Yarin Gal. BatchBALD: Efficient and Diverse Batch Acquisition for Deep Bayesian Active Learning. *NeurIPS*, 2019.（41）
+- Leslie Kish. *Survey Sampling*. Wiley, 1965.（6、16、37）
+- Stephen Kleene. *Introduction to Metamathematics*. North-Holland, 1952.（0.7）
+- Johan de Kleer. An Assumption-Based TMS. *Artificial Intelligence*, 28(2), 1986.（31）
+- Johan de Kleer, Alan Mackworth, Raymond Reiter. Characterizing Diagnoses and Systems. *Artificial Intelligence*, 56, 1992.（31）
+- Johan de Kleer, Brian Williams. Diagnosing Multiple Faults. *Artificial Intelligence*, 32(1), 1987.（26、31）
+- Johan de Kleer, Brian Williams. Diagnosis with Behavioral Modes. *IJCAI*, 1989.（31）
+- Jon Kleinberg, Manish Raghavan. How Do Classifiers Induce Agents to Invest Effort Strategically? *ACM Transactions on Economics and Computation*, 8(4), 2020.（8）
+- Erich Peter Klement, Radko Mesiar, Endre Pap. *Triangular Norms*. Kluwer, 2000.（25）
+- Donald Knuth. *The Art of Computer Programming*, Vol. 4A: *Combinatorial Algorithms*, Part 1. Addison-Wesley, 2011.（0.8）
+- Pang Wei Koh, Thao Nguyen, Yew Siang Tang, Stephen Mussmann, Emma Pierson, Been Kim, Percy Liang. Concept Bottleneck Models. *ICML*, 2020.（27）
+- Ron Kohavi. A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection. *IJCAI*, 1995.（4）
+- Ron Kohavi, Diane Tang, Ya Xu. *Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing*. Cambridge University Press, 2020.（35、37）
+- Ron Kohavi, George John. Wrappers for Feature Subset Selection. *Artificial Intelligence*, 97, 1997.（14）
+- Issa Kohler-Hausmann. Eddie Murphy and the Dangers of Counterfactual Causal Thinking about Detecting Racial Discrimination. *Northwestern University Law Review*, 113, 2019.（34）
+- Daphne Koller, Nir Friedman. *Probabilistic Graphical Models: Principles and Techniques*. MIT Press, 2009.（27、33、41）
+- Andrey Kolmogorov. *Grundbegriffe der Wahrscheinlichkeitsrechnung*. Springer, 1933.（0.1）
+- Victoria Krakovna et al. Specification Gaming: The Flip Side of AI Ingenuity. DeepMind 博客, 2020.（45）
+- Stefan Kramer, Nada Lavrač, Peter Flach. Propositionalization Approaches to Relational Data Mining. In Sašo Džeroski, Nada Lavrač (eds.), *Relational Data Mining*, Springer, 2001.（24）
+- David Krantz, R. Duncan Luce, Patrick Suppes, Amos Tversky. *Foundations of Measurement*, Vol. I. Academic Press, 1971.（15）
+- Andreas Krause, Carlos Guestrin. Near-Optimal Nonmyopic Value of Information in Graphical Models. *UAI*, 2005.（14、41）
+- Andreas Krause, Daniel Golovin. Submodular Function Maximization. In *Tractability: Practical Approaches to Hard Problems*, Cambridge University Press, 2014.（14）
+- Emile van Krieken, Erman Acar, Frank van Harmelen. Analyzing Differentiable Fuzzy Logic Operators. *Artificial Intelligence*, 302, 2022.（25）
+- Klaus Krippendorff. *Content Analysis: An Introduction to Its Methodology*. Sage（多个版本）.（15）
+- Klaus Krippendorff. *Content Analysis: An Introduction to Its Methodology*, 4th ed. Sage, 2018.（18）
+- Satyapriya Krishna 等. The Disagreement Problem in Explainable Machine Learning: A Practitioner's Perspective. arXiv:2202.01602, 2022.（8）
+- Daniel Kroening, Ofer Strichman. *Decision Procedures: An Algorithmic Point of View*. Springer, 2008（第 2 版 2016）.（29）
+- Arie Kruglanski, Gerd Gigerenzer. Intuitive and Deliberate Judgments Are Based on Common Principles. *Psychological Review*, 118(1), 2011.（23）
+- Joseph Kruskal. Three-Way Arrays: Rank and Uniqueness of Trilinear Decompositions. *Linear Algebra and its Applications*, 18(2), 1977.（16）
+- Max Kuhn, Kjell Johnson. *Feature Engineering and Selection: A Practical Approach for Predictive Models*. CRC Press, 2019.（14）
+- Solomon Kullback, Richard Leibler. On Information and Sufficiency. *Annals of Mathematical Statistics*, 22(1), 1951.（0.4）
+- Aditya Kumar, Cassandra A. Cohen, William W. Cohen. Coding LLMs Can Be Harnessed to Learn Interpretable Models from Data. arXiv:2610.14006, 2026.（28）
+- I. Elizabeth Kumar, Suresh Venkatasubramanian, Carlos Scheidegger, Sorelle Friedler. Problems with Shapley-Value-Based Explanations as Feature Importance Measures. *ICML*, 2020.（36）
+- Sören R. Künzel, Jasjeet S. Sekhon, Peter J. Bickel, Bin Yu. Metalearners for Estimating Heterogeneous Treatment Effects Using Machine Learning. *PNAS*, 116(10), 2019.（35）
+- Eyal Kushilevitz, Yishay Mansour. Learning Decision Trees Using the Fourier Spectrum. *SIAM Journal on Computing*, 22(6), 1993.（9）
+- Matt J. Kusner, Joshua Loftus, Chris Russell, Ricardo Silva. Counterfactual Fairness. *NeurIPS*, 2017.（34）
+## L
+
+- Isaac Lage 等. Human Evaluation of Models Built for Interpretability. *HCOMP*, 2019.（8）
+- T. L. Lai, Herbert Robbins. Asymptotically Efficient Adaptive Allocation Rules. *Advances in Applied Mathematics*, 6(1), 1985.（39）
+- Brenden Lake, Marco Baroni. Generalization without Systematicity: On the Compositional Skills of Sequence-to-Sequence Recurrent Networks. *ICML*, 2018.（23）
+- Brenden Lake, Marco Baroni. Human-like Systematic Generalization through a Meta-Learning Neural Network. *Nature*, 623, 2023.（23）
+- Himabindu Lakkaraju, Ece Kamar, Rich Caruana, Jure Leskovec. Faithful and Customizable Explanations of Black Box Models. *AIES*, 2019.（20）
+- Himabindu Lakkaraju, Osbert Bastani. "How Do I Fool You?": Manipulating User Trust via Misleading Black Box Explanations. *AIES*, 2020.（20）
+- Himabindu Lakkaraju, Stephen Bach, Jure Leskovec. Interpretable Decision Sets: A Joint Framework for Description and Prediction. *Proceedings of KDD*, 2016.（8、12）
+- Christoph Lampert, Hannes Nickisch, Stefan Harmeling. Learning to Detect Unseen Object Classes by Between-Class Attribute Transfer. *CVPR*, 2009.（27）
+- Guillaume Lample, François Charton. Deep Learning for Symbolic Mathematics. *ICLR*, 2020.（23）
+- Ailsa Land, Alison Doig. An Automatic Method of Solving Discrete Programming Problems. *Econometrica*, 28(3), 1960.（0.5）
+- J. Richard Landis, Gary Koch. The Measurement of Observer Agreement for Categorical Data. *Biometrics*, 33(1), 1977.（15）
+- Sebastian Lapuschkin 等. Unmasking Clever Hans Predictors and Assessing What Machines Really Learn. *Nature Communications*, 10, 2019.（6）
+- Tor Lattimore, Csaba Szepesvári. *Bandit Algorithms*. Cambridge University Press, 2020.（39、40、43、46）
+- Tessa Lau, Steven Wolfman, Pedro Domingos, Daniel Weld. Programming by Demonstration Using Version Space Algebra. *Machine Learning*, 53, 2003.（29）
+- Marco Laumanns, Lothar Thiele, Kalyanmoy Deb, Eckart Zitzler. Combining Convergence and Diversity in Evolutionary Multiobjective Optimization. *Evolutionary Computation*, 10(3), 2002.（42）
+- Steffen L. Lauritzen. *Graphical Models*. Oxford University Press, 1996.（33）
+- Steffen L. Lauritzen, A. Philip Dawid, Birgitte N. Larsen, Hanns-Georg Leimer. Independence Properties of Directed Markov Fields. *Networks*, 1990.（33）
+- Nada Lavrač, Sašo Džeroski. *Inductive Logic Programming: Techniques and Applications*. Ellis Horwood, 1994.（24）
+- Nada Lavrač, Sašo Džeroski, Marko Grobelnik. Learning Nonrecursive Definitions of Relations with LINUS. *EWSL-91*, Lecture Notes in Computer Science 482, Springer, 1991.（24）
+- Jason Lee, Dennis Sun, Yuekai Sun, Jonathan Taylor. Exact Post-Selection Inference, with Application to the Lasso. *Annals of Statistics*, 44(3), 2016.（5）
+- Erich L. Lehmann, Joseph P. Romano. *Testing Statistical Hypotheses*, 3rd ed. Springer, 2005.（0.3、38）
+- Robert H. Lehr. Sixteen S-Squared over D-Squared: A Relation for Crude Sample Size Estimates. *Statistics in Medicine*, 11(8), 1992.（37）
+- Jure Leskovec, Andreas Krause, Carlos Guestrin, Christos Faloutsos, Jeanne VanBriesen, Natalie Glance. Cost-Effective Outbreak Detection in Networks. *KDD*, 2007.（14）
+- Brian Lester, Rami Al-Rfou, Noah Constant. The Power of Scale for Parameter-Efficient Prompt Tuning. *EMNLP*, 2021.（43）
+- Benjamin Letham, Cynthia Rudin, Tyler McCormick, David Madigan. Interpretable Classifiers Using Rules and Bayesian Analysis: Building a Better Stroke Prediction Model. *Annals of Applied Statistics*, 9(3), 2015.（12）
+- Leonid Levin. Universal Sequential Search Problems. *Problems of Information Transmission*, 9(3), 1973（俄文原文）.（0.6）
+- David Lewis. Causation. *Journal of Philosophy*, 70(17), 1973.（36）
+- David Lewis. *Counterfactuals*. Blackwell, 1973.（34）
+- David Lewis, William Gale. A Sequential Algorithm for Training Text Classifiers. *SIGIR*, 1994.（21、41）
+- Lihong Li, Wei Chu, John Langford, Robert E. Schapire. A Contextual-Bandit Approach to Personalized News Article Recommendation. *WWW*, 2010.（39）
+- Lihong Li, Wei Chu, John Langford, Xuanhui Wang. Unbiased Offline Evaluation of Contextual-bandit-based News Article Recommendation Algorithms. *WSDM*, 2011.（35、39）
+- Lisha Li, Kevin Jamieson, Giulia DeSalvo, Afshin Rostamizadeh, Ameet Talwalkar. Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization. *Journal of Machine Learning Research*, 18, 2018.（40）
+- Qing Li, Siyuan Huang, Yining Hong, Yixin Chen, Ying Nian Wu, Song-Chun Zhu. Closed Loop Neural-Symbolic Learning via Integrating Neural Perception, Grammar Parsing, and Symbolic Reasoning. *ICML*, 2020.（26）
+- Xiang Lisa Li, Percy Liang. Prefix-Tuning: Optimizing Continuous Prompts for Generation. *ACL*, 2021.（43）
+- Yujia Li 等. Competition-Level Code Generation with AlphaCode. *Science*, 378(6624), 2022.（29）
+- Ziyang Li, Jiani Huang, Mayur Naik. Scallop: A Language for Neurosymbolic Programming. *PLDI*, 2023.（25）
+- Mark Liffiton, Alessandro Previti, Ammar Malik, Joao Marques-Silva. Fast, Flexible MUS Enumeration. *Constraints*, 21(2), 2016.（31）
+- Mark Liffiton, Karem Sakallah. Algorithms for Computing Minimal Unsatisfiable Subsets of Constraints. *Journal of Automated Reasoning*, 40(1), 2008.（31）
+- Jimmy Lin, Chudi Zhong, Diane Hu, Cynthia Rudin, Margo Seltzer. Generalized and Scalable Optimal Sparse Decision Trees. *ICML*, 2020.（0.5、11、13）
+- Winston Lin. Agnostic Notes on Regression Adjustments to Experimental Data: Reexamining Freedman's Critique. *Annals of Applied Statistics*, 7(1), 2013.（35）
+- Jacobus van der Linden, Daniël Vos, Mathijs de Weerdt, Sicco Verwer, Emir Demirović. Optimal or Greedy Decision Trees? Revisiting their Objectives, Tuning, and Performance. arXiv, 2024.（11）
+- Dennis V. Lindley. On a Measure of the Information Provided by an Experiment. *Annals of Mathematical Statistics*, 27(4), 1956.（41、46）
+- Nathan Linial, Yishay Mansour, Noam Nisan. Constant Depth Circuits, Fourier Transform, and Learnability. *Journal of the ACM*, 40(3), 1993.（9）
+- Peter Lipton. Contrastive Explanation. *Royal Institute of Philosophy Supplement*, 27, 1990.（34）
+- Zachary C. Lipton, Jacob Steinhardt. Troubling Trends in Machine Learning Scholarship. *ACM Queue*, 17(1), 2019.（48）
+- Zachary Lipton. The Mythos of Model Interpretability. *Communications of the ACM*, 61(10), 2018.（8）
+- Zachary Lipton, Yu-Xiang Wang, Alexander Smola. Detecting and Correcting for Label Shift with Black Box Predictors. *ICML*, 2018.（6）
+- Nick Littlestone. Learning Quickly When Irrelevant Attributes Abound: A New Linear-Threshold Algorithm. *Machine Learning*, 2(4), 1988.（29、46）
+- Jiachang Liu, Dinghan Shen, Yizhe Zhang, Bill Dolan, Lawrence Carin, Weizhu Chen. What Makes Good In-Context Examples for GPT-3? *DeeLIO Workshop*, 2022.（43）
+- Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang. Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation. *NeurIPS*, 2023.（29）
+- Pengfei Liu, Weizhe Yuan, Jinlan Fu, Zhengbao Jiang, Hiroaki Hayashi, Graham Neubig. Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing. *ACM Computing Surveys*, 2023.（43）
+- John Lloyd. Declarative Error Diagnosis. *New Generation Computing*, 5, 1987.（31）
+- John Lloyd. *Foundations of Logic Programming*, 2nd ed. Springer, 1987.（24）
+- Fan Long, Martin Rinard. An Analysis of the Search Spaces for Generate and Validate Patch Generation Systems. *ICSE*, 2016.（32）
+- Manuel López-Ibáñez, Jérémie Dubois-Lacoste, Leslie Pérez Cáceres, Mauro Birattari, Thomas Stützle. The irace Package: Iterated Racing for Automatic Algorithm Configuration. *Operations Research Perspectives*, 3, 2016.（40）
+- David Lopez-Paz, Léon Bottou, Bernhard Schölkopf, Vladimir Vapnik. Unifying Distillation and Privileged Information. *ICLR*, 2016.（22）
+- David Lopez-Paz, Maxime Oquab. Revisiting Classifier Two-Sample Tests. *ICLR*, 2017.（6）
+- Frederic Lord, Melvin Novick. *Statistical Theories of Mental Test Scores*. Addison-Wesley, 1968.（15）
+- Daniel Lowd, Christopher Meek. Adversarial Learning. *KDD*, 2005.（21）
+- Yao Lu, Max Bartolo, Alastair Moore, Sebastian Riedel, Pontus Stenetorp. Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity. *ACL*, 2022.（18、43）
+- Mario Lucic, Karol Kurach, Marcin Michalski, Sylvain Gelly, Olivier Bousquet. Are GANs Created Equal? A Large-Scale Study. *NeurIPS*, 2018.（48）
+- Josh Magnus Ludan, Qing Lyu, Yue Yang, Liam Dugan, Mark Yatskar, Chris Callison-Burch. Interpretable-by-Design Text Classification with Iteratively Generated Concept Bottleneck. arXiv:2310.19660, 2023.（27）
+- Scott Lundberg, Su-In Lee. A Unified Approach to Interpreting Model Predictions. *NIPS*, 2017.（8）
+## M
+
+- David MacKay. *Information Theory, Inference, and Learning Algorithms*. Cambridge University Press, 2003.（0.4、3、7）
+- Aman Madaan 等. Self-Refine: Iterative Refinement with Self-Feedback. *NeurIPS*, 2023；Noah Shinn 等. Reflexion: Language Agents with Verbal Reinforcement Learning. *NeurIPS*, 2023.（44）
+- Anita Mahinpei, Justin Clark, Isaac Lage, Finale Doshi-Velez, Weiwei Pan. Promises and Pitfalls of Black-Box Concept Learning Models. ICML 2021 可解释 AI 研讨会论文（arXiv:2106.13314）.（27）
+- Robin Manhaeve, Giuseppe Marra, Luc De Raedt. Approximate Inference for Neural Probabilistic Logic Programming. *KR*, 2021.（25）
+- Robin Manhaeve, Sebastijan Dumančić, Angelika Kimmig, Thomas Demeester, Luc De Raedt. DeepProbLog: Neural Probabilistic Logic Programming. *NeurIPS*, 2018.（23、25、26）
+- David Manheim, Scott Garrabrant. Categorizing Variants of Goodhart's Law. arXiv:1803.04585, 2018.（45）
+- Zohar Manna, Richard Waldinger. A Deductive Approach to Program Synthesis. *ACM Transactions on Programming Languages and Systems*, 2(1), 1980.（29）
+- Shie Mannor, John N. Tsitsiklis. The Sample Complexity of Exploration in the Multi-Armed Bandit Problem. *Journal of Machine Learning Research*, 5, 2004.（40）
+- Charles F. Manski. *Partial Identification of Probability Distributions*. Springer, 2003.（47）
+- Jiayuan Mao, Chuang Gan, Pushmeet Kohli, Joshua Tenenbaum, Jiajun Wu. The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences from Natural Supervision. *ICLR*, 2019.（23）
+- Emanuele Marconato, Stefano Teso, Antonio Vergari, Andrea Passerini. Not All Neuro-Symbolic Concepts Are Created Equal: Analysis and Mitigation of Reasoning Shortcuts. *NeurIPS*, 2023.（25）
+- Gary Marcus. The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence. arXiv:2002.06177, 2020.（23）
+- Ruth Marcus, Eric Peritz, K. Ruben Gabriel. On Closed Testing Procedures with Special Reference to Ordered Analysis of Variance. *Biometrika*, 63, 1976.（38）
+- Andrei Margeloiu, Matthew Ashman, Umang Bhatt, Yanzhi Chen, Mateja Jamnik, Adrian Weller. Do Concept Bottleneck Models Learn as Intended? ICLR 2021 负责任 AI 研讨会论文.（27）
+- Oded Maron, Andrew W. Moore. Hoeffding Races: Accelerating Model Selection Search for Classification and Function Approximation. *NIPS*（第 6 卷）, 1994.（40）
+- Oded Maron, Andrew W. Moore. The Racing Algorithm: Model Selection for Lazy Learners. *Artificial Intelligence Review*, 11, 1997.（40）
+- João Marques-Silva, Karem Sakallah. GRASP: A Search Algorithm for Propositional Satisfiability. *IEEE Transactions on Computers*, 48(5), 1999.（0.7）
+- Charles Marx, Flavio Calmon, Berk Ustun. Predictive Multiplicity in Classification. *ICML*, 2020.（13）
+- Pascal Massart. Some Applications of Concentration Inequalities to Statistics. *Annales de la Faculté des Sciences de Toulouse*, 9(2), 2000.（2）
+- Andreas Maurer. A Note on the PAC Bayesian Theorem. arXiv:cs/0411099, 2004.（0.4、3）
+- Andreas Maurer, Massimiliano Pontil. Empirical Bernstein Bounds and Sample Variance Penalization. *COLT*, 2009.（0.2、4、40）
+- David McAllester. Some PAC-Bayesian Theorems. *COLT*, 1998（期刊版 *Machine Learning*, 37(3), 1999）；PAC-Bayesian Model Averaging. *COLT*, 1999.（3、46）
+- Colin McDiarmid. On the Method of Bounded Differences. *Surveys in Combinatorics, 1989*, London Mathematical Society Lecture Note Series 141, Cambridge University Press.（0.2、2）
+- Geoffrey McLachlan, Thriyambakam Krishnan. *The EM Algorithm and Extensions*, 2nd ed. Wiley, 2008.（16）
+- Kenneth McMillan. Interpolation and SAT-Based Model Checking. *CAV*, 2003.（30）
+- Kenneth McMillan. Lazy Abstraction with Interpolants. *CAV*, 2006.（30）
+- Quinn McNemar. Note on the Sampling Error of the Difference between Correlated Proportions or Percentages. *Psychometrika*, 12(2), 1947.（0.3、4、18）
+- Hayden McTavish, Chudi Zhong, Reto Achermann, Ilias Karimalis, Jacques Chen, Cynthia Rudin, Margo Seltzer. Fast Sparse Decision Tree Optimization via Reference Ensembles. *AAAI*, 2022.（11）
+- Sergey Mechtaev, Jooyong Yi, Abhik Roychoudhury. Angelix: Scalable Multiline Program Patch Synthesis via Symbolic Analysis. *ICSE*, 2016.（32）
+- Sergey Mechtaev, Jooyong Yi, Abhik Roychoudhury. DirectFix: Looking for Simple Program Repairs. *ICSE*, 2015.（32）
+- Christopher Meek. Causal Inference and Causal Explanation with Background Knowledge. *UAI*, 1995.（33）
+- Christopher Meek. Strong Completeness and Faithfulness in Bayesian Networks. *UAI*, 1995.（33）
+- Nicolai Meinshausen, Peter Bühlmann. Stability Selection. *Journal of the Royal Statistical Society B*, 72(4), 2010.（14）
+- Gábor Melis, Chris Dyer, Phil Blunsom. On the State of the Art of Evaluation in Neural Language Models. *ICLR*, 2018.（48）
+- Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov. Locating and Editing Factual Associations in GPT. *NeurIPS*, 2022.（36）
+- Aditya Krishna Menon, Ankit Singh Rawat, Sashank Reddi, Seungyeon Kim, Sanjiv Kumar. A Statistical Perspective on Distillation. *ICML*, 2021.（19）
+- William Meredith. Measurement Invariance, Factor Analysis and Factorial Invariance. *Psychometrika*, 58(4), 1993.（15）
+- Samuel Messick. Validity of Psychological Assessment. *American Psychologist*, 50(9), 1995.（15）
+- Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller, Edward Teller. Equation of State Calculations by Fast Computing Machines. *Journal of Chemical Physics*, 21(6), 1953.（7）
+- Ryszard Michalski. On the Quasi-Minimal Solution of the General Covering Problem. *Proceedings of the 5th International Symposium on Information Processing (FCIP 69)*, 1969.（12）
+- Kaisa Miettinen. *Nonlinear Multiobjective Optimization*. Kluwer, 1999.（42）
+- John Miller, Smitha Milli, Moritz Hardt. Strategic Classification is Causal Modeling in Disguise. *ICML*, 2020.（47）
+- Tim Miller. Contrastive Explanation: A Structural-Model Approach. *The Knowledge Engineering Review*, 36, 2021.（34）
+- Tim Miller. Explanation in Artificial Intelligence: Insights from the Social Sciences. *Artificial Intelligence*, 267, 2019.（8、34）
+- Smitha Milli, Ludwig Schmidt, Anca Dragan, Moritz Hardt. Model Reconstruction from Model Explanations. *FAT\**, 2019.（8、21）
+- Sewon Min, Xinxi Lyu, Ari Holtzman, Mikel Artetxe, Mike Lewis, Hannaneh Hajishirzi, Luke Zettlemoyer. Rethinking the Role of Demonstrations: What Makes In-Context Learning Work? *EMNLP*, 2022.（43）
+- John Mingers. An Empirical Comparison of Pruning Methods for Decision Tree Induction. *Machine Learning*, 4(2), 1989.（10）
+- Michel Minoux. Accelerated Greedy Algorithms for Maximizing Submodular Set Functions. *Optimization Techniques*, LNCS 7, 1978.（14）
+- Marvin Minsky, Seymour Papert. *Perceptrons*. MIT Press, 1969.（9）
+- Seyed Iman Mirzadeh, Mehrdad Farajtabar, Ang Li, Nir Levine, Akihiro Matsukawa, Hassan Ghasemzadeh. Improved Knowledge Distillation via Teacher Assistant. *AAAI*, 2020.（19）
+- Tom M. Mitchell. Generalization as Search. *Artificial Intelligence*, 18(2), 1982.（29）
+- Michael Mitzenmacher, Eli Upfal. *Probability and Computing*. Cambridge University Press, 2005（第 2 版 2017）.（0.2）
+- Volodymyr Mnih, Csaba Szepesvári, Jean-Yves Audibert. Empirical Bernstein Stopping. *ICML*, 2008.（40）
+- Hossein Mobahi, Mehrdad Farajtabar, Peter Bartlett. Self-Distillation Amplifies Regularization in Hilbert Space. *NeurIPS*, 2020.（19）
+- Jonas Mockus. On Bayesian Methods for Seeking the Extremum. In *Optimization Techniques: IFIP Technical Conference*, Springer, 1975.（42）
+- Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar. *Foundations of Machine Learning*, 2nd ed. MIT Press, 2018.（1、2）
+- Christoph Molnar. *Interpretable Machine Learning*, 2nd ed. 在线出版, 2022.（8、20、27）
+- Christoph Molnar. *Interpretable Machine Learning*（在线书，多个版本）.（13）
+- Martin Monperrus. Automatic Software Repair: A Bibliography. *ACM Computing Surveys*, 51(1), 2018.（32）
+- Douglas C. Montgomery. *Design and Analysis of Experiments*. Wiley（多个版本）.（37）
+- Seokhyeon Moon, Yunho Kim, Moonzoo Kim, Shin Yoo. Ask the Mutants: Mutating Faulty Programs for Fault Localization. *ICST*, 2014.（32）
+- John X. Morris, Chandan Singh, Alexander M. Rush, Jianfeng Gao, Yuntian Deng. Tree Prompting: Efficient Task Adaptation without Fine-Tuning. *EMNLP*, 2023.（28）
+- Tim P. Morris, Ian R. White, Michael J. Crowther. Using Simulation Studies to Evaluate Statistical Methods. *Statistics in Medicine*, 38(11), 2019.（48）
+- Matthew Moskewicz, Conor Madigan, Ying Zhao, Lintao Zhang, Sharad Malik. Chaff: Engineering an Efficient SAT Solver. *DAC*, 2001.（0.7）
+- Leonardo de Moura, Nikolaj Bjørner. Z3: An Efficient SMT Solver. *TACAS*, 2008.（29）
+- Jean-Baptiste Mouret, Jeff Clune. Illuminating Search Spaces by Mapping Elites. arXiv:1504.04909, 2015.（42）
+- Stephen Muggleton. Inductive Logic Programming. *New Generation Computing*, 8(4), 1991.（24）
+- Stephen Muggleton. Inverse Entailment and Progol. *New Generation Computing*, 13(3–4), 1995.（24）
+- Stephen Muggleton, Cao Feng. Efficient Induction of Logic Programs. *Proceedings of the First Conference on Algorithmic Learning Theory*, 1990.（24）
+- Stephen Muggleton, Dianhuan Lin, Alireza Tamaddoni-Nezhad. Meta-Interpretive Learning of Higher-Order Dyadic Datalog: Predicate Invention Revisited. *Machine Learning*, 100(1), 2015.（24）
+- Stephen Muggleton, Luc De Raedt. Inductive Logic Programming: Theory and Methods. *Journal of Logic Programming*, 19–20, 1994.（24）
+- Stephen Muggleton, Wray Buntine. Machine Invention of First-Order Predicates by Inverting Resolution. *Proceedings of ICML*, 1988.（24）
+- Rafael Müller, Simon Kornblith, Geoffrey Hinton. When Does Label Smoothing Help? *NeurIPS*, 2019.（19）
+- Allan Murphy. A New Vector Partition of the Probability Score. *Journal of Applied Meteorology*, 12, 1973.（7）
+- Kevin Murphy. *Probabilistic Machine Learning: An Introduction*. MIT Press, 2022.（17）
+- Sreerama Murthy, Steven Salzberg. Lookahead and Pathology in Decision Tree Induction. *IJCAI*, 1995.（10）
+- Kevin Musgrave, Serge Belongie, Ser-Nam Lim. A Metric Learning Reality Check. *ECCV*, 2020.（48）
+## N
+
+- Mahdi Pakdaman Naeini, Gregory Cooper, Milos Hauskrecht. Obtaining Well Calibrated Probabilities Using Bayesian Binning. *AAAI*, 2015.（7）
+- Aakanksha Naik 等. Stress Test Evaluation for Natural Language Inference. *COLING*, 2018.（6）
+- Lee Naish, Hua Jie Lee, Kotagiri Ramamohanarao. A Model for Spectra-based Software Diagnosis. *ACM Transactions on Software Engineering and Methodology*, 20(3), 2011.（32）
+- Jaehyun Nam 等. Optimized Feature Generation for Tabular Data via LLMs with Decision Tree Reasoning. *NeurIPS*, 2024.（14、28）
+- Arvind Narayanan, Vitaly Shmatikov. Robust De-anonymization of Large Sparse Datasets. *IEEE Symposium on Security and Privacy*, 2008.（48）
+- Nina Narodytska, Alexey Ignatiev, Filipe Pereira, Joao Marques-Silva. Learning Optimal Decision Trees with SAT. *IJCAI*, 2018.（11）
+- Nagarajan Natarajan, Inderjit Dhillon, Pradeep Ravikumar, Ambuj Tewari. Learning with Noisy Labels. *Advances in Neural Information Processing Systems* 26, 2013.（15）
+- George Nemhauser, Laurence Wolsey, Marshall Fisher. An Analysis of Approximations for Maximizing Submodular Set Functions—I. *Mathematical Programming*, 14, 1978.（12、14）
+- Anil Nerode. Linear Automaton Transformations. *Proceedings of the American Mathematical Society*, 9, 1958.（30）
+- Frank Neumann, Carsten Witt. *Bioinspired Computation in Combinatorial Optimization: Algorithms and Their Computational Complexity*. Springer, 2010.（42）
+- Jerzy Neyman. On the Two Different Aspects of the Representative Method. *Journal of the Royal Statistical Society*, 97(4), 1934.（37）
+- Hoang Duong Thien Nguyen, Dawei Qi, Abhik Roychoudhury, Satish Chandra. SemFix: Program Repair via Semantic Analysis. *ICSE*, 2013.（32）
+- Alexandru Niculescu-Mizil, Rich Caruana. Predicting Good Probabilities with Supervised Learning. *ICML*, 2005.（7）
+- Xinkun Nie, Xiaoying Tian, Jonathan Taylor, James Zou. Why Adaptively Collected Data Have Negative Bias and How to Correct for It. *AISTATS*, 2018.（39）
+- Flemming Nielson, Hanne Riis Nielson, Chris Hankin. *Principles of Program Analysis*. Springer, 1999.（30）
+- Shan-Hwei Nienhuys-Cheng, Ronald de Wolf. *Foundations of Inductive Logic Programming*. Lecture Notes in Artificial Intelligence 1228, Springer, 1997.（24）
+- Siegfried Nijssen, Elisa Fromont. Mining Optimal Decision Trees from Itemset Lattices. *KDD*, 2007.（0.5、11）
+- Siegfried Nijssen, Elisa Fromont. Optimal Constraint-Based Decision Tree Induction from Itemset Lattices. *Data Mining and Knowledge Discovery*, 21(1), 2010.（11）
+- Shmuel Nitzan, Jacob Paroush. Optimal Decision Rules in Uncertain Dichotomous Choice Situations. *International Economic Review*, 23(2), 1982.（16）
+- Jorge Nocedal, Stephen Wright. *Numerical Optimization*, 2nd ed. Springer, 2006.（0.5）
+- Curtis G. Northcutt, Anish Athalye, Jonas Mueller. Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks. *NeurIPS Datasets and Benchmarks*, 2021.（45）
+- Brian A. Nosek, Charles R. Ebersole, Alexander C. DeHaven, David T. Mellor. The Preregistration Revolution. *PNAS*, 115(11), 2018.（5、37）
+- Melvin Novick, Charles Lewis. Coefficient Alpha and the Reliability of Composite Measurements. *Psychometrika*, 32(1), 1967.（15）
+- Alexander Novikov 等. AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery. 技术报告, 2025.（44）
+## O
+
+- Peter C. O'Brien, Thomas R. Fleming. A Multiple Testing Procedure for Clinical Trials. *Biometrics*, 35(3), 1979.（40）
+- Ryan O'Donnell. *Analysis of Boolean Functions*. Cambridge University Press, 2014.（9）
+- Tuomas Oikarinen, Subhro Das, Lam Nguyen, Tsui-Wei Weng. Label-Free Concept Bottleneck Models. *ICLR*, 2023.（27）
+- OpenAI. GPT-4 Technical Report. arXiv:2303.08774, 2023.（7）
+- OpenAI. Introducing SWE-bench Verified. 技术报告与博客, 2024.（32）
+- Krista Opsahl-Ong, Michael J. Ryan, Josh Purtell, David Broman, Christopher Potts, Matei Zaharia, Omar Khattab. Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs. *EMNLP*, 2024.（44）
+- Tribhuvanesh Orekondy, Bernt Schiele, Mario Fritz. Knockoff Nets: Stealing Functionality of Black-Box Models. *CVPR*, 2019.（21）
+- Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori Hashimoto. Proving Test Set Contamination in Black Box Language Models. *ICLR*, 2024.（45）
+## P
+
+- Giulia Pagallo, David Haussler. Boolean Feature Discovery in Empirical Learning. *Machine Learning*, 5(1), 1990.（9、12）
+- Robert Paige, Robert Tarjan. Three Partition Refinement Algorithms. *SIAM Journal on Computing*, 16(6), 1987.（30）
+- Alain Pajor. *Sous-espaces $\ell_1^n$ des espaces de Banach*. Hermann, 1985.（2）
+- Mike Papadakis, Yves Le Traon. Metallaxis-FL: Mutation-based Fault Localization. *Software Testing, Verification and Reliability*, 2015.（32）
+- Christos H. Papadimitriou, John N. Tsitsiklis. The Complexity of Markov Decision Processes. *Mathematics of Operations Research*, 1987.（47）
+- Harris Papadopoulos 等. Inductive Confidence Machines for Regression. *ECML*, 2002.（7）
+- Chris Parnin, Alessandro Orso. Are Automated Debugging Techniques Actually Helping Programmers? *ISSTA*, 2011.（32）
+- Rebecca Passonneau, Bob Carpenter. The Benefits of a Model of Annotation. *Transactions of the ACL*, 2, 2014.（16）
+- Giorgio Patrini, Alessandro Rozza, Aditya Krishna Menon, Richard Nock, Lizhen Qu. Making Deep Neural Networks Robust to Label Noise: A Loss Correction Approach. *CVPR*, 2017.（15）
+- Silviu Paun, Bob Carpenter, Jon Chamberlain, Dirk Hovy, Udo Kruschwitz, Massimo Poesio. Comparing Bayesian Models of Annotation. *Transactions of the ACL*, 6, 2018.（16）
+- Judea Pearl. Causal Diagrams for Empirical Research. *Biometrika*, 82(4), 1995.（33）
+- Judea Pearl. *Causality: Models, Reasoning, and Inference*. Cambridge University Press, 2000（第 2 版 2009）.（33）
+- Judea Pearl. *Causality: Models, Reasoning, and Inference*. 2nd ed. Cambridge University Press, 2009.（34、36、46）
+- Judea Pearl. Probabilities of Causation: Three Counterfactual Interpretations and Their Identification. *Synthese*, 121, 1999.（34）
+- Judea Pearl. The Seven Tools of Causal Inference, with Reflections on Machine Learning. *Communications of the ACM*, 62(3), 2019.（34）
+- Judea Pearl, Dana Mackenzie. *The Book of Why*. Basic Books, 2018.（33）
+- Judea Pearl, Dana Mackenzie. *The Book of Why: The New Science of Cause and Effect*. Basic Books, 2018.（34）
+- Judea Pearl, Madelyn Glymour, Nicholas P. Jewell. *Causal Inference in Statistics: A Primer*. Wiley, 2016.（33、34）
+- Charles S. Peirce. Deduction, Induction, and Hypothesis. *Popular Science Monthly*, 13, 1878.（26）
+- Hanchuan Peng, Fuhui Long, Chris Ding. Feature Selection Based on Mutual Information: Criteria of Max-Dependency, Max-Relevance, and Min-Redundancy. *IEEE TPAMI*, 27(8), 2005.（14）
+- Yun Peng, James Reggia. *Abductive Inference Models for Diagnostic Problem-Solving*. Springer, 1990.（31）
+- Ethan Perez 等. Discovering Language Model Behaviors with Model-Written Evaluations. arXiv:2212.09251, 2022.（18）
+- Claudia Perlich, Foster Provost, Jeffrey Simonoff. Tree Induction vs. Logistic Regression: A Learning-Curve Analysis. *Journal of Machine Learning Research*, 4, 2003.（4）
+- Jonas Peters, Dominik Janzing, Bernhard Schölkopf. *Elements of Causal Inference*. MIT Press, 2017.（6、34、36）
+- Jonas Peters, Dominik Janzing, Bernhard Schölkopf. *Elements of Causal Inference: Foundations and Learning Algorithms*. MIT Press, 2017.（33）
+- Jonas Peters, Peter Bühlmann, Nicolai Meinshausen. Causal Inference by Using Invariant Prediction: Identification and Confidence Intervals. *Journal of the Royal Statistical Society, Series B*, 78(5), 2016.（6、33）
+- Joshua Peterson, Ruairidh Battleday, Thomas Griffiths, Olga Russakovsky. Human Uncertainty Makes Classification More Robust. *ICCV*, 2019.（16）
+- Pouya Pezeshkpour, Estevam Hruschka. Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions. arXiv:2308.11483, 2023.（18）
+- Joelle Pineau 等. Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program). *Journal of Machine Learning Research*, 22, 2021.（48）
+- Leonard Pitt, Leslie Valiant. Computational Limitations on Learning from Examples. *Journal of the ACM*, 35(4), 1988.（9）
+- R. L. Plackett, J. P. Burman. The Design of Optimum Multifactorial Experiments. *Biometrika*, 33(4), 1946.（37）
+- John Platt. Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods. In *Advances in Large Margin Classifiers*, MIT Press, 1999.（7）
+- John R. Platt. Strong Inference. *Science*, 146(3642), 1964.（48）
+- Gordon Plotkin. A Note on Inductive Generalization. *Machine Intelligence 5*, Edinburgh University Press, 1970.（24）
+- Stuart J. Pocock. Group Sequential Methods in the Design and Analysis of Clinical Trials. *Biometrika*, 64(2), 1977.（40）
+- Oleksandr Polozov, Sumit Gulwani. FlashMeta: A Framework for Inductive Program Synthesis. *OOPSLA*, 2015.（29）
+- David Poole. Probabilistic Horn Abduction and Bayesian Networks. *Artificial Intelligence*, 64(1), 1993.（26）
+- Karl Popper. *The Logic of Scientific Discovery*. Hutchinson, 1959（德文原版 *Logik der Forschung*, 1934）.（48）
+- Forough Poursabzi-Sangdeh, Daniel Goldstein, Jake Hofman, Jennifer Wortman Vaughan, Hanna Wallach. Manipulating and Measuring Model Interpretability. *CHI*, 2021.（8）
+- Warren B. Powell, Ilya O. Ryzhov. *Optimal Learning*. Wiley, 2012.（41）
+- Reid Pryzant, Dan Iter, Jerry Li, Yin Tat Lee, Chenguang Zhu, Michael Zeng. Automatic Prompt Optimization with "Gradient Descent" and Beam Search. *EMNLP*, 2023.（43）
+- Friedrich Pukelsheim. *Optimal Design of Experiments*. Wiley, 1993.（37）
+## Q
+
+- Zichao Qi, Fan Long, Sara Achour, Martin Rinard. An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems. *ISSTA*, 2015.（32）
+- Linlu Qiu 等. Phenomenal Yet Puzzling: Testing Inductive Reasoning Capabilities of Language Models with Hypothesis Refinement. *Proceedings of ICLR*, 2024.（24）
+- J. Ross Quinlan. *C4.5: Programs for Machine Learning*. Morgan Kaufmann, 1993.（0.4、10）
+- J. Ross Quinlan. Determinate Literals in Inductive Logic Programming. *Proceedings of IJCAI*, 1991.（24）
+- J. Ross Quinlan. Improved Use of Continuous Attributes in C4.5. *Journal of Artificial Intelligence Research*, 4, 1996.（10）
+- J. Ross Quinlan. Induction of Decision Trees. *Machine Learning*, 1(1), 1986.（0.4、10）
+- J. Ross Quinlan. Learning Logical Definitions from Relations. *Machine Learning*, 5(3), 1990.（12、24）
+- J. Ross Quinlan. MDL and Categorical Theories (Continued). *Proceedings of ICML*, 1995.（12）
+- J. Ross Quinlan. Simplifying Decision Trees. *International Journal of Man-Machine Studies*, 27(3), 1987.（10）
+- J. Ross Quinlan, R. Mike Cameron-Jones. FOIL: A Midterm Report. *Proceedings of ECML*, 1993.（24）
+- Joaquin Quiñonero-Candela, Masashi Sugiyama, Anton Schwaighofer, Neil Lawrence（编）. *Dataset Shift in Machine Learning*. MIT Press, 2009.（6）
+## R
+
+- Stephan Rabanser, Stephan Günnemann, Zachary Lipton. Failing Loudly: An Empirical Study of Methods for Detecting Dataset Shift. *NeurIPS*, 2019.（6）
+- Michael Rabin. Fingerprinting by Random Polynomials. Technical Report, Harvard University, 1981.（0.8）
+- Roy Radner, Joseph Stiglitz. A Nonconcavity in the Value of Information. In *Bayesian Models in Economic Theory*, North-Holland, 1984.（41）
+- Luc De Raedt. *Logical and Relational Learning*. Springer, 2008.（24）
+- Luc De Raedt. Logical Settings for Concept-Learning. *Artificial Intelligence*, 95(1), 1997.（24）
+- Luc De Raedt, Angelika Kimmig, Hannu Toivonen. ProbLog: A Probabilistic Prolog and Its Application in Link Discovery. *IJCAI*, 2007.（25）
+- Luc De Raedt, Kristian Kersting, Sriraam Natarajan, David Poole. *Statistical Relational Artificial Intelligence: Logic, Probability, and Computation*. Morgan & Claypool, 2016.（25）
+- Howard Raiffa, Robert Schlaifer. *Applied Statistical Decision Theory*. Harvard University, 1961.（41）
+- Vikram Ramaswamy, Sunnie Kim, Ruth Fong, Olga Russakovsky. Overlooked Factors in Concept-based Explanations: Dataset Choice, Concept Learnability, and Human Capability. *CVPR*, 2023.（27）
+- Aaditya Ramdas, Fanny Yang, Martin J. Wainwright, Michael I. Jordan. Online Control of the False Discovery Rate with Decaying Memory. *NeurIPS*, 2017.（38）
+- Aaditya Ramdas, Peter Grünwald, Vladimir Vovk, Glenn Shafer. Game-Theoretic Statistics and Safe Anytime-Valid Inference. *Statistical Science*, 2023.（40）
+- Aaditya Ramdas, Tijana Zrnic, Martin J. Wainwright, Michael I. Jordan. SAFFRON: An Adaptive Algorithm for Online Control of the False Discovery Rate. *ICML*, 2018.（38）
+- Carl Edward Rasmussen, Christopher K. I. Williams. *Gaussian Processes for Machine Learning*. MIT Press, 2006.（42）
+- Alexander Ratner, Braden Hancock, Jared Dunnmon, Frederic Sala, Shreyash Pandey, Christopher Ré. Training Complex Models with Multi-Task Weak Supervision. *AAAI*, 2019.（17）
+- Alexander Ratner, Christopher De Sa, Sen Wu, Daniel Selsam, Christopher Ré. Data Programming: Creating Large Training Sets, Quickly. *NeurIPS*, 2016.（17）
+- Alexander Ratner, Stephen Bach, Henry Ehrenberg, Jason Fries, Sen Wu, Christopher Ré. Snorkel: Rapid Training Data Creation with Weak Supervision. *Proceedings of the VLDB Endowment*, 11(3), 2017.（17）
+- Vikas Raykar, Shipeng Yu, Linda Zhao, Gerardo Valadez, Charles Florin, Luca Bogoni, Linda Moy. Learning From Crowds. *Journal of Machine Learning Research*, 11, 2010.（16）
+- Ingo Rechenberg. *Evolutionsstrategie: Optimierung technischer Systeme nach Prinzipien der biologischen Evolution*. Frommann-Holzboog, 1973.（42）
+- Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, Vaishaal Shankar. Do ImageNet Classifiers Generalize to ImageNet? *ICML*, 2019.（45、47）
+- Raymond Reiter. A Theory of Diagnosis from First Principles. *Artificial Intelligence*, 32(1), 1987.（26、31）
+- Raymond Reiter. On Closed World Data Bases. In H. Gallaire, J. Minker (eds.), *Logic and Data Bases*, Plenum, 1978.（0.7）
+- Marco Tulio Ribeiro, Sameer Singh, Carlos Guestrin. Anchors: High-Precision Model-Agnostic Explanations. *AAAI*, 2018.（8）
+- Marco Tulio Ribeiro, Sameer Singh, Carlos Guestrin. "Why Should I Trust You?": Explaining the Predictions of Any Classifier. *KDD*, 2016.（8）
+- Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh. Beyond Accuracy: Behavioral Testing of NLP Models with CheckList. *ACL*, 2020.（6）
+- Matthew Richardson, Pedro Domingos. Markov Logic Networks. *Machine Learning*, 62(1–2), 2006.（25）
+- Brian Ripley. *Pattern Recognition and Neural Networks*. Cambridge University Press, 1996.（10）
+- Jorma Rissanen. Modeling by Shortest Data Description. *Automatica*, 14(5), 1978.（3）
+- Ronald Rivest. Learning Decision Lists. *Machine Learning*, 2(3), 1987.（0.7、9、12）
+- Ronald Rivest, Robert Schapire. Inference of Finite Automata Using Homing Sequences. *Information and Computation*, 103(2), 1993.（30）
+- Herbert Robbins. A Remark on Stirling's Formula. *The American Mathematical Monthly*, 62(1), 1955.（0.8）
+- Herbert Robbins. Some Aspects of the Sequential Design of Experiments. *Bulletin of the American Mathematical Society*, 58(5), 1952.（39）
+- Christian Robert, George Casella. *Monte Carlo Statistical Methods*, 2nd ed. Springer, 2004.（7、28）
+- James M. Robins, Andrea Rotnitzky, Lue Ping Zhao. Estimation of Regression Coefficients When Some Regressors Are Not Always Observed. *Journal of the American Statistical Association*, 89(427), 1994.（35）
+- James M. Robins, Richard Scheines, Peter Spirtes, Larry Wasserman. Uniform Consistency in Causal Inference. *Biometrika*, 2003.（33）
+- James M. Robins, Sander Greenland. The Probability of Causation under a Stochastic Model for Individual Risk. *Biometrics*, 45, 1989.（34）
+- John Alan Robinson. A Machine-Oriented Logic Based on the Resolution Principle. *Journal of the ACM*, 12(1), 1965.（0.7）
+- Rebecca Roelofs 等. A Meta-Analysis of Overfitting in Machine Learning. *NeurIPS*, 2019.（5、47）
+- Walter Rogan, Beth Gladen. Estimating Prevalence from the Results of a Screening Test. *American Journal of Epidemiology*, 107(1), 1978.（16）
+- Anna Rohrbach, Lisa Anne Hendricks, Kaylee Burns, Trevor Darrell, Kate Saenko. Object Hallucination in Image Captioning. *EMNLP*, 2018.（18）
+- Yaniv Romano, Matteo Sesia, Emmanuel Candès. Classification with Valid and Adaptive Coverage. *NeurIPS*, 2020.（7）
+- Bernardino Romera-Paredes 等. Mathematical Discoveries from Program Search with Large Language Models. *Nature*, 625, 2024.（44）
+- Kenneth Rosen. *Discrete Mathematics and Its Applications*, 8th ed. McGraw-Hill, 2019.（0.8）
+- Paul R. Rosenbaum. *Observational Studies*. Springer, 第 2 版 2002.（35）
+- Paul R. Rosenbaum. Sensitivity Analysis for Certain Permutation Inferences in Matched Observational Studies. *Biometrika*, 74(1), 1987.（35）
+- Paul R. Rosenbaum, Donald B. Rubin. The Central Role of the Propensity Score in Observational Studies for Causal Effects. *Biometrika*, 70(1), 1983.（35）
+- Elan Rosenfeld, Pradeep Ravikumar, Andrej Risteski. The Risks of Invariant Risk Minimization. *ICLR*, 2021.（6）
+- Sheldon Ross. *A First Course in Probability*. Pearson（多个版本）.（0.1）
+- Dan Roth. On the Hardness of Approximate Reasoning. *Artificial Intelligence*, 82(1–2), 1996.（25）
+- Karsten Roth, Jae Myung Kim, A. Sophia Koepke, Oriol Vinyals, Cordelia Schmid, Zeynep Akata. Waffling around for Performance: Visual Classification with Random Words and Broad Concepts. *ICCV*, 2023.（27）
+- Nicholas Roy, Andrew McCallum. Toward Optimal Active Learning through Sampling Estimation of Error Reduction. *ICML*, 2001.（41）
+- Paul Rubenstein, Sebastian Weichwald, Stephan Bongers, Joris Mooij, Dominik Janzing, Moritz Grosse-Wentrup, Bernhard Schölkopf. Causal Consistency of Structural Equation Models. *UAI*, 2017.（36）
+- Donald B. Rubin. Estimating Causal Effects of Treatments in Randomized and Nonrandomized Studies. *Journal of Educational Psychology*, 66(5), 1974.（34、35）
+- Donald B. Rubin. Randomization Analysis of Experimental Data: The Fisher Randomization Test. Comment. *Journal of the American Statistical Association*, 1980.（35）
+- Donald Rubin. Inference and Missing Data. *Biometrika*, 63(3), 1976.（0.7）
+- Ohad Rubin, Jonathan Herzig, Jonathan Berant. Learning To Retrieve Prompts for In-Context Learning. *NAACL*, 2022.（43）
+- Cynthia Rudin. Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead. *Nature Machine Intelligence*, 1, 2019.（8、13）
+- Cynthia Rudin 等. Amazing Things Come From Having Many Good Models. *ICML*（立场论文）, 2024.（13）
+- Cynthia Rudin 等. Interpretable Machine Learning: Fundamental Principles and 10 Grand Challenges. *Statistics Surveys*, 16, 2022.（8）
+- Cynthia Rudin, Chaofan Chen, Zhi Chen, Haiyang Huang, Lesia Semenova, Chudi Zhong. Interpretable Machine Learning: Fundamental Principles and 10 Grand Challenges. *Statistics Surveys*, 16, 2022.（13）
+- Stuart Russell, Peter Norvig. *Artificial Intelligence: A Modern Approach*, 4th ed. Pearson, 2020.（0.5、0.7、18、27、41）
+- Daniel Russo, Benjamin Van Roy. Learning to Optimize via Posterior Sampling. *Mathematics of Operations Research*, 2014.（39）
+- Daniel Russo, Benjamin Van Roy, Abbas Kazerouni, Ian Osband, Zheng Wen. A Tutorial on Thompson Sampling. *Foundations and Trends in Machine Learning*, 2018.（39）
+- Daniel Russo, James Zou. Controlling Bias in Adaptive Data Analysis Using Information Theory. *AISTATS*, 2016.（46、47）
+## S
+
+- Mauricio Sadinle, Jing Lei, Larry Wasserman. Least Ambiguous Set-Valued Classifiers with Bounded Error Levels. *Journal of the American Statistical Association*, 114(525), 2019.（7）
+- Marco Saerens, Patrice Latinne, Christine Decaestecker. Adjusting the Outputs of a Classifier to New a Priori Probabilities: A Simple Procedure. *Neural Computation*, 14(1), 2002.（6）
+- Shiori Sagawa, Pang Wei Koh, Tatsunori Hashimoto, Percy Liang. Distributionally Robust Neural Networks for Group Shifts: On the Importance of Regularization for Worst-Case Generalization. *ICLR*, 2020.（6）
+- Oscar Sainz et al. NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for each Benchmark. *Findings of EMNLP*, 2023.（45）
+- Sanat K. Sarkar. Some Probability Inequalities for Ordered MTP2 Random Variables: A Proof of the Simes Conjecture. *Annals of Statistics*, 1998.（38）
+- Md Kamruzzaman Sarker, Lu Zhou, Aaron Eberhart, Pascal Hitzler. Neuro-Symbolic Artificial Intelligence: Current Trends. *AI Communications*, 34(3), 2021.（23）
+- Taisuke Sato. A Statistical Learning Method for Logic Programs with Distribution Semantics. *ICLP*, 1995.（25）
+- Norbert Sauer. On the Density of Families of Sets. *Journal of Combinatorial Theory, Series A*, 13(1), 1972；Saharon Shelah. A Combinatorial Problem; Stability and Order for Models and Theories in Infinitary Languages. *Pacific Journal of Mathematics*, 41(1), 1972.（2）
+- Nathaniel Schenker, Jane Gentleman. On Judging the Significance of Differences by Examining the Overlap Between Confidence Intervals. *The American Statistician*, 55(3), 2001.（4）
+- Bernhard Schölkopf, Dominik Janzing, Jonas Peters 等. On Causal and Anticausal Learning. *ICML*, 2012.（6、33）
+- Melanie Sclar, Yejin Choi, Yulia Tsvetkov, Alane Suhr. Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I Learned to Start Worrying about Prompt Formatting. *ICLR*, 2024.（18、43）
+- Clayton Scott, Gilles Blanchard, Gregory Handy. Classification with Asymmetric Label Noise: Consistency and Maximal Denoising. *COLT*, 2013.（15）
+- D. Sculley et al. Hidden Technical Debt in Machine Learning Systems. *NeurIPS*, 2015.（46）
+- John Searle. Minds, Brains, and Programs. *Behavioral and Brain Sciences*, 3(3), 1980.（23）
+- Bart Selman, Hector Levesque. Abductive and Default Reasoning: A Computational Core. *AAAI*, 1990.（26）
+- Lesia Semenova, Cynthia Rudin, Ronald Parr. On the Existence of Simpler Machine Learning Models. *ACM FAccT*, 2022.（13）
+- Lesia Semenova, Harry Chen, Ronald Parr, Cynthia Rudin. A Path to Simpler Models Starts with Noise. *NeurIPS*, 2023.（13）
+- Stephen Senn. *Cross-over Trials in Clinical Research*. Wiley, 第 2 版 2002.（37）
+- Luciano Serafini, Artur d'Avila Garcez. Logic Tensor Networks: Deep Learning and Logical Reasoning from Data and Knowledge. arXiv:1606.04422, 2016；Samy Badreddine, Artur d'Avila Garcez, Luciano Serafini, Michael Spranger. Logic Tensor Networks. *Artificial Intelligence*, 303, 2022.（23）
+- Burr Settles. *Active Learning*. Synthesis Lectures on Artificial Intelligence and Machine Learning, Morgan & Claypool, 2012.（21、41）
+- Burr Settles. Active Learning Literature Survey. Computer Sciences Technical Report 1648, University of Wisconsin–Madison, 2009.（21）
+- Burr Settles, Mark Craven. An Analysis of Active Learning Strategies for Sequence Labeling Tasks. *EMNLP*, 2008.（41）
+- Burr Settles, Mark Craven, Lewis Friedland. Active Learning with Real Annotation Costs. *NIPS Workshop on Cost-Sensitive Learning*, 2008.（21）
+- H. Sebastian Seung, Manfred Opper, Haim Sompolinsky. Query by Committee. *COLT*, 1992.（21）
+- Glenn Shafer, Alexander Shen, Nikolai Vereshchagin, Vladimir Vovk. Test Martingales, Bayes Factors and p-Values. *Statistical Science*, 26(1), 2011.（40）
+- Rajen D. Shah, Jonas Peters. The Hardness of Conditional Independence Testing and the Generalised Covariance Measure. *Annals of Statistics*, 2020.（47）
+- Rajen Shah, Richard Samworth. Variable Selection with Error Control: Another Look at Stability Selection. *Journal of the Royal Statistical Society B*, 75(1), 2013.（14）
+- Shai Shalev-Shwartz, Shai Ben-David. *Understanding Machine Learning*. Cambridge University Press, 2014.（0.2）
+- Shai Shalev-Shwartz, Shai Ben-David. *Understanding Machine Learning: From Theory to Algorithms*. Cambridge University Press, 2014.（1、2、3、22、28、29、44、46）
+- Claude Shannon. A Mathematical Theory of Communication. *Bell System Technical Journal*, 27, 1948.（0.4）
+- Ehud Shapiro. *Algorithmic Program Debugging*. MIT Press, 1983.（31）
+- Ehud Shapiro. *Inductive Inference of Theories from Facts*. Technical Report 192, Yale University, 1981.（24）
+- Lloyd Shapley. A Value for n-Person Games. *Contributions to the Theory of Games II*, Annals of Mathematics Studies 28, Princeton University Press, 1953.（8）
+- Mrinank Sharma 等. Towards Understanding Sycophancy in Language Models. arXiv:2310.13548, 2023.（18）
+- Rahul Sharma, Aditya Nori, Alex Aiken. Interpolants as Classifiers. *CAV*, 2012.（30）
+- John Shawe-Taylor, Robert Williamson. A PAC Analysis of a Bayesian Estimator. *COLT*, 1997.（3）
+- Victor Sheng, Foster Provost, Panagiotis Ipeirotis. Get Another Label? Improving Data Quality and Data Mining Using Multiple, Noisy Labelers. *KDD*, 2008.（16）
+- Shohei Shimizu, Patrik O. Hoyer, Aapo Hyvärinen, Antti Kerminen. A Linear Non-Gaussian Acyclic Model for Causal Discovery. *Journal of Machine Learning Research*, 7, 2006.（33）
+- Hidetoshi Shimodaira. Improving Predictive Inference under Covariate Shift by Weighting the Log-Likelihood Function. *Journal of Statistical Planning and Inference*, 90(2), 2000.（6）
+- Sungbin Shin, Yohan Jo, Sungsoo Ahn, Namhoon Lee. A Closer Look at the Intervention Procedure of Concept Bottleneck Models. *ICML*, 2023.（27）
+- Taylor Shin, Yasaman Razeghi, Robert L. Logan IV, Eric Wallace, Sameer Singh. AutoPrompt: Eliciting Knowledge from Language Models with Automatically Generated Prompts. *EMNLP*, 2020.（43）
+- Reza Shokri, Martin Strobel, Yair Zick. On the Privacy Risks of Model Explanations. *AIES*, 2021.（8）
+- Ilya Shpitser, Judea Pearl. Identification of Joint Interventional Distributions in Recursive Semi-Markovian Causal Models. *AAAI*, 2006.（33）
+- Ilya Shpitser, Judea Pearl. What Counterfactuals Can Be Tested. *UAI*, 2007.（34）
+- Patrick E. Shrout, Joseph L. Fleiss. Intraclass Correlations: Uses in Assessing Rater Reliability. *Psychological Bulletin*, 86(2), 1979.（37）
+- Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal. AI Models Collapse When Trained on Recursively Generated Data. *Nature*, 631, 2024.（22、45）
+- Zbyněk Šidák. Rectangular Confidence Regions for the Means of Multivariate Normal Distributions. *Journal of the American Statistical Association*, 62, 1967.（38）
+- Thomas Siegenthaler. Correlation-Immunity of Nonlinear Combining Functions for Cryptographic Applications. *IEEE Transactions on Information Theory*, 30(5), 1984.（9）
+- David Siegmund. *Sequential Analysis: Tests and Confidence Intervals*. Springer, 1985.（40）
+- David Silver 等. Mastering the Game of Go with Deep Neural Networks and Tree Search. *Nature*, 529, 2016.（23）
+- R. John Simes. An Improved Bonferroni Procedure for Multiple Tests of Significance. *Biometrika*, 73, 1986.（38）
+- Joseph P. Simmons, Leif D. Nelson, Uri Simonsohn. False-Positive Psychology. *Psychological Science*, 22(11), 2011.（5、37、48）
+- Herbert Simon, Joseph Kadane. Optimal Problem-Solving Search: All-or-None Solutions. *Artificial Intelligence*, 6(3), 1975.（18）
+- Edward H. Simpson. The Interpretation of Interaction in Contingency Tables. *Journal of the Royal Statistical Society, Series B*, 13(2), 1951.（33）
+- Chandan Singh, Armin Askari, Rich Caruana, Jianfeng Gao. Augmenting Interpretable Models with Large Language Models during Training. *Nature Communications*, 14, 7913, 2023.（28）
+- Rishabh Singh, Sumit Gulwani. Predicting a Correct Program in Programming by Example. *CAV*, 2015.（29）
+- Michael Sipser. *Introduction to the Theory of Computation*, 3rd ed. Cengage, 2012.（0.6）
+- Joar Skalse, Nikolaus Howe, Dmitrii Krasheninnikov, David Krueger. Defining and Characterizing Reward Hacking. *NeurIPS*, 2022.（45）
+- Dylan Slack, Sophie Hilgard, Emily Jia, Sameer Singh, Himabindu Lakkaraju. Fooling LIME and SHAP: Adversarial Attacks on Post Hoc Explanation Methods. *AIES*, 2020.（8、20、21）
+- Aleksandrs Slivkins. *Introduction to Multi-Armed Bandits*. Foundations and Trends in Machine Learning, 2019.（39）
+- Edward K. Smith, Earl T. Barr, Claire Le Goues, Yuriy Brun. Is the Cure Worse Than the Disease? Overfitting in Automated Program Repair. *ESEC/FSE*, 2015.（32）
+- James E. Smith, Robert L. Winkler. The Optimizer's Curse: Skepticism and Postdecision Surprise in Decision Analysis. *Management Science*, 52(3), 2006.（45）
+- Ryan Smith, Jason Fries, Braden Hancock, Stephen Bach. Language Models in the Loop: Incorporating Prompting into Weak Supervision. arXiv, 2022.（17）
+- Paul Smolensky. Tensor Product Variable Binding and the Representation of Symbolic Structures in Connectionist Systems. *Artificial Intelligence*, 46(1–2), 1990.（23）
+- Jasper Snoek, Hugo Larochelle, Ryan P. Adams. Practical Bayesian Optimization of Machine Learning Algorithms. *NeurIPS*, 2012.（42）
+- Rion Snow, Brendan O'Connor, Daniel Jurafsky, Andrew Ng. Cheap and Fast — But is it Good? Evaluating Non-Expert Annotations for Natural Language Tasks. *EMNLP*, 2008.（16）
+- Armando Solar-Lezama. *Program Synthesis by Sketching*. 博士论文, University of California, Berkeley, 2008.（29）
+- Armando Solar-Lezama, Liviu Tancau, Rastislav Bodik, Vijay Saraswat, Sanjit Seshia. Combinatorial Sketching for Finite Programs. *ASPLOS*, 2006.（29、46）
+- Dilara Soylu, Christopher Potts, Omar Khattab. Fine-Tuning and Prompt Optimization: Two Great Steps that Work Better Together. *EMNLP*, 2024.（44）
+- Charles Spearman. The Proof and Measurement of Association between Two Things. *American Journal of Psychology*, 15(1), 1904.（15）
+- Peter Spirtes, Clark Glymour. An Algorithm for Fast Recovery of Sparse Causal Graphs. *Social Science Computer Review*, 1991.（33）
+- Peter Spirtes, Clark Glymour, Richard Scheines. *Causation, Prediction, and Search*. Springer, 1993（第 2 版 MIT Press, 2000）.（33）
+- Jerzy Splawa-Neyman. On the Application of Probability Theory to Agricultural Experiments. Essay on Principles. Section 9. 1923 年波兰文原作，英译载 *Statistical Science*, 5(4), 1990.（34、35）
+- Niranjan Srinivas, Andreas Krause, Sham M. Kakade, Matthias Seeger. Gaussian Process Optimization in the Bandit Setting: No Regret and Experimental Design. *ICML*, 2010.（42）
+- Ashwin Srinivasan. *The Aleph Manual*. Oxford University Computing Laboratory, 2001.（24）
+- Aarohi Srivastava et al. Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models. *Transactions on Machine Learning Research*, 2023.（45）
+- Richard Stanley. *Catalan Numbers*. Cambridge University Press, 2015.（0.8）
+- Keith Stanovich, Richard West. Individual Differences in Reasoning: Implications for the Rationality Debate? *Behavioral and Brain Sciences*, 23(5), 2000.（23）
+- Samuel Stanton, Pavel Izmailov, Polina Kirichenko, Alexander Alemi, Andrew Gordon Wilson. Does Knowledge Distillation Really Work? *NeurIPS*, 2021.（19）
+- Thomas Steinke, Jonathan Ullman. Interactive Fingerprinting Codes and the Hardness of Preventing False Discovery. *COLT*, 2015.（47）
+- S. S. Stevens. On the Theory of Scales of Measurement. *Science*, 103, 1946.（15）
+- John D. Storey. A Direct Approach to False Discovery Rates. *Journal of the Royal Statistical Society, Series B*, 64, 2002.（38）
+- Marilyn Strathern. "Improving Ratings": Audit in the British University System. *European Review*, 5(3), 1997.（45）
+- Erik Štrumbelj, Igor Kononenko. An Efficient Explanation of Individual Classifications Using Game Theory. *Journal of Machine Learning Research*, 11, 2010.（8）
+- Peter Struss, Oskar Dressler. "Physical Negation": Integrating Fault Models into the General Diagnostic Engine. *IJCAI*, 1989.（31）
+- Elizabeth A. Stuart. Matching Methods for Causal Inference: A Review and a Look Forward. *Statistical Science*, 25(1), 2010.（35）
+- Masashi Sugiyama, Motoaki Kawanabe. *Machine Learning in Non-Stationary Environments: Introduction to Covariate Shift Adaptation*. MIT Press, 2012.（6）
+- Mukund Sundararajan, Amir Najmi. The Many Shapley Values for Model Explanation. *ICML*, 2020.（8、36）
+- Richard S. Sutton, Andrew G. Barto. *Reinforcement Learning: An Introduction*, 2nd ed. MIT Press, 2018.（39）
+- Maxim Sviridenko. A Note on Maximizing a Submodular Set Function Subject to a Knapsack Constraint. *Operations Research Letters*, 32(1), 2004.（14）
+- Adith Swaminathan, Thorsten Joachims. The Self-Normalized Estimator for Counterfactual Learning. *NeurIPS*, 2015.（35）
+- Latanya Sweeney. k-Anonymity: A Model for Protecting Privacy. *International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems*, 10(5), 2002.（48）
+- Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, Zbigniew Wojna. Rethinking the Inception Architecture for Computer Vision. *CVPR*, 2016.（19）
+## T
+
+- Robert Tarjan. Efficiency of a Good But Not Linear Set Union Algorithm. *Journal of the ACM*, 22(2), 1975.（0.8）
+- Robert Tarjan, Jan van Leeuwen. Worst-Case Analysis of Set Union Algorithms. *Journal of the ACM*, 31(2), 1984.（0.8）
+- Robert E. Tarone. A Modified Bonferroni Method for Discrete Data. *Biometrics*, 46, 1990.（38）
+- Jonathan Taylor, Robert Tibshirani. Statistical Learning and Selective Inference. *PNAS*, 112(25), 2015.（5）
+- Aika Terada, Mariko Okada-Hatakeyama, Koji Tsuda, Jun Sese. Statistical Significance of Combinatorial Regulations. *Proceedings of the National Academy of Sciences*, 110, 2013.（38）
+- Richard Thaler. Anomalies: The Winner's Curse. *Journal of Economic Perspectives*, 2(1), 1988.（45）
+- William R. Thompson. On the Likelihood that One Unknown Probability Exceeds Another in View of the Evidence of Two Samples. *Biometrika*, 25(3/4), 1933.（39）
+- Jin Tian, Judea Pearl. A General Identification Condition for Causal Effects. *AAAI*, 2002.（33）
+- Jin Tian, Judea Pearl. Probabilities of Causation: Bounds and Identification. *Annals of Mathematics and Artificial Intelligence*, 28, 2000.（34）
+- Katherine Tian 等. Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback. *EMNLP*, 2023.（7、18）
+- Robert Tibshirani. Regression Shrinkage and Selection via the Lasso. *Journal of the Royal Statistical Society B*, 58(1), 1996.（14）
+- Ryan Tibshirani, Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas. Conformal Prediction Under Covariate Shift. *NeurIPS*, 2019.（7）
+- Simon Tong, Daphne Koller. Active Learning for Structure in Bayesian Networks. *IJCAI*, 2001.（41）
+- Geoffrey Towell, Jude Shavlik. Extracting Refined Rules from Knowledge-Based Neural Networks. *Machine Learning*, 13, 1993.（20）
+- Geoffrey Towell, Jude Shavlik. Knowledge-Based Artificial Neural Networks. *Artificial Intelligence*, 70(1–2), 1994.（23）
+- Florian Tramèr, Fan Zhang, Ari Juels, Michael Reiter, Thomas Ristenpart. Stealing Machine Learning Models via Prediction APIs. *USENIX Security*, 2016.（21）
+- Alexandre Tsybakov. *Introduction to Nonparametric Estimation*. Springer, 2009.（0.4）
+- Peter Turney. Cost-Sensitive Classification: Empirical Evaluation of a Hybrid Genetic Decision Tree Induction Algorithm. *Journal of Artificial Intelligence Research*, 2, 1995.（14）
+- Miles Turpin, Julian Michael, Ethan Perez, Samuel Bowman. Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting. *NeurIPS*, 2023.（8、22）
+- Bhekisipho Twala, M. C. Jones, David Hand. Good Methods for Coping with Missing Data in Decision Trees. *Pattern Recognition Letters*, 29(7), 2008.（10）
+## U
+
+- Abhishek Udupa 等. TRANSIT: Specifying Protocols with Concolic Snippets. *PLDI*, 2013.（29）
+- Alexandra Uma, Tommaso Fornaciari, Dirk Hovy, Silviu Paun, Barbara Plank, Massimo Poesio. Learning from Disagreement: A Survey. *Journal of Artificial Intelligence Research*, 72, 2021.（16）
+- Christopher Umans. The Minimum Equivalent DNF Problem and Shortest Implicants. *Journal of Computer and System Sciences*, 63, 2001.（0.6）
+- Berk Ustun, Alexander Spangher, Yang Liu. Actionable Recourse in Linear Classification. *FAT\**, 2019.（8、36）
+- Berk Ustun, Cynthia Rudin. Supersparse Linear Integer Models for Optimized Medical Scoring Systems. *Machine Learning*, 102(3), 2016；Learning Optimized Risk Scores. *Journal of Machine Learning Research*, 20, 2019.（9）
+## V
+
+- Leslie Valiant. A Theory of the Learnable. *Communications of the ACM*, 27(11), 1984.（2、9）
+- Leslie Valiant. The Complexity of Enumeration and Reliability Problems. *SIAM Journal on Computing*, 8(3), 1979.（25）
+- Robert Vandenberg, Charles Lance. A Review and Synthesis of the Measurement Invariance Literature. *Organizational Research Methods*, 3(1), 2000.（15）
+- Tyler J. VanderWeele, Peng Ding. Sensitivity Analysis in Observational Research: Introducing the E-Value. *Annals of Internal Medicine*, 167(4), 2017.（35）
+- Vladimir Vapnik. *Estimation of Dependences Based on Empirical Data*. Springer, 1982；*Statistical Learning Theory*.（3）
+- Vladimir Vapnik. *Statistical Learning Theory*. Wiley, 1998.（1、22）
+- Vladimir Vapnik, Akshay Vashist. A New Learning Paradigm: Learning Using Privileged Information. *Neural Networks*, 22(5–6), 2009.（22）
+- Vladimir Vapnik, Alexey Chervonenkis. On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities. *Theory of Probability and Its Applications*, 16(2), 1971（1968 年在 *Doklady* 上有简报）.（2）
+- Vladimir Vapnik, Rauf Izmailov. Learning Using Privileged Information: Similarity Control and Knowledge Transfer. *Journal of Machine Learning Research*, 16, 2015.（22）
+- Paroma Varma, Frederic Sala, Ann He, Alexander Ratner, Christopher Ré. Learning Dependency Structures for Weak Supervision Models. *ICML*, 2019.（17）
+- Sudhir Varma, Richard Simon. Bias in Error Estimation When Using Cross-Validation for Model Selection. *BMC Bioinformatics*, 7, 2006.（4）
+- Vijay Vazirani. *Approximation Algorithms*. Springer, 2001.（0.6、14）
+- Paul Velleman, Leland Wilkinson. Nominal, Ordinal, Interval, and Ratio Typologies Are Misleading. *The American Statistician*, 47(1), 1993.（15）
+- Thomas Verma, Judea Pearl. Equivalence and Synthesis of Causal Models. *UAI*, 1990.（33）
+- Roman Vershynin. *High-Dimensional Probability*. Cambridge University Press, 2018.（0.2）
+- Sicco Verwer, Yingqian Zhang. Learning Optimal Classification Trees Using a Binary Linear Program Formulation. *AAAI*, 2019.（11）
+- Thibaut Vidal, Maximilian Schiffer. Born-Again Tree Ensembles. *ICML*, 2020.（20）
+- Tom Viering, Marco Loog. The Shape of Learning Curves: A Review. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 2023.（4）
+- Sofía S. Villar, Jack Bowden, James Wason. Multi-armed Bandit Models for the Optimal Design of Clinical Trials: Benefits and Challenges. *Statistical Science*, 2015.（39）
+- Jean Ville. *Étude critique de la notion de collectif*. Gauthier-Villars, 1939.（40）
+- Vladimir Vovk. Conditional Validity of Inductive Conformal Predictors. *ACML*, 2012.（7）
+- Vladimir Vovk, Alex Gammerman, Glenn Shafer. *Algorithmic Learning in a Random World*. Springer, 2005（第 2 版 2022）.（7）
+## W
+
+- Sandra Wachter, Brent Mittelstadt, Chris Russell. Counterfactual Explanations without Opening the Black Box: Automated Decisions and the GDPR. *Harvard Journal of Law & Technology*, 31(2), 2018.（8、34）
+- Stefan Wager, Susan Athey. Estimation and Inference of Heterogeneous Treatment Effects using Random Forests. *Journal of the American Statistical Association*, 113(523), 2018.（35）
+- Abraham Wald. *Sequential Analysis*. Wiley, 1947.（40）
+- Abraham Wald. Sequential Tests of Statistical Hypotheses. *Annals of Mathematical Statistics*, 16(2), 1945.（40）
+- Abraham Wald, Jacob Wolfowitz. Optimum Character of the Sequential Probability Ratio Test. *Annals of Mathematical Statistics*, 19(3), 1948.（40）
+- S. D. Walter, M. Eliasziw, A. Donner. Sample Size and Optimal Designs for Reliability Studies. *Statistics in Medicine*, 17(1), 1998.（37）
+- Peiyi Wang 等. Large Language Models are not Fair Evaluators. arXiv:2305.17926, 2023.（18）
+- Ruochen Wang, Si Si, Felix Yu, Dorothea Wiesmann, Cho-Jui Hsieh, Inderjit Dhillon. Large Language Models are Interpretable Learners. *ICLR*, 2025.（28）
+- Ruocheng Wang, Eric Zelikman, Gabriel Poesia, Yewen Pu, Nick Haber, Noah Goodman. Hypothesis Search: Inductive Reasoning with Language Models. *Proceedings of ICLR*, 2024.（24）
+- Xuezhi Wang 等. Self-Consistency Improves Chain of Thought Reasoning in Language Models. *ICLR*, 2023.（16、18）
+- Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. Self-Consistency Improves Chain of Thought Reasoning in Language Models. *ICLR*, 2023.（22）
+- Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah Smith, Daniel Khashabi, Hannaneh Hajishirzi. Self-Instruct: Aligning Language Models with Self-Generated Instructions. *ACL*, 2023.（22）
+- Zijie J. Wang 等. TimberTrek: Exploring and Curating Sparse Decision Trees with Interactive Visualization. *IEEE VIS*, 2022.（13）
+- Larry Wasserman. *All of Statistics*. Springer, 2004.（0.1、0.3）
+- Ronald L. Wasserstein, Nicole A. Lazar. The ASA Statement on p-Values: Context, Process, and Purpose. *The American Statistician*, 70(2), 2016.（48）
+- Ronald Wasserstein, Nicole Lazar. The ASA's Statement on p-Values: Context, Process, and Purpose. *The American Statistician*, 70(2), 2016.（0.3）
+- Jamelle Watson-Daniels, David C. Parkes, Berk Ustun. Predictive Multiplicity in Probabilistic Classification. *AAAI*, 2023.（13）
+- Geoffrey I. Webb. Discovering Significant Patterns. *Machine Learning*, 68, 2007.（38）
+- Westley Weimer, ThanhVu Nguyen, Claire Le Goues, Stephanie Forrest. Automatically Finding Patches Using Genetic Programming. *ICSE*, 2009.（32）
+- Peter West, Chandra Bhagavatula, Jack Hessel, Jena Hwang, Liwei Jiang, Ronan Le Bras, Ximing Lu, Sean Welleck, Yejin Choi. Symbolic Knowledge Distillation: from General Language Models to Commonsense Models. *NAACL*, 2022.（22）
+- Peter H. Westfall, S. Stanley Young. *Resampling-Based Multiple Testing*. Wiley, 1993.（38）
+- Jacob Whitehill, Paul Ruvolo, Tingfan Wu, Jacob Bergsma, Javier Movellan. Whose Vote Should Count More: Optimal Integration of Labels from Labelers of Unknown Expertise. *NIPS*, 2009.（16）
+- David Williamson, David Shmoys. *The Design of Approximation Algorithms*. Cambridge University Press, 2011.（0.6）
+- Edwin Wilson. Probable Inference, the Law of Succession, and Statistical Inference. *Journal of the American Statistical Association*, 22, 1927.（0.3、4）
+- Thomas Winters, Giuseppe Marra, Robin Manhaeve, Luc De Raedt. DeepStochLog: Neural Stochastic Logic Programming. *AAAI*, 2022.（25）
+- David Wolpert. The Lack of A Priori Distinctions Between Learning Algorithms. *Neural Computation*, 8(7), 1996.（2）
+- Laurence Wolsey. *Integer Programming*. Wiley, 1998.（0.5、11）
+- W. Eric Wong, Ruizhi Gao, Yihao Li, Rui Abreu, Franz Wotawa. A Survey on Software Fault Localization. *IEEE Transactions on Software Engineering*, 42(8), 2016.（32）
+- W. Eric Wong, Vidroha Debroy, Ruizhi Gao, Yihao Li. The DStar Method for Effective Software Fault Localization. *IEEE Transactions on Reliability*, 63(1), 2014.（32）
+- Sewall Wright. Correlation and Causation. *Journal of Agricultural Research*, 1921.（33）
+- Stephen J. Wright. Coordinate Descent Algorithms. *Mathematical Programming*, 151(1), 2015.（44）
+- C. F. Jeff Wu. On the Convergence Properties of the EM Algorithm. *Annals of Statistics*, 11(1), 1983.（16）
+- C. F. Jeff Wu, Michael S. Hamada. *Experiments: Planning, Analysis, and Optimization*. Wiley, 第 2 版 2009.（37）
+## X
+
+- Chunqiu Steven Xia, Lingming Zhang. Keep the Conversation Going: Fixing 162 out of 337 Bugs for &#36;0.42 Each Using ChatGPT. *ISSTA*, 2024.（32）
+- Chunqiu Steven Xia, Yinlin Deng, Soren Dunn, Lingming Zhang. Agentless: Demystifying LLM-based Software Engineering Agents. arXiv 预印本, 2024.（32）
+- Chunqiu Steven Xia, Yuxiang Wei, Lingming Zhang. Automated Program Repair in the Era of Large Pre-trained Language Models. *ICSE*, 2023.（32）
+- Guo-Zhen Xiao, James Massey. A Spectral Characterization of Correlation-Immune Combining Functions. *IEEE Transactions on Information Theory*, 34(3), 1988.（9）
+- Xiaoyuan Xie, Tsong Yueh Chen, Fei-Ching Kuo, Baowen Xu. A Theoretical Analysis of the Risk Evaluation Formulas for Spectrum-Based Fault Localization. *ACM Transactions on Software Engineering and Methodology*, 22(4), 2013.（32）
+- Rui Xin, Chudi Zhong, Zhi Chen, Takuya Takagi, Margo Seltzer, Cynthia Rudin. Exploring the Whole Rashomon Set of Sparse Decision Trees. *NeurIPS*, 2022.（13）
+- Yingfei Xiong, Xinyuan Liu, Muhan Zeng, Lu Zhang, Gang Huang. Identifying Patch Correctness in Test-Based Program Repair. *ICSE*, 2018.（32）
+- Aolin Xu, Maxim Raginsky. Information-Theoretic Analysis of Generalization Capability of Learning Algorithms. *NeurIPS*, 2017.（46、47）
+- Jingyi Xu, Zilu Zhang, Tal Friedman, Yitao Liang, Guy Van den Broeck. A Semantic Loss Function for Deep Learning with Symbolic Knowledge. *ICML*, 2018.（23、25）
+## Y
+
+- Akihiro Yamamoto. Which Hypotheses Can Be Found with Inverse Entailment? *Proceedings of ILP*, Lecture Notes in Computer Science 1297, Springer, 1997.（24）
+- Chengrun Yang, Xuezhi Wang, Yifeng Lu, Hanxiao Liu, Quoc V. Le, Denny Zhou, Xinyun Chen. Large Language Models as Optimizers. *ICLR*, 2024.（43）
+- Hongyu Yang, Cynthia Rudin, Margo Seltzer. Scalable Bayesian Rule Lists. *Proceedings of ICML*, 2017.（12）
+- John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, Ofir Press. SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering. *NeurIPS*, 2024.（32）
+- Yue Yang, Artemis Panagopoulou, Shenghao Zhou, Daniel Jin, Chris Callison-Burch, Mark Yatskar. Language in a Bottle: Language Model Guided Concept Bottlenecks for Interpretable Image Classification. *CVPR*, 2023.（27）
+- David Yarowsky. Unsupervised Word Sense Disambiguation Rivaling Supervised Methods. *ACL*, 1995.（17）
+- Frank Yates. *The Design and Analysis of Factorial Experiments*. Imperial Bureau of Soil Science, 1937.（37）
+- Chih-Kuan Yeh, Been Kim, Sercan Arık, Chun-Liang Li, Tomas Pfister, Pradeep Ravikumar. On Completeness-aware Concept-Based Explanations in Deep Neural Networks. *NeurIPS*, 2020.（27）
+- Kexin Yi, Jiajun Wu, Chuang Gan, Antonio Torralba, Pushmeet Kohli, Joshua Tenenbaum. Neural-Symbolic VQA: Disentangling Reasoning from Vision and Language Understanding. *NeurIPS*, 2018.（23）
+- H. Peyton Young. Monotonic Solutions of Cooperative Games. *International Journal of Game Theory*, 14, 1985.（8）
+- Yang Yu, Hong Qian, Yi-Qi Hu. Derivative-Free Optimization via Classification. *AAAI*, 2016.（26）
+- Yisong Yue, Josef Broder, Robert Kleinberg, Thorsten Joachims. The K-armed Dueling Bandits Problem. *Journal of Computer and System Sciences*, 2012.（39）
+- Mert Yuksekgonul, Federico Bianchi, Joseph Boen, Sheng Liu, Pan Lu, Zhi Huang, Carlos Guestrin, James Zou. Optimizing Generative AI by Backpropagating Language Model Feedback. *Nature*, 639, 2025（预印本题为 TextGrad: Automatic "Differentiation" via Text, 2024）.（44）
+- Mert Yuksekgonul, Maggie Wang, James Zou. Post-hoc Concept Bottleneck Models. *ICLR*, 2023.（27）
+- G. Udny Yule. Notes on the Theory of Association of Attributes in Statistics. *Biometrika*, 1903.（33）
+## Z
+
+- Bianca Zadrozny, Charles Elkan. Transforming Classifier Scores into Accurate Multiclass Probability Estimates. *KDD*, 2002.（7）
+- Matei Zaharia, Omar Khattab, Lingjiao Chen 等. The Shift from Models to Compound AI Systems. BAIR 博客, 2024.（44）
+- Hans Zantema, Hans Bodlaender. Finding Small Equivalent Decision Trees Is Hard. *International Journal of Foundations of Computer Science*, 11(2), 2000.（20）
+- Mateo Espinosa Zarlenga, Katherine Collins, Krishnamurthy Dvijotham, Adrian Weller, Zohreh Shams, Mateja Jamnik. Learning to Receive Help: Intervention-Aware Concept Embedding Models. *NeurIPS*, 2023.（27）
+- Mateo Espinosa Zarlenga, Pietro Barbiero, Gabriele Ciravegna, Giuseppe Marra, Francesco Giannini, Michelangelo Diligenti, Zohreh Shams, Frederic Precioso, Stefano Melacci, Adrian Weller, Pietro Lió, Mateja Jamnik. Concept Embedding Models: Beyond the Accuracy-Explainability Trade-Off. *NeurIPS*, 2022.（27）
+- John Zech 等. Variable Generalization Performance of a Deep Learning Model to Detect Pneumonia in Chest Radiographs. *PLOS Medicine*, 15(11), 2018.（6）
+- Andreas Zeller. *Why Programs Fail: A Guide to Systematic Debugging*. Morgan Kaufmann, 2005（第 2 版 2009）.（32）
+- Andreas Zeller. Yesterday, My Program Worked. Today, It Does Not. Why? *ESEC/FSE*, 1999.（32）
+- Andreas Zeller, Ralf Hildebrandt. Simplifying and Isolating Failure-Inducing Input. *IEEE Transactions on Software Engineering*, 28(2), 2002.（32）
+- Jiayi Zhang, Jinyu Xiang, Zhaoyang Yu 等. AFlow: Automating Agentic Workflow Generation. *ICLR*, 2025.（44）
+- Jieyu Zhang, Cheng-Yu Hsieh, Yue Yu, Chao Zhang, Alexander Ratner. A Survey on Programmatic Weak Supervision. arXiv, 2022.（17）
+- Qingfu Zhang, Hui Li. MOEA/D: A Multiobjective Evolutionary Algorithm Based on Decomposition. *IEEE Transactions on Evolutionary Computation*, 11(6), 2007.（42）
+- Yuchen Zhang, Xi Chen, Dengyong Zhou, Michael Jordan. Spectral Methods Meet EM: A Provably Optimal Algorithm for Crowdsourcing. *NIPS*, 2014（期刊版见 *JMLR* 17, 2016）.（16）
+- Yuntong Zhang, Haifeng Ruan, Zhiyu Fan, Abhik Roychoudhury. AutoCodeRover: Autonomous Program Improvement. *ISSTA*, 2024.（32）
+- Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey Gordon. On Learning Invariant Representations for Domain Adaptation. *ICML*, 2019.（6）
+- Tony Z. Zhao, Eric Wallace, Shi Feng, Dan Klein, Sameer Singh. Calibrate Before Use: Improving Few-Shot Performance of Language Models. *ICML*, 2021.（18、43）
+- Zihao Zhao 等. Calibrate Before Use: Improving Few-Shot Performance of Language Models. *ICML*, 2021.（7、27）
+- Chujie Zheng, Hao Zhou, Fandong Meng, Jie Zhou, Minlie Huang. Large Language Models Are Not Robust Multiple Choice Selectors. *ICLR*, 2024.（18）
+- Lianmin Zheng et al. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. *NeurIPS Datasets and Benchmarks*, 2023.（45）
+- Lianmin Zheng 等. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. *NeurIPS Datasets and Benchmarks*, 2023.（18）
+- Lifang Zheng, Hanmo Liu, Kani Chen. Adaptive Concept Discovery for Interpretable Few-Shot Text Classification. *ICLR*, 2026.（28）
+- Ruiqi Zhong, Charlie Snell, Dan Klein, Jacob Steinhardt. Describing Differences between Text Distributions with Natural Language. *ICML*, 2022.（28）
+- Ruiqi Zhong, Peter Zhang, Steve Li, Jinwoo Ahn, Dan Klein, Jacob Steinhardt. Goal Driven Discovery of Distributional Differences via Language Descriptions. *NeurIPS*, 2023.（28）
+- Tianyang Zhong 等. ChatABL: Abductive Learning via Natural Language Interaction with ChatGPT. arXiv, 2023.（26）
+- Yangqiaoyu Zhou, Haokun Liu, Tejes Srivastava, Hongyuan Mei, Chenhao Tan. Hypothesis Generation with Large Language Models. *Proceedings of the 1st Workshop on NLP for Science*, 2024（arXiv:2404.04326）.（28）
+- Yongchao Zhou, Andrei Ioan Muresanu, Ziwen Han, Keiran Paster, Silviu Pitis, Harris Chan, Jimmy Ba. Large Language Models Are Human-Level Prompt Engineers. *ICLR*, 2023.（43）
+- Zhi-Hua Zhou. Abductive Learning: Towards Bridging Machine Learning and Logical Reasoning. *Science China Information Sciences*, 62(7), 2019.（26）
+- Eckart Zitzler, Lothar Thiele. Multiobjective Evolutionary Algorithms: A Comparative Case Study and the Strength Pareto Approach. *IEEE Transactions on Evolutionary Computation*, 3(4), 1999.（42）
+- Tijana Zrnic, Emmanuel J. Candès. Active Statistical Inference. *ICML*, 2024.（47）
+- Tijana Zrnic, Moritz Hardt. Natural Analysts in Adaptive Data Analysis. *ICML*, 2019.（47）
+## 周
+
+- 周志华.《机器学习》. 清华大学出版社, 2016.（4）
