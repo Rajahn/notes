@@ -217,6 +217,7 @@
 - 版本：2024 年 12 月 18 日在线；*Nature Human Behaviour* 9(2):345–359，2025 年卷期。
 - 原文：[PMC 正文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11860214/)；[DOI 10.1038/s41562-024-02077-2](https://doi.org/10.1038/s41562-024-02077-2)。
 - 读取：正文实验、模型说明与讨论；未重跑数据。系列实验共 1,401 名参与者，分别使用知觉、情绪与社会判断任务。
+- 支持点：人与 AI 的互动会改变人的知觉、情绪和社会判断，并放大人的偏差：AI 系统放大了训练数据中原有的轻微偏差，人又内化放大后的偏差，形成滚雪球式的反馈；这种放大明显强于人与人之间的互动。参与者常常意识不到 AI 的影响。偏差只在系统本身有偏时被放大，与准确的系统互动能改善判断。
 - 对话：第16章据此细化规范安排改变其自身评价者的可能路径；从判断任务进入道德认可与制度评价的应用由本稿提出，需另行实证，不能把实验结果扩大为普遍的人群特性。
 
 ### 〔III-26〕Levin Brinkmann、Thomas F. Eisenmann、Anne-Marie Nussberger、Maxime Derex、Sara Bonati、Valerii Chirkov、Iyad Rahwan，2026，“Propagation and preservation of AI-discovered problem-solving strategies in human culture”
@@ -337,4 +338,18 @@
 - 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
 - 使用：第18章：用功能解释为生产力首要性辩护，是技术决定论“较强形式”最严谨的版本。
 - 边界：本书反对的正是这一强版本，理由见第18章。
+
+### 〔III-40〕Saul A. Kripke，1982，*Wittgenstein on Rules and Private Language*
+
+- 出版：Harvard University Press / Blackwell。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第14章：规则遵循的怀疑论悖论及其“共同体解决”，即一个人是否遵循规则，只能由共同体是否认可来判定。
+- 边界：本书不介入它是否忠实于维特根斯坦原意的争论，只回应“正确性交给多数赞同”这一推论。
+
+### 〔III-41〕Bernard Stiegler，2010；Daniel Ross英译2013，*What Makes Life Worth Living: On Pharmacology*
+
+- 出版：Polity Press（法文原版 *Ce qui fait que la vie vaut la peine d'être vécue: De la pharmacologie*，Flammarion，2010）。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：导论、第15、33章：技术作为“药”（pharmakon）的说法，在 Stiegler 的这部后期著作中系统展开。
+- 边界：本书拒绝的是药理学比喻对制度问题的遮蔽，不评价其关于注意力与欲望经济的全部论断。
 
