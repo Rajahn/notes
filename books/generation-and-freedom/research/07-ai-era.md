@@ -271,3 +271,23 @@ Peter John Lambert, Yannick Schindler. 2026. “The Broken Ladder: AI, Remote Wo
 本部引用的出版年份不等于数据年份；2026 年发表的劳动研究可能使用更早记录。工作论文、机构综合报告、实验与描述性比较分别标明。理论文献的介绍限于本部需要使用的具体观点，原文入口供读者继续审查。
 
 [返回书稿首页](../README.md)
+
+## 2.3版增补：对照研究
+
+### VII-37　Vivalt 等：保障收入与劳动供给
+
+Eva Vivalt, Elizabeth Rhodes, Alexander W. Bartik, David E. Broockman, Patrick K. Krause, Sarah Miller. 2024. “The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States.” NBER Working Paper 32719，2024年7月，2025年9月修订。[NBER页面](https://www.nber.org/papers/w32719)。
+
+美国两州 1,000 名低收入者随机获得每月 1,000 美元，为期三年，对照组每月 50 美元。2024年版摘要报告：不含转移的个人收入每年下降约 1,800 美元，劳动参与下降 3.9 个百分点，每周工时减少约 1—2 小时，伴侣的工时也有相近减少；修订版的数值有调整。第37章用它说明无条件现金会带来温和但真实的劳动供给下降，不把它推到全民永久方案的一般均衡效果上。本轮核对了摘要和公开概述，没有逐表复核修订版。
+
+### VII-38　Jones、Marinescu：阿拉斯加永久基金分红
+
+Damon Jones, Ioana Marinescu. 2022. “The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund.” *American Economic Journal: Economic Policy* 14(2): 315—340. [期刊页面](https://www.aeaweb.org/doi/10.1257/pol.20190299)。
+
+普遍、永久的分红没有降低总体就业，兼职就业上升约 1.8 个百分点（约 17%）；作者用本地需求等一般均衡效应解释。兼职估计在一些设定下只是边缘显著。第37章把它和〔VII-37〕对照：个人层面的劳动供给效应，与普遍、永久方案下的总体效果，是两个不同的问题。
+
+### VII-39　Dauth 等：机器人冲击下的调整方式
+
+Wolfgang Dauth, Sebastian Findeisen, Jens Suedekum, Nicole Woessner. 2021. “The Adjustment of Labor Markets to Robots.” *Journal of the European Economic Association* 19(6): 3104—3153。
+
+德国制造业的机器人采用没有造成在职者大规模失业，调整主要通过减少新进入者来完成。第36章据此承认：“先减招聘、后裁员”是自动化冲击中常见的调整顺序，它本身不能区分 AI 与其他冲击；第一项预测必须靠与低暴露对照组的差异来检验。本轮只使用其主要结论的方向。

@@ -204,3 +204,78 @@
 ## 近年研究增补的责任
 
 此次修订不把近期文献一律当作对本书的支持。计算层次已存在接近的统一方案；生成认知已明确提出变量与约束的历史改变；关于非计算生命的强断言则须另行审查。第一部保留原形式结果，新增连续服务过程与有限轨迹生成的区分，并强调固定描述能够具有路径依赖，状态空间变更本身不是超计算能力的证明。
+
+## 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+### I-22 Jacob Marschak、Roy Radner，1972
+
+- 出版：*Economic Theory of Teams*. Yale University Press（Cowles Foundation Monograph 22）。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第6章：利益一致的团队在信息分散时，最优决策取决于信息结构。分散实现问题早有这一经典表述。
+- 边界：团队理论假定目标共同、概率已知；本书的修订地位问题超出它的设定。
+
+### I-23 Hans S. Witsenhausen，1968
+
+- 出版：“A Counterexample in Stochastic Optimum Control.” *SIAM Journal on Control* 6(1): 131—147。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第6章：在非经典信息结构下，即使是简单的线性—二次—高斯问题，最优分散策略也可以是非线性的；行动同时承担信号作用。
+- 边界：只用它说明信息结构可以改变问题的性质，不推广为社会协调的普遍定理。
+
+### I-24 Bruce A. Francis、W. Murray Wonham，1976
+
+- 出版：“The Internal Model Principle of Control Theory.” *Automatica* 12(5): 457—465。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第8章：在动态调节问题中，要实现稳健的跟踪或抑制扰动，控制器必须包含外部信号生成机制的模型。这是比 Conant—Ashby 更强、也更切题的对应结果。
+- 边界：定理有线性系统和结构稳定性的条件，不能直接搬到社会组织。
+
+### I-25 Herbert A. Simon、Albert Ando，1961
+
+- 出版：“Aggregation of Variables in Dynamic Systems.” *Econometrica* 29(2): 111—138。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第4章：近可分解系统的形式聚合定理，短期在块内达到平衡，长期在块之间演化。
+- 边界：结论依赖块内耦合强、块间耦合弱的量级分离。
+
+### I-26 James P. Crutchfield、Karl Young，1989
+
+- 出版：“Inferring Statistical Complexity.” *Physical Review Letters* 63(2): 105—108。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：导论、第4章：按预测未来的等价类定义因果态，计算力学由此开始。闭包与预测等价的问题，早于近年的涌现研究。
+- 边界：只用它的概念框架，不使用其复杂性测度的具体数值。
+
+### I-27 Cosma Rohilla Shalizi、James P. Crutchfield，2001
+
+- 出版：“Computational Mechanics: Pattern and Prediction, Structure and Simplicity.” *Journal of Statistical Physics* 104(3—4): 817—879。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第4章：因果态是预测充分、且在预测充分统计量中最小的划分。
+- 边界：适用于平稳过程的严格结果，社会对象只作类比。
+
+### I-28 Charles H. Bennett，2003
+
+- 出版：“Notes on Landauer's Principle, Reversible Computation, and Maxwell's Demon.” *Studies in History and Philosophy of Modern Physics* 34(3): 501—510。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第1章：区分逻辑上不可逆的操作所对应的最小排热，与整个过程的总熵产生；准静态极限下后者可以趋于零。
+- 边界：Landauer 1961 原文没有这一区分；本书把它归于后来的工作。
+
+### I-29 Antoine Bérut、Artak Arakelyan、Artyom Petrosyan、Sergio Ciliberto、Raoul Dillenschneider、Eric Lutz，2012
+
+- 出版：“Experimental Verification of Landauer's Principle Linking Information and Thermodynamics.” *Nature* 483: 187—189。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第1章：胶体粒子实验在慢速擦除中逼近 $kT\ln 2$ 的下界。
+- 边界：只证明特定实验系统，不换算为一般计算设备的实际耗能。
+
+### I-30 Robert Rosen，1991
+
+- 出版：*Life Itself: A Comprehensive Inquiry into the Nature, Origin, and Fabrication of Life*. Columbia University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第2章：(M,R) 系统和“生物不可模拟”论证，是“生命不是算法”这一立场的经典强版本。
+- 边界：本书不接受它的不可计算结论，见〔I-31〕。
+
+### I-31 Matteo Mossio、Giuseppe Longo、John Stewart，2009
+
+- 出版：“A Computable Expression of Closure to Efficient Causation.” *Journal of Theoretical Biology* 257(3): 489—498。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第2章：用 λ 演算给出效力因闭包的可计算表达，回应 Rosen。
+- 边界：证明的是闭包关系可以被计算地表达，不证明生命过程的全部物理实现都能有限模拟。
+

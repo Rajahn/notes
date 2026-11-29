@@ -248,3 +248,92 @@
 第二十六章同时使用〔IV-32〕Pistor的法律回应和〔IV-33〕Braun、Christophers的资产管理研究。两项均已在[第四部文献](04-economy.md)记明版本、读取范围与限制，这里不重复编号或计作独立新文献。公共基金、基金管理者、项目公司与供水居民的例子由本书构造，不将文献的一般论证冒充某一地方的现成调查。
 
 新增比较同时核对收益归属、投资裁量、经营控制和公共责任。公共受益资格不能独自保证公众能够修订用途，私人委托也不必然取消公共能力。可检验的差别在于：授权和经营失利时，谁取得资料、谁能更换管理者、谁承担损失，以及必要服务能否连续。第二十三章引用的2026年OECD与FSB报告为期限和融资关系提供新的观察，不能替代这里的规范判断或公共基金个案证据。
+
+## 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+### 〔V-28〕Ian Hacking，1986，“Making Up People”
+
+- 出版：Thomas C. Heller、Morton Sosna、David E. Wellbery编，*Reconstructing Individualism*. Stanford University Press，222—236。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第24章：新的人类分类同时创造了“做那种人”的可能，分类和被分类者一起变化。
+- 边界：本书区分它与资源分配造成的累积优势。
+
+### 〔V-29〕Jane Mansbridge，2003，“Rethinking Representation”
+
+- 出版：*American Political Science Review* 97(4): 515—528。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：预期型、自省型、替代型等代表形式；预期型代表正是沿时间追踪的代表关系。
+- 边界：本书的增量限于把这一时间维度接到修订入口。
+
+### 〔V-30〕Robert E. Goodin，2007，“Enfranchising All Affected Interests, and Its Alternatives”
+
+- 出版：*Philosophy & Public Affairs* 35(1): 40—68。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：所有受影响者原则及其困难。
+- 边界：本书不采用其“可能受影响者”的最宽解释。
+
+### 〔V-31〕Arash Abizadeh，2008，“Democratic Theory and Border Coercion: No Right to Unilaterally Control Your Own Borders”
+
+- 出版：*Political Theory* 36(1): 37—65。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：受强制者原则，即受到强制的人有资格参与对强制的辩护。
+- 边界：第27章按关系区分资格，是把受强制者原则和按利害分配组合起来，而不是新原则。
+
+### 〔V-32〕John S. Dryzek、Christian List，2003，“Social Choice Theory and Deliberative Democracy: A Reconciliation”
+
+- 出版：*British Journal of Political Science* 33(1): 1—28。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：协商可以诱导出单峰等结构，从而缓解社会选择的不可能结果。
+- 边界：第27章对论辩与表决的连接以此为前人工作。
+
+### 〔V-33〕James Mahoney、Kathleen Thelen编，2010，*Explaining Institutional Change: Ambiguity, Agency, and Power*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第28章：渐进制度变迁的四种类型，即替代、叠加、漂移与转换。
+- 边界：本书只采用类型区分。
+
+### 〔V-34〕James C. Scott，1998，*Seeing Like a State*
+
+- 出版：Yale University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第26章：可读性，即国家为了治理，把社会改造成可登记、可计数的形式。
+- 边界：本书不采纳其对高度现代主义的全部历史判断。
+
+### 〔V-35〕H. L. A. Hart，1961，*The Concept of Law*
+
+- 出版：Clarendon Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第25章：初级规则与次级规则；承认规则、变更规则和裁判规则是区分执行错误与规则争议的经典形式。
+- 边界：本书在此之上追问谁能启动变更。
+
+### 〔V-36〕Duncan Black，1948，“On the Rationale of Group Decision-making”
+
+- 出版：*Journal of Political Economy* 56(1): 23—34。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：单峰偏好下的中位选民结果。
+- 边界：只用于中位点论证的归属。
+
+### 〔V-37〕Roberto Mangabeira Unger，1987，*False Necessity: Anti-Necessitarian Social Theory in the Service of Radical Democracy*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第28章：形成性情境、“虚假必然性”，以及“可修订结构的结构”。
+- 边界：本书反对其把可塑性本身当作理想，见第28、30章。
+
+### 〔V-38〕Royal Commission into the Robodebt Scheme，2023，*Report*
+
+- 出版：Commonwealth of Australia，2023年7月7日。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第24、25章：澳大利亚社会保障机构用年度税务收入按两周平均，自动认定多付并追债，举证责任转到受助者身上；2019年联邦法院在 Amato 案中确认，仅凭平均计算确立的债务不成立。
+- 边界：只用报告中关于分类方法、举证责任和纠错延迟的认定。
+
+### 〔V-39〕Tweede Kamer der Staten-Generaal，Parlementaire ondervragingscommissie Kinderopvangtoeslag，2020，*Ongekend onrecht*
+
+- 出版：2020年12月17日。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第24、25章：荷兰育儿津贴案中，大量家长被税务机关当作欺诈者追回津贴，申诉长期无效；荷兰数据保护机构2020年认定，风险筛查中使用了国籍信息；2021年1月内阁因此辞职。
+- 边界：只用调查报告和监管认定中的程序事实。
+

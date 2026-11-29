@@ -5564,6 +5564,80 @@ AI 扩大了生成候选、组合记录、连接操作和参与提出问题的�
 
 此次修订不把近期文献一律当作对本书的支持。计算层次已存在接近的统一方案；生成认知已明确提出变量与约束的历史改变；关于非计算生命的强断言则须另行审查。第一部保留原形式结果，新增连续服务过程与有限轨迹生成的区分，并强调固定描述能够具有路径依赖，状态空间变更本身不是超计算能力的证明。
 
+### 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+#### I-22 Jacob Marschak、Roy Radner，1972
+
+- 出版：*Economic Theory of Teams*. Yale University Press（Cowles Foundation Monograph 22）。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第6章：利益一致的团队在信息分散时，最优决策取决于信息结构。分散实现问题早有这一经典表述。
+- 边界：团队理论假定目标共同、概率已知；本书的修订地位问题超出它的设定。
+
+#### I-23 Hans S. Witsenhausen，1968
+
+- 出版：“A Counterexample in Stochastic Optimum Control.” *SIAM Journal on Control* 6(1): 131—147。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第6章：在非经典信息结构下，即使是简单的线性—二次—高斯问题，最优分散策略也可以是非线性的；行动同时承担信号作用。
+- 边界：只用它说明信息结构可以改变问题的性质，不推广为社会协调的普遍定理。
+
+#### I-24 Bruce A. Francis、W. Murray Wonham，1976
+
+- 出版：“The Internal Model Principle of Control Theory.” *Automatica* 12(5): 457—465。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第8章：在动态调节问题中，要实现稳健的跟踪或抑制扰动，控制器必须包含外部信号生成机制的模型。这是比 Conant—Ashby 更强、也更切题的对应结果。
+- 边界：定理有线性系统和结构稳定性的条件，不能直接搬到社会组织。
+
+#### I-25 Herbert A. Simon、Albert Ando，1961
+
+- 出版：“Aggregation of Variables in Dynamic Systems.” *Econometrica* 29(2): 111—138。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第4章：近可分解系统的形式聚合定理，短期在块内达到平衡，长期在块之间演化。
+- 边界：结论依赖块内耦合强、块间耦合弱的量级分离。
+
+#### I-26 James P. Crutchfield、Karl Young，1989
+
+- 出版：“Inferring Statistical Complexity.” *Physical Review Letters* 63(2): 105—108。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：导论、第4章：按预测未来的等价类定义因果态，计算力学由此开始。闭包与预测等价的问题，早于近年的涌现研究。
+- 边界：只用它的概念框架，不使用其复杂性测度的具体数值。
+
+#### I-27 Cosma Rohilla Shalizi、James P. Crutchfield，2001
+
+- 出版：“Computational Mechanics: Pattern and Prediction, Structure and Simplicity.” *Journal of Statistical Physics* 104(3—4): 817—879。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第4章：因果态是预测充分、且在预测充分统计量中最小的划分。
+- 边界：适用于平稳过程的严格结果，社会对象只作类比。
+
+#### I-28 Charles H. Bennett，2003
+
+- 出版：“Notes on Landauer's Principle, Reversible Computation, and Maxwell's Demon.” *Studies in History and Philosophy of Modern Physics* 34(3): 501—510。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第1章：区分逻辑上不可逆的操作所对应的最小排热，与整个过程的总熵产生；准静态极限下后者可以趋于零。
+- 边界：Landauer 1961 原文没有这一区分；本书把它归于后来的工作。
+
+#### I-29 Antoine Bérut、Artak Arakelyan、Artyom Petrosyan、Sergio Ciliberto、Raoul Dillenschneider、Eric Lutz，2012
+
+- 出版：“Experimental Verification of Landauer's Principle Linking Information and Thermodynamics.” *Nature* 483: 187—189。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第1章：胶体粒子实验在慢速擦除中逼近 $kT\ln 2$ 的下界。
+- 边界：只证明特定实验系统，不换算为一般计算设备的实际耗能。
+
+#### I-30 Robert Rosen，1991
+
+- 出版：*Life Itself: A Comprehensive Inquiry into the Nature, Origin, and Fabrication of Life*. Columbia University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第2章：(M,R) 系统和“生物不可模拟”论证，是“生命不是算法”这一立场的经典强版本。
+- 边界：本书不接受它的不可计算结论，见〔I-31〕。
+
+#### I-31 Matteo Mossio、Giuseppe Longo、John Stewart，2009
+
+- 出版：“A Computable Expression of Closure to Efficient Causation.” *Journal of Theoretical Biology* 257(3): 489—498。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第2章：用 λ 演算给出效力因闭包的可计算表达，回应 Rosen。
+- 边界：证明的是闭包关系可以被计算地表达，不证明生命过程的全部物理实现都能有限模拟。
+
 <a name="research-02"></a>
 
 ## 第二部调研：组织、意义与主体
@@ -5889,6 +5963,38 @@ AI 扩大了生成候选、组合记录、连接操作和参与提出问题的�
 
 第十一章的位置／颜色构造采用独立均匀二值变量；枚举全部四种仅按颜色选择的确定性策略，成功率均为 $1/2$，随机混合也无法提高。第十二章在受限族 $q_\theta=(\theta,1-\theta,0)$ 中，导数变号给出对均匀三状态后验的最小 KL 为 $\ln(3/2)$。第十三章的三人多数选择要求给定情境下条件独立且概率相同，其结果为 $3p^2-2p^3$；$p=0.6$ 时为 $0.648$。这些都是标准数学方法构成的说明性例子，不是实际主体的测量值，也不主张新的数学定理。
 
+### 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+#### II-33 Ruth Garrett Millikan，1984
+
+- 出版：*Language, Thought, and Other Biological Categories*. MIT Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第11章：目的语义学用选择历史中的“专有功能”给出表征的对错标准，是本书功能规范观的主要竞争者。
+- 边界：本书接受“错误要有规范来源”，但拒绝把来源只放在演化史上，理由见第11章。
+
+#### II-34 Robert Cummins，1975
+
+- 出版：“Functional Analysis.” *Journal of Philosophy* 72(20): 741—765。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第9章：因果角色功能只问部件对系统某项能力的贡献，不问部件为何存在。
+- 边界：它和组织论功能观、目的论功能观构成三方比较。
+
+#### II-35 Artemy Kolchinsky、David H. Wolpert，2018
+
+- 出版：“Semantic Information, Autonomous Agency and Non-equilibrium Statistical Physics.” *Interface Focus* 8(6): 20180041。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第11章：用干预检验界定语义信息，即系统与环境的相关中，对维持自身存在起因果作用的那一部分。〔II-24〕沿用了这一思路。
+- 边界：形式定义依赖对“存活”变量的选取。
+
+#### II-36 Robert B. Brandom，1994
+
+- 出版：*Making It Explicit: Reasoning, Representing, and Discursive Commitment*. Harvard University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第12、13章：温度计、鹦鹉与概念掌握的对比，以及对统觉的规范性解读，都属于 Brandom 对 Sellars 和康德的阐释传统。
+- 边界：本书把这一读法标为阐释，不当作原典本身。
+
 <a name="research-03"></a>
 
 ## 第三部研究札记：语言、技术、规范与历史
@@ -6154,6 +6260,80 @@ AI 扩大了生成候选、组合记录、连接操作和参与提出问题的�
 技术决定论把新的生产工具直接配给一种社会形态；纯观念史把变化归结为理念传播；静态理性选择解释常把偏好和规则视为既定；纯支配解释容易低估参与者的学习与协作。本部的替代安排不是把四者平均拼接，而是依次追踪：什么被留下，谁能取得和解释它，什么实践使它继续有效，哪些后果由谁承担，以及后果怎样反馈到规则和主体的改变。
 
 若一个解释无法说明同一种技术何以进入不同制度，无法说明规则何以在文本不变时改变效果，或无法说明被排除者怎样形成争议能力，便尚未完成本部要求的机制分析。由此取得的是可比较的解释，而非一条可以事后包容全部事件的“历史自我运动”口号。
+
+### 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+#### 〔III-30〕Anthony Giddens，1984，*The Constitution of Society: Outline of the Theory of Structuration*
+
+- 出版：Polity Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：导论、第17、18章：结构二重性，即结构既是行动的媒介，又是行动的结果。这是本书“活动形成条件、条件形成活动者”最直接的前身。
+- 边界：本书的批评是：二重性是对称的本体论命题，说不出谁能改变结构，也说不出再生产在哪里失败。
+
+#### 〔III-31〕Margaret S. Archer，1995，*Realist Social Theory: The Morphogenetic Approach*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第17、18章：形态生成论区分结构条件、社会互动与结构精细化三个时段，反对把结构与行动“合并”。
+- 边界：本书采纳时序区分，并补上修订权限的分配问题。
+
+#### 〔III-32〕Bernard Stiegler，1994；Richard Beardsworth、George Collins英译1998，*Technics and Time, 1: The Fault of Epimetheus*
+
+- 出版：Stanford University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第15、33章：技术是记忆的外化（“后种系生成”），人与技术共同构成。
+- 边界：本书接受外化论，但认为“药”的比喻遮蔽了制度问题：外化的记忆是毒还是药，取决于谁拥有它、谁能修改它。
+
+#### 〔III-33〕André Leroi-Gourhan，1964—1965；Anna Bostock Berger英译1993，*Gesture and Speech*
+
+- 出版：MIT Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第15章：工具和记忆从身体向外部载体转移，是人类演化的长期趋势。
+- 边界：只用它的外化框架，不采用其演化阶段的具体年代判断。
+
+#### 〔III-34〕Ian Hacking，1995，“The Looping Effects of Human Kinds”
+
+- 出版：Dan Sperber、David Premack、Ann James Premack编，*Causal Cognition: A Multidisciplinary Debate*. Clarendon Press，351—394。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第17章：人类分类会被被分类者知晓并作出回应，从而改变分类所描述的对象，形成“回环效应”。
+- 边界：本书区分回环效应与单纯的资源累积效应。
+
+#### 〔III-35〕Robert K. Merton，1948，“The Self-Fulfilling Prophecy”
+
+- 出版：*The Antioch Review* 8(2): 193—210。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第17章：错误的情境定义引发新的行为，使原来的错误变成真实。
+- 边界：自我实现预言不需要被分类者理解分类，这一点与〔III-34〕不同。
+
+#### 〔III-36〕Robert B. Brandom，1994，*Making It Explicit*
+
+- 出版：Harvard University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第14章：道义记分，即说话者通过断言承担承诺、取得资格并接受问责。第14章的承诺—资格—问责结构属于这一传统。
+- 边界：本书的增量限于纠错权限的代价和经验进入程序的形式。
+
+#### 〔III-37〕Elinor Ostrom，1990，*Governing the Commons*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第17章：长期存续的公共池塘资源制度的设计原则，其中第4—6条是使用者监督、分级处罚与低成本的冲突解决。
+- 边界：设计原则是比较研究的归纳，不是充分条件。
+
+#### 〔III-38〕Wai Fung Lam，1998，*Governing Irrigation Systems in Nepal: Institutions, Infrastructure, and Collective Action*
+
+- 出版：ICS Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第17章：比较农民自管与机构管理的灌溉系统；第17章所引的尼泊尔材料出自这项研究。
+- 边界：只使用其比较结论的方向。
+
+#### 〔III-39〕G. A. Cohen，1978，*Karl Marx's Theory of History: A Defence*
+
+- 出版：Oxford University Press / Princeton University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第18章：用功能解释为生产力首要性辩护，是技术决定论“较强形式”最严谨的版本。
+- 边界：本书反对的正是这一强版本，理由见第18章。
 
 <a name="research-04"></a>
 
@@ -6460,6 +6640,52 @@ AI 扩大了生成候选、组合记录、连接操作和参与提出问题的�
 
 本部以保留这些机制、减少各领域互不相干的初始假设，并产生可区分推断，检验统一说明的优势。若在明确的同条件比较中，改变权限、表征或再生产投入并无预测的作用，而固定偏好与技术模型已充分解释变化，就应缩小相应机制的适用范围。统一性的目标是改进解释；完成了概念对应，尚不等于已经完成经验上的优越性证明。
 
+### 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+#### 〔IV-37〕Friedrich A. Hayek，1940，“Socialist Calculation: The Competitive ‘Solution’”
+
+- 出版：*Economica* n.s. 7(26): 125—149。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第21章：哈耶克直接回应兰格，论点包括新产品与质量变化、试错的速度、管理者的激励和责任。
+- 边界：正文把这些比较维度归于哈耶克本人。
+
+#### 〔IV-38〕Friedrich A. Hayek，1968；Marcellus S. Snow英译2002，“Competition as a Discovery Procedure”
+
+- 出版：*Quarterly Journal of Austrian Economics* 5(3): 9—23。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第21章：竞争生产此前不存在的知识，而不只是传递已有的分散信息。
+- 边界：这是哈耶克最强的论点；本书的回应在修订地位，而不在信息效率。
+
+#### 〔IV-39〕Katharina Pistor，2019，*The Code of Capital: How the Law Creates Wealth and Inequality*
+
+- 出版：Princeton University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第22章：法律给资产编码，赋予优先性、持久性、普遍性和可兑换性四项属性；第一章系统提出这一框架，〔IV-32〕是此后的回应文章。
+- 边界：本书用这四项属性分析收益资格，不采纳其全部法律史判断。
+
+#### 〔IV-40〕Kenneth J. Arrow，1962，“The Economic Implications of Learning by Doing”
+
+- 出版：*Review of Economic Studies* 29(3): 155—173。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第19、20章：生产经验积累为知识，行动改变未来的生产可能性。这是“行动改变未来资源”的经典动态模型。
+- 边界：第20章的 $h_{t+1}$ 递推属于这一传统。
+
+#### 〔IV-41〕Richard R. Nelson、Sidney G. Winter，1982，*An Evolutionary Theory of Economic Change*
+
+- 出版：Belknap Press of Harvard University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第20章：企业以惯例保存能力，组织边界影响知识在哪里生成、怎样保存。
+- 边界：本书的增量限于区分执行单位与权利主体。
+
+#### 〔IV-42〕Tobias Adrian、Hyun Song Shin，2010，“Liquidity and Leverage”
+
+- 出版：*Journal of Financial Intermediation* 19(3): 418—437。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第23章：中介机构按目标杠杆调整资产负债表，资产价格下跌时被迫抛售，使杠杆呈顺周期变化。
+- 边界：明斯基的融资结构分析覆盖不了这一机制。
+
 <a name="research-05"></a>
 
 ## 第五部调研：共同活动条件的配置与修订
@@ -6712,6 +6938,94 @@ AI 扩大了生成候选、组合记录、连接操作和参与提出问题的�
 第二十六章同时使用〔IV-32〕Pistor的法律回应和〔IV-33〕Braun、Christophers的资产管理研究。两项均已在[第四部文献](research/04-economy.md)记明版本、读取范围与限制，这里不重复编号或计作独立新文献。公共基金、基金管理者、项目公司与供水居民的例子由本书构造，不将文献的一般论证冒充某一地方的现成调查。
 
 新增比较同时核对收益归属、投资裁量、经营控制和公共责任。公共受益资格不能独自保证公众能够修订用途，私人委托也不必然取消公共能力。可检验的差别在于：授权和经营失利时，谁取得资料、谁能更换管理者、谁承担损失，以及必要服务能否连续。第二十三章引用的2026年OECD与FSB报告为期限和融资关系提供新的观察，不能替代这里的规范判断或公共基金个案证据。
+
+### 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+#### 〔V-28〕Ian Hacking，1986，“Making Up People”
+
+- 出版：Thomas C. Heller、Morton Sosna、David E. Wellbery编，*Reconstructing Individualism*. Stanford University Press，222—236。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第24章：新的人类分类同时创造了“做那种人”的可能，分类和被分类者一起变化。
+- 边界：本书区分它与资源分配造成的累积优势。
+
+#### 〔V-29〕Jane Mansbridge，2003，“Rethinking Representation”
+
+- 出版：*American Political Science Review* 97(4): 515—528。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：预期型、自省型、替代型等代表形式；预期型代表正是沿时间追踪的代表关系。
+- 边界：本书的增量限于把这一时间维度接到修订入口。
+
+#### 〔V-30〕Robert E. Goodin，2007，“Enfranchising All Affected Interests, and Its Alternatives”
+
+- 出版：*Philosophy & Public Affairs* 35(1): 40—68。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：所有受影响者原则及其困难。
+- 边界：本书不采用其“可能受影响者”的最宽解释。
+
+#### 〔V-31〕Arash Abizadeh，2008，“Democratic Theory and Border Coercion: No Right to Unilaterally Control Your Own Borders”
+
+- 出版：*Political Theory* 36(1): 37—65。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：受强制者原则，即受到强制的人有资格参与对强制的辩护。
+- 边界：第27章按关系区分资格，是把受强制者原则和按利害分配组合起来，而不是新原则。
+
+#### 〔V-32〕John S. Dryzek、Christian List，2003，“Social Choice Theory and Deliberative Democracy: A Reconciliation”
+
+- 出版：*British Journal of Political Science* 33(1): 1—28。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：协商可以诱导出单峰等结构，从而缓解社会选择的不可能结果。
+- 边界：第27章对论辩与表决的连接以此为前人工作。
+
+#### 〔V-33〕James Mahoney、Kathleen Thelen编，2010，*Explaining Institutional Change: Ambiguity, Agency, and Power*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第28章：渐进制度变迁的四种类型，即替代、叠加、漂移与转换。
+- 边界：本书只采用类型区分。
+
+#### 〔V-34〕James C. Scott，1998，*Seeing Like a State*
+
+- 出版：Yale University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第26章：可读性，即国家为了治理，把社会改造成可登记、可计数的形式。
+- 边界：本书不采纳其对高度现代主义的全部历史判断。
+
+#### 〔V-35〕H. L. A. Hart，1961，*The Concept of Law*
+
+- 出版：Clarendon Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第25章：初级规则与次级规则；承认规则、变更规则和裁判规则是区分执行错误与规则争议的经典形式。
+- 边界：本书在此之上追问谁能启动变更。
+
+#### 〔V-36〕Duncan Black，1948，“On the Rationale of Group Decision-making”
+
+- 出版：*Journal of Political Economy* 56(1): 23—34。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第27章：单峰偏好下的中位选民结果。
+- 边界：只用于中位点论证的归属。
+
+#### 〔V-37〕Roberto Mangabeira Unger，1987，*False Necessity: Anti-Necessitarian Social Theory in the Service of Radical Democracy*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第28章：形成性情境、“虚假必然性”，以及“可修订结构的结构”。
+- 边界：本书反对其把可塑性本身当作理想，见第28、30章。
+
+#### 〔V-38〕Royal Commission into the Robodebt Scheme，2023，*Report*
+
+- 出版：Commonwealth of Australia，2023年7月7日。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第24、25章：澳大利亚社会保障机构用年度税务收入按两周平均，自动认定多付并追债，举证责任转到受助者身上；2019年联邦法院在 Amato 案中确认，仅凭平均计算确立的债务不成立。
+- 边界：只用报告中关于分类方法、举证责任和纠错延迟的认定。
+
+#### 〔V-39〕Tweede Kamer der Staten-Generaal，Parlementaire ondervragingscommissie Kinderopvangtoeslag，2020，*Ongekend onrecht*
+
+- 出版：2020年12月17日。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第24、25章：荷兰育儿津贴案中，大量家长被税务机关当作欺诈者追回津贴，申诉长期无效；荷兰数据保护机构2020年认定，风险筛查中使用了国籍信息；2021年1月内阁因此辞职。
+- 边界：只用调查报告和监管认定中的程序事实。
 
 <a name="research-06"></a>
 
@@ -7071,6 +7385,73 @@ AI 扩大了生成候选、组合记录、连接操作和参与提出问题的�
 
 这些比较不把思想史写成逐人补足缺点的单线进步。黑格尔的制度中介、马克思对生产关系的批判、承认理论对社会关系的评价，以及生活形式和非同一性对批判方法的限制，回答不同问题。本书将它们连接的根据，是具体的人怎样形成能力、承受负担、取得回应并改变生活条件；连接是否成立，仍由正文的理由、构造及后续经验判断承担。
 
+### 2.3版增补：用于锋锐化论证的对照文献
+
+这些条目在2.3版加入。它们的用途是给本书的论点找准最接近的前人和最强的对手，说明本书在哪里继承、在哪里分歧，不作为细节证据。
+
+#### 〔VI-43〕Carol C. Gould，1988，*Rethinking Democracy: Freedom and Social Cooperation in Politics, Economy, and Society*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：导论、第29、31章：积极自由即个人能力和计划随时间的自我发展，要有物质与社会条件；平等的积极自由为参与共同活动的决策提供根据，并要求民主扩展到经济。这是本书自由定义最接近的前身。
+- 边界：本书的分歧：参与要有效，必须有能力的再生产；参与本身也不保证正当。
+
+#### 〔VI-44〕Roberto Mangabeira Unger，1987，*False Necessity*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：导论、第30、32章：修订情境的自由与“否定能力”。
+- 边界：本书反对把永久可修订本身当作理想；“维持”属于自由。
+
+#### 〔VI-45〕Charles Taylor，1979，“What's Wrong with Negative Liberty”
+
+- 出版：Alan Ryan编，*The Idea of Freedom: Essays in Honour of Isaiah Berlin*. Oxford University Press，175—193。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第29章：机会概念与行使概念的区分。本书据此回应罗尔斯对自由与自由之价值的区分。
+- 边界：Taylor 的论证以自我实现为背景，本书只采用概念区分。
+
+#### 〔VI-46〕Philip Pettit，2012，*On the People's Terms: A Republican Theory and Model of Democracy*
+
+- 出版：Cambridge University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第29章：自由是一种社会地位，要求公民能“直视他人”，并要有资源和保护支撑。能力与地位的结合，一部分已在其方案中。
+- 边界：本书的分歧在修订地位的分配和能力再生产。
+
+#### 〔VI-47〕Joseph Raz，1986，*The Morality of Freedom*
+
+- 出版：Clarendon Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第29、30章：自主要求足够的选项、独立于强制和操纵，以及相应的心智能力；选项由社会形式提供。
+- 边界：本书与其至善论的国家理论保持距离。
+
+#### 〔VI-48〕Serene J. Khader，2011，*Adaptive Preferences and Women's Empowerment*
+
+- 出版：Oxford University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第30章：适应性偏好的识别，以及对家长主义的“协商式”回应。
+- 边界：第30章第五节与其思路相近，应作为直接对话对象。
+
+#### 〔VI-49〕Joel Feinberg，1986，*Harm to Self*
+
+- 出版：Oxford University Press（*The Moral Limits of the Criminal Law*, Vol. 3）。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第30章：软家长主义与硬家长主义的区分。
+- 边界：只用于给出干预权限的条件。
+
+#### 〔VI-50〕Ian Carter，2011，“Respect and the Basis of Equality”
+
+- 出版：*Ethics* 121(3): 538—571。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第31章：范围属性与“不透明的尊重”，即平等尊重要求不去评估人在门槛以上的能力差异。
+- 边界：本书用它补出平等地位论证中原先隐含的前提。
+
+#### 〔VI-51〕Martha C. Nussbaum，2011，*Creating Capabilities: The Human Development Approach*
+
+- 出版：Belknap Press of Harvard University Press。
+- 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
+- 使用：第29章：核心能力清单与门槛。
+- 边界：本书不采用固定清单，理由见第29章。
+
 <a name="research-07"></a>
 
 ## 第七部文献调研：AI 时代的变化、判断与制度实践
@@ -7346,6 +7727,26 @@ Peter John Lambert, Yannick Schindler. 2026. “The Broken Ladder: AI, Remote Wo
 本部引用的出版年份不等于数据年份；2026 年发表的劳动研究可能使用更早记录。工作论文、机构综合报告、实验与描述性比较分别标明。理论文献的介绍限于本部需要使用的具体观点，原文入口供读者继续审查。
 
 [返回书稿首页](README.md)
+
+### 2.3版增补：对照研究
+
+#### VII-37　Vivalt 等：保障收入与劳动供给
+
+Eva Vivalt, Elizabeth Rhodes, Alexander W. Bartik, David E. Broockman, Patrick K. Krause, Sarah Miller. 2024. “The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States.” NBER Working Paper 32719，2024年7月，2025年9月修订。[NBER页面](https://www.nber.org/papers/w32719)。
+
+美国两州 1,000 名低收入者随机获得每月 1,000 美元，为期三年，对照组每月 50 美元。2024年版摘要报告：不含转移的个人收入每年下降约 1,800 美元，劳动参与下降 3.9 个百分点，每周工时减少约 1—2 小时，伴侣的工时也有相近减少；修订版的数值有调整。第37章用它说明无条件现金会带来温和但真实的劳动供给下降，不把它推到全民永久方案的一般均衡效果上。本轮核对了摘要和公开概述，没有逐表复核修订版。
+
+#### VII-38　Jones、Marinescu：阿拉斯加永久基金分红
+
+Damon Jones, Ioana Marinescu. 2022. “The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund.” *American Economic Journal: Economic Policy* 14(2): 315—340. [期刊页面](https://www.aeaweb.org/doi/10.1257/pol.20190299)。
+
+普遍、永久的分红没有降低总体就业，兼职就业上升约 1.8 个百分点（约 17%）；作者用本地需求等一般均衡效应解释。兼职估计在一些设定下只是边缘显著。第37章把它和〔VII-37〕对照：个人层面的劳动供给效应，与普遍、永久方案下的总体效果，是两个不同的问题。
+
+#### VII-39　Dauth 等：机器人冲击下的调整方式
+
+Wolfgang Dauth, Sebastian Findeisen, Jens Suedekum, Nicole Woessner. 2021. “The Adjustment of Labor Markets to Robots.” *Journal of the European Economic Association* 19(6): 3104—3153。
+
+德国制造业的机器人采用没有造成在职者大规模失业，调整主要通过减少新进入者来完成。第36章据此承认：“先减招聘、后裁员”是自动化冲击中常见的调整顺序，它本身不能区分 AI 与其他冲击；第一项预测必须靠与低暴露对照组的差异来检验。本轮只使用其主要结论的方向。
 
 <a name="research-08"></a>
 
