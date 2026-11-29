@@ -24,6 +24,8 @@ Anders Humlum, Emilie Vestergaard. 2026. “Still Waters, Rapid Currents: Early 
 
 2.3版核对（该版第3.4节）：作者也直接检查了入口。鼓励使用聊天机器人的工作场所，总工时、就业以及22—25岁人员的就业占比都没有差异性变化，占比的效应可排除超过三分之一个百分点；采用前已在该工作场所的在职者，工时和职业流动也无差异。作者同时复现了丹麦若干高暴露职业中青年就业的总量下降，并据此认为这一下降不来自实际采用者。所以不能说这项研究只观察在职者、识别不到入口效应。第34章把它当作“替代先落在入口”这一判断最有分量的经验挑战：它与〔VII-04〕不矛盾，但表明到2024年底，入口下降还不能归于实际采用；本书的顺序判断，要在实际采用已使单位业务人工下降的地方检验。
 
+第36章第1项的撤回条件和对照口径使用了该版第3.4节的结果。
+
 ### VII-04　Brynjolfsson、Chandar、Chen：青年就业的早期信号
 
 Erik Brynjolfsson, Bharat Chandar, Ruyu Chen. 2026. “Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence.” 2026 年 8 月修订。[研究主页](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/)；[该版论文](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf)。
@@ -120,11 +122,13 @@ Philippe Van Parijs. 1991. “Why Surfers Should Be Fed: The Liberal Case for an
 
 核对外部资源、就业租金和真实自由的辩护。用于第 35 章提出基本收入的强论据。本书随后讨论参与地位和共同活动的缺口，不把现金保障与完整自由画等号；第35章据此主张现金是底线而不是中心，这是本书的判断，不是 Van Parijs 的结论。
 
+第37章接受其关于拒绝能力的论证，分歧在于训练入口、收益索取权和分类修订权都不是个人用钱买得到的。
+
 ### VII-20　芬兰基本收入实验：经验效果的范围
 
 Ministry of Social Affairs and Health / Kela. 2020. “Results of the Basic Income Experiment: Small Employment Effects, Better Perceived Economic Security and Mental Wellbeing.” 5 月 6 日。[政府发布的评估说明](https://valtioneuvosto.fi/en/-/1271139/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi)。
 
-使用官方评估说明中就业、调查及 2018 年其他政策变化的区分。第 37 章将其作为有限制度试验，未把调查结果写成对所有人已识别的因果效应，也不从特定实验推出全民永久方案的价格与财政后果。
+实验对象是 2016 年 11 月领取失业救济的 25—58 岁失业者，随机抽取 2,000 人，2017—2018 年每月无条件领取 560 欧元。使用官方评估说明中就业、调查及 2018 年其他政策变化的区分。样本是失业者，结论不能直接推到全体劳动年龄人口。第 37 章将其作为有限制度试验，未把调查结果写成对所有人已识别的因果效应，也不从特定实验推出全民永久方案的价格与财政后果。
 
 ### VII-21　Selbst 等：技术边界与社会目标
 
@@ -159,6 +163,8 @@ Charles I. Jones, Christopher Tonetti. 2020. “Nonrivalry and the Economics of 
 Arvind Narayanan, Sayash Kapoor. 2025. “AI as Normal Technology.” Knight First Amendment Institute。[机构原文](https://knightcolumbia.org/research/ai-as-normal-technology)。网页显示4月15日，页面建议引文写4月14日，本稿保留这一日期差异。
 
 读取导言、第一部分的扩散、应用验证与经济影响讨论，第二部分能力、权力与控制的论证，以及第四部分政策分歧相关段落。属于明确提出世界观和预测的学术论说，不是已验证的扩散时间定律。第三十三、三十六章认真比较其缓慢转型路径；本书的局部入口判断与总体扩散须使用不同观察单位，不能只凭模型评测反驳它。第33章承认其关于总体扩散速度的判断，分歧在于入口与决定权可以先于整体转型转移；其关于监督可由多种方式承担的主张，回答的是有没有人能改变系统，不回答受影响者能否参与修改。
+
+第36章第5项中常态技术论的对照预测，是本书按其逻辑推出的，不是作者原话。
 
 ### VII-26　Vaccaro等：组合绩效与比较基线
 
@@ -229,6 +235,8 @@ Zara Contractor, Germán Reyes. 2026. “Experimental Evidence on the Learning I
 Peter John Lambert, Yannick Schindler. 2026. “The Broken Ladder: AI, Remote Work, and Early-Career Hiring.” CEP Discussion Paper 2193，6月10日。[机构摘要与全文入口](https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12306)；[论文](https://cep.lse.ac.uk/pubs/download/dp2193.pdf)。
 
 核查官方摘要、主要比较和识别讨论。资料覆盖2017—2025年四国招聘及岗位发布；AI暴露与远程工作暴露共同进入估计后，前者系数明显减弱。第三十六章据此下调第一项预测的相对把握，分开招聘调整顺序与AI因果贡献，增记远程安排、带教和人数构成。该文为观察性工作论文，不能据此宣布未来没有AI替代。论文早于原预测，本轮记录的是新增核查，不改写成后来才发生的证据。
+
+第36章第1项据此把比较组限定为远程安排相近的业务。
 
 ## 2.1版修订与可推翻的比较
 

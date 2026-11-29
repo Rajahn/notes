@@ -91,5 +91,6 @@
 - [第二版逐章修订说明](../research/10-v2-revision.md)
 - [近年研究对话与 2.1 版修订](../research/11-recent-dialogues.md)
 - [思想传统、现代资本主义与2.2版修订](../research/12-traditions-and-capitalism.md)
+- [2.3 版修订记录：让论点下判断](../research/13-v2-3-sharpening.md)
 
 [返回书稿首页](../README.md)
