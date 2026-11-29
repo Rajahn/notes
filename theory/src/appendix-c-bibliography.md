@@ -48,6 +48,7 @@
 - Eric Arazo, Diego Ortego, Paul Albert, Noel O'Connor, Kevin McGuinness. Pseudo-Labeling and Confirmation Bias in Deep Semi-Supervised Learning. *IJCNN*, 2020.（17）
 - Martin Arjovsky, Léon Bottou, Ishaan Gulrajani, David Lopez-Paz. Invariant Risk Minimization. arXiv:1907.02893, 2019.（6）
 - Peter Armitage, C. K. McPherson, B. C. Rowe. Repeated Significance Tests on Accumulating Data. *Journal of the Royal Statistical Society, Series A*, 132(2), 1969.（37、40）
+- Peter M. Aronow, Donald P. Green, Donald K. K. Lee. Sharp Bounds on the Variance in Randomized Experiments. *Annals of Statistics*, 42(3), 2014.（35）
 - Sanjeev Arora, Boaz Barak. *Computational Complexity: A Modern Approach*. Cambridge University Press, 2009.（0.6）
 - Simran Arora, Avanika Narayan, Mayee Chen, Laurel Orr, Neel Guha, Kush Bhatia, Ines Chami, Frederic Sala, Christopher Ré. Ask Me Anything: A Simple Strategy for Prompting Language Models. *ICLR*, 2023.（17）
 - Susan Athey, Julie Tibshirani, Stefan Wager. Generalized Random Forests. *Annals of Statistics*, 47(2), 2019.（35）
@@ -126,6 +127,7 @@
 - Léon Bottou, Jonas Peters, Joaquin Quiñonero-Candela, Denis X. Charles, D. Max Chickering, Elon Portugaly, Dipankar Ray, Patrice Simard, Ed Snelson. Counterfactual Reasoning and Learning Systems: The Example of Computational Advertising. *Journal of Machine Learning Research*, 14, 2013.（35）
 - Léon Bottou, Olivier Bousquet. The Tradeoffs of Large Scale Learning. *Advances in Neural Information Processing Systems 20*（NIPS 2007）.（1、46）
 - Stéphane Boucheron, Gábor Lugosi, Pascal Massart. *Concentration Inequalities: A Nonasymptotic Theory of Independence*. Oxford University Press, 2013.（0.2、45）
+- Olivier Bousquet, Steve Hanneke, Shay Moran, Nikita Zhivotovskiy. Proper Learning, Helly Number, and an Optimal SVM Bound. *COLT*, 2020.（2）
 - Xavier Bouthillier 等. Accounting for Variance in Machine Learning Benchmarks. *MLSys*, 2021.（48）
 - G. E. P. Box, J. S. Hunter. The $2^{k-p}$ Fractional Factorial Designs. *Technometrics*, 3, 1961.（37）
 - George E. P. Box, J. Stuart Hunter, William G. Hunter. *Statistics for Experimenters: Design, Innovation, and Discovery*. Wiley, 第 2 版 2005.（37）
@@ -143,6 +145,7 @@
 - Frank Bretz, Willi Maurer, Werner Brannath, Martin Posch. A Graphical Approach to Sequentially Rejective Multiple Test Procedures. *Statistics in Medicine*, 28, 2009.（38）
 - Glenn Brier. Verification of Forecasts Expressed in Terms of Probability. *Monthly Weather Review*, 78(1), 1950.（7）
 - Andrei Broder. On the Resemblance and Containment of Documents. *Compression and Complexity of Sequences*, 1997.（0.8）
+- Guy Van den Broeck, Adnan Darwiche. On the Role of Canonicity in Knowledge Compilation. *AAAI*, 2015.（25）
 - Irwin Bross. Misclassification in 2×2 Tables. *Biometrics*, 10(4), 1954.（15）
 - Lawrence Brown, T. Tony Cai, Anirban DasGupta. Interval Estimation for a Binomial Proportion. *Statistical Science*, 16(2), 2001.（0.1、0.3、4）
 - Tom B. Brown et al. Language Models are Few-Shot Learners. *NeurIPS*, 2020.（45）
@@ -275,6 +278,7 @@
 - Thorsten Dickhaus. *Simultaneous Statistical Inference*. Springer, 2014.（38）
 - Thomas Dietterich. Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms. *Neural Computation*, 10(7), 1998.（0.3、4）
 - Peng Ding. *A First Course in Causal Inference*. Chapman & Hall/CRC, 2024.（35）
+- Peng Ding, Tyler J. VanderWeele. Sensitivity Analysis Without Assumptions. *Epidemiology*, 27(3), 2016.（35）
 - Irit Dinur, David Steurer. Analytical Approach to Parallel Repetition. *STOC*, 2014.（0.6）
 - Jesse Dodge, Suchin Gururangan, Dallas Card, Roy Schwartz, Noah A. Smith. Show Your Work: Improved Reporting of Experimental Results. *EMNLP*, 2019.（48）
 - Pedro Domingos. A Unified Bias-Variance Decomposition and its Applications. *ICML*, 2000.（3）
@@ -494,6 +498,7 @@
 - Hao Hu, Mohamed Siala, Emmanuel Hebrard, Marie-José Huguet. Learning Optimal Decision Trees with MaxSAT and its Integration in AdaBoost. *IJCAI*, 2020.（11）
 - Shengran Hu, Cong Lu, Jeff Clune. Automated Design of Agentic Systems. *ICLR*, 2025.（44）
 - Wen-Chao Hu 等. Efficient Rectification of Neuro-Symbolic Reasoning Inconsistencies by Abductive Reflection. *AAAI*, 2025.（26）
+- Wen-Chao Hu, Qi-Jie Li, Lin-Han Jia, Cunjing Ge, Yu-Feng Li, Yuan Jiang, Zhi-Hua Zhou. Curriculum Abductive Learning. *NeurIPS*, 2025.（26）
 - Xiyang Hu, Cynthia Rudin, Margo Seltzer. Optimal Sparse Decision Trees. *NeurIPS*, 2019.（0.5、11）
 - Jiani Huang, Ziyang Li, Binghong Chen, Karan Samel, Mayur Naik, Le Song, Xujie Si. Scallop: From Probabilistic Deductive Databases to Scalable Differentiable Reasoning. *NeurIPS*, 2021.（25）
 - Yimin Huang, Marco Valtorta. Pearl's Calculus of Intervention Is Complete. *UAI*, 2006.（33）
