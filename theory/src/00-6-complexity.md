@@ -352,7 +352,7 @@ $$
 
 **定理 0.6.8（Feige 1998，只陈述）** 对任意 $\varepsilon>0$，除非 NP 中的问题都能在 $n^{O(\log\log n)}$ 时间内确定性地解决，否则不存在多项式时间算法把集合覆盖近似到 $(1-\varepsilon)\ln n$ 以内。
 
-后来 Dinur 与 Steurer（2014）把前提减弱为 $\mathrm P\neq\mathrm{NP}$。也存在具体的实例让贪心的结果是最优的 $\Theta(\log n)$ 倍（练习 0.6.4）。
+后来 Dinur 与 Steurer（2014）把前提减弱为 $\mathrm P\neq\mathrm{NP}$。也存在具体的实例让贪心的结果是最优的 $\Theta(\log n)$ 倍（$\Theta$ 表示上下界同阶：既是 $O(\log n)$，又至少是 $\log n$ 的常数倍）（练习 0.6.4）。
 
 ### 小结
 

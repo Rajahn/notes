@@ -93,7 +93,7 @@
 
 # 附录
 
-- [附录 A　符号表]()
-- [附录 B　阅读路线]()
-- [附录 C　文献表]()
-- [附录 D　练习答案]()
+- [附录 A　符号表](appendix-a-notation.md)
+- [附录 B　阅读路线](appendix-b-reading-routes.md)
+- [附录 C　文献表](appendix-c-bibliography.md)
+- [附录 D　练习答案](appendix-d-exercises.md)
