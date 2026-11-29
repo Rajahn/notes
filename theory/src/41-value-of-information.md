@@ -886,7 +886,7 @@ $\int_0^{1/4}(1-4\theta)12\theta(1-\theta)^2d\theta$。展开 $(1-4\theta)\theta
 - David Heckerman, Eric Horvitz, Blackford Middleton. An Approximate Nonmyopic Computation for Value of Information. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 1993. 非短视信息价值的近似计算。
 - Shanti Gupta, Klaus Miescke. Bayesian Look Ahead One-Stage Sampling Allocations for Selection of the Best Population. *Journal of Statistical Planning and Inference*, 1996. 排序与选择中的一步前瞻分配，知识梯度的前身。
 - Peter Frazier, Warren Powell, Savas Dayanik. A Knowledge-Gradient Policy for Sequential Information Collection. *SIAM Journal on Control and Optimization*, 2008. 知识梯度的定义、最优性与一致性。
-- Peter Frazier, Warren Powell, Savas Dayanik. The Knowledge-Gradient Policy for Correlated Normal Beliefs. *INFORMS Journal on Computing*, 21(4), 2009. 相关正态信念下的知识梯度，区分候选真实水平之间的相关与测量的相关。
+- Peter Frazier, Warren Powell, Savas Dayanik. The Knowledge-Gradient Policy for Correlated Normal Beliefs. *INFORMS Journal on Computing*, 21(4), 2009. 候选的均值服从相关的多元正态先验时，知识梯度的计算与性质。
 - Peter Frazier, Warren Powell. Paradoxes in Learning and the Marginal Value of Information. *Decision Analysis*, 2010. 信息边际价值不是凹的对知识梯度的影响。
 - Andreas Krause, Carlos Guestrin. Near-Optimal Nonmyopic Value of Information in Graphical Models. *UAI*, 2005. 图模型中非短视信息价值的计算与近似保证。
 - Daniel Golovin, Andreas Krause. Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization. *Journal of Artificial Intelligence Research*, 42, 2011. 自适应单调与自适应次模的定义和贪心保证（定理 41.10）。
