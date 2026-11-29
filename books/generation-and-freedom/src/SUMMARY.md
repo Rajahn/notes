@@ -89,5 +89,6 @@
 - [论证与思想对话总表](../research/08-argument-map.md)
 - [第二版校订与核查记录](../research/09-editorial-review.md)
 - [第二版逐章修订说明](../research/10-v2-revision.md)
+- [近年研究对话与 2.1 版修订](../research/11-recent-dialogues.md)
 
 [返回书稿首页](../README.md)

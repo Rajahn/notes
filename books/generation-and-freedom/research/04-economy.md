@@ -198,6 +198,40 @@
 - 章节对话：第二十二章先区分劳动价值与生产价格，再与Sraffa的两商品系统比较。
 - 支持与边界：Marx已明确区分二者，不能将其强版本写成每种商品价格都严格等于直接劳动时间。本书既未完成价值转形问题，也未把Sraffa的价格方程冒充对资本主义全部社会关系的解释。
 
+## 2026年11月29日补充：近期理论对话
+
+本轮检索2022—2026年原作，保留旧编号。新增四项条目，其中〔IV-28〕、〔IV-29〕与第七部是同一作品，不重复计作独立文献。近期研究促使本部把技术与制度的关系写成双向形成：技术既受投入和权利配置引导，也可能改变可核验的对象、可实施的承诺以及参与者的构成。下列阅读范围不代表通读作者全部著作。
+
+### 〔IV-26〕Daron Acemoglu、Simon Johnson，2023，Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity
+
+- 原作：[作者机构的序言与书目](https://shapingwork.mit.edu/power-and-progress/)；[MIT Sloan署名书摘，2023年5月16日](https://mitsloan.mit.edu/ideas-made-to-matter/its-time-to-rechart-course-technology-here-are-4-ways-to-start)；[作者讲义，文件标识July2023](https://shapingwork.mit.edu/wp-content/uploads/2023/08/PandP_Acemoglu-Johnson_July2023.pdf)。[美国初版出版记录](https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702554/)为2023年5月16日。
+- 实际读取：公开序言相关段落、上述书摘全文和21页讲义，重点为技术方向、劳动互补与制衡力量；未通读560页全书，不据书摘独立确认所有历史个案。
+- 章节对话与边界：第十九章回应技术路线的选择，不把作者立场写成禁止自动化。新增项目收益构造由本稿承担；它比较收益取得与资助选择，不能单靠参数例子证明现实创新组合已经过度自动化。
+
+### 〔IV-27〕Dirk Bergemann、Marek Bojko、Paul Dütting、Renato Paes Leme、Haifeng Xu、Song Zuo，2025，Data-Driven Mechanism Design: Jointly Eliciting Preferences and Information
+
+- 原作：[Cowles官方PDF](https://cowles.yale.edu/sites/default/files/2026-01/d2418r2_0.pdf)；[版本登记](https://elischolar.library.yale.edu/cowles-discussion-paper-series/2904/)。采用CFDP2418R2，正文署2025年12月23日；文件上传目录的2026年不是版本日期。登记61页，PDF另有一页机构封面。
+- 实际读取：导论、第2.1、3.1—3.2、4.1—4.2节主要设定与精确实现推导，第4.4节、第5.2节购物代理应用、第6节。未逐项复核全部附录证明。
+- 章节对话与边界：第二十、二十一章据此修正信息与制度能力过强分离的写法。原文的准线性收益、可核验估计及条件独立等设定不能省略；有效配置、激励实现、预算平衡和规范正当分别判断。原文动态推荐仍以给定偏好状态为学习对象，本书另研究目标及授权如何改变。
+
+### 〔IV-28〕Brennan McDavid、Lynne Kiesling、David Chassin，2026，Markets, Agency, and Trust: AI Agents and the Knowledge Problem
+
+- 原作：[期刊开放全文](https://link.springer.com/article/10.1007/s11138-025-00711-4)，The Review of Austrian Economics，2026年3月3日在线发表。DOI中的2025不代表刊期。
+- 实际读取：第2节知识、委托与信任框架，第3节TESS系统结构相关段落，第4节分析及第5节结论。作者声明本研究未生成或分析数据，不作为部署效果的因果证据。
+- 章节对话与边界：第二十章用于认识通道与组织边界，第三十三章另讨论目的修订。原作已考虑动态偏好，不能把它弱化为固定偏好论；本稿关于改变提问格式及权限的构造不归给作者。对应〔VII-27〕。
+
+### 〔IV-29〕Nikolos Gurney、Fred Morstatter，2026，Beyond Named Mechanisms: Economic Institutions as a Design Space for Artificial Agents
+
+- 原作：[arXiv官方PDF](https://arxiv.org/pdf/2611.15017)，内页标识2611.15017v1，2026年11月11日；[作者机构目录](https://www.isi.edu/results/publications/page/2/)复核题名与作者。
+- 实际读取：5页PDF的第1—7节及图1、表1。属于概念框架与示范模拟的预印本；未运行附带代码，不称为现实制度检验。
+- 章节对话与边界：第二十二章与第三十三章承认其与本书的实质邻近。成功执行轨迹不能穷尽产权关系；本稿继续比较失败、退出和义务延续。原作明示模拟没有建立效率、激励、均衡或真实性，不能借此宣告一种制度已经优越。对应〔VII-28〕。
+
+### 本轮改变了哪些推断
+
+第十九章将选择技术路线放回再生产，而非只在既定技术之后讨论分配；第二十章区分操作、可交易任务与责任的边界；第二十一章明确新增验证可以扩大制度可实施范围；第二十二章将执行单位与权利主体分开；第二十三章进一步说明清算网络节点需要责任规则才能确定。
+
+这些联系产生三项可区分检验：改变资助与受益连接是否先改变项目组合；新增验证是否只有在相应证据和执行资格成立时才改变契约；保持生产轨迹相同、只改变责任和继承安排，是否会在损失或退出时产生不同结果。若相关差异不存在，就应缩小相应解释，不能把任何结果都称为制度共同生成。
+
 ## 第二版的比较设计与解释增益
 
 | 章节 | 共同问题 | 对照的强版本 | 本书增加的可检验区别 |
