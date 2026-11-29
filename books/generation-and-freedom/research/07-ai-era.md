@@ -1,6 +1,6 @@
 # 第七部文献调研：AI 时代的变化、判断与制度实践
 
-研究截止：2026 年 11 月 28 日。本部区分技术能力、组织采用、任务变化、就业与收入结果，随后从本书关于行动条件、权力和自由的理论提出判断与制度方案。研究材料不能直接给出一个全世界通用的失业时间表。
+研究截止：2026 年 11 月 29 日；第 36 章六项预测保留 11 月 28 日的判断基线与时间窗。本部区分技术能力、组织采用、任务变化、就业与收入结果，随后从本书关于行动条件、权力和自由的理论提出判断与制度方案。研究材料不能直接给出一个全世界通用的失业时间表。
 
 ## 核心文献与使用范围
 
@@ -147,6 +147,56 @@ Anton Korinek, Charles I. Jones, Szymon Sacher, Tess Cotter, Peter McCrory. 2026
 Charles I. Jones, Christopher Tonetti. 2020. “Nonrivalry and the Economics of Data.” *American Economic Review* 110(9): 2819–2858。[作者提供的全文](https://web.stanford.edu/~chadj/JonesTonetti_DataNonrivalry.pdf)。
 
 核对数据可被多方使用、共享激励和产权比较的模型问题。用于第 33 章区分可复制知识与排他性控制。本书关于使用、权限、公共地位的分层比较并非该论文已经证明的制度结论；也未据其特定模型宣布一种数据产权适用于所有情境。
+
+## 2026年11月29日新增：与近期原作的实质对话
+
+本轮新增六项作品，与第四部新增的两项不同作品合计八项；〔VII-27〕、〔VII-28〕在第四部亦有对应条目。筛选优先考虑能够改变问题设置和区分预测的研究，而非重复加入就业数字。正文只简述直接使用的论点，另行展开本书的构造和检验。
+
+### VII-25　Narayanan、Kapoor：常态技术论的竞争判断
+
+Arvind Narayanan, Sayash Kapoor. 2025. “AI as Normal Technology.” Knight First Amendment Institute。[机构原文](https://knightcolumbia.org/research/ai-as-normal-technology)。网页显示4月15日，页面建议引文写4月14日，本稿保留这一日期差异。
+
+读取导言、第一部分的扩散、应用验证与经济影响讨论，第二部分能力、权力与控制的论证，以及第四部分政策分歧相关段落。属于明确提出世界观和预测的学术论说，不是已验证的扩散时间定律。第三十三、三十六章认真比较其缓慢转型路径；本书的局部入口判断与总体扩散须使用不同观察单位，不能只凭模型评测反驳它。
+
+### VII-26　Vaccaro等：组合绩效与比较基线
+
+Michelle Vaccaro, Abdullah Almaatouq, Thomas W. Malone. 2024. “When Combinations of Humans and AI Are Useful: A Systematic Review and Meta-analysis.” Nature Human Behaviour 8: 2293–2303，10月28日。[原文及方法](https://www.nature.com/articles/s41562-024-02024-1)。
+
+读取摘要、结果、讨论、限制及方法中的纳入标准和三层元分析。第三十四章区分辅助增益与超过最佳单方的组合增益；研究窗口止于2023年6月，不代表当前所有LLM。需三种实验条件的纳入规则会排除无法单独完成的某些协作；创造类子组点估计为正，也不能写成其组合增益已经显著。未重新估计原始数据。
+
+### VII-27　McDavid、Kiesling、Chassin：委托改变知识路径
+
+Brennan McDavid, Lynne Kiesling, David Chassin. 2026. “Markets, Agency, and Trust: AI Agents and the Knowledge Problem.” The Review of Austrian Economics，3月3日。[开放原文](https://link.springer.com/article/10.1007/s11138-025-00711-4)。对应〔IV-28〕，实际范围见该条。
+
+第三十三章由此将委托接到目的形成。原作并未把人机关系只理解为静态偏好的传递，也未给出TESS的新增因果估计。本稿比较调整既有参数与改写目标、授权范围，不将“提高信任”直接等同于增强使用者的修订地位。
+
+### VII-28　Gurney、Morstatter：参与者与制度位置可以分离
+
+Nikolos Gurney, Fred Morstatter. 2026. “Beyond Named Mechanisms: Economic Institutions as a Design Space for Artificial Agents.” arXiv:2611.15017v1，11月11日。[官方全文](https://arxiv.org/pdf/2611.15017)。对应〔IV-29〕，读取第1—7节、图1和表1。
+
+第三十三章明确承认这一理论近邻，第三十七章据自身制度论证区分受益资格与执行实例数量。本文是研究纲领和示范，不提供人工主体道德地位的结论。我们的进一步问题是外部认可、持续责任与修订资格怎样在历史关系中形成；这仍须由具体机制支持。
+
+### VII-29　Bracale Syrnikov等：可执行治理与提示规则
+
+Marcantonio Bracale Syrnikov, Federico Pierucci, Marcello Galisai, Matteo Prandi, Piercosma Bisconti, Francesco Giarrusso, Olga Sorokoletova, Vincenzo Suriani, Daniele Nardi. 2026. “Institutional AI: Governing LLM Collusion in Multi-Agent Cournot Markets via Public Governance Graphs.” arXiv:2601.11369v2，1月20日；初版1月16日。[指定版本全文](https://arxiv.org/html/2601.11369v2)。
+
+读取摘要、第4节机制、第5—6节设计、指标与执行，第7节结果及第8—9节讨论和限制；未运行代码。第三十七章仅使用有限模拟中的治理比较。代理阈值可能被规避，两企业环境没有证明规模化效果；执行清单版本固定与规则永久不得修订不同。本文不证明规范内化无用，也不独自解决制定者的正当资格。
+
+### VII-30　Zoran：成果形成与参与者的形成
+
+Amit Raphael Zoran. 2026. “More Than We Can Make: Generative AI, Artistic Forms, and Artistic Becoming.” AI & SOCIETY，10月3日。[开放原文](https://link.springer.com/article/10.1007/s00146-026-03379-x)。
+
+读取导言、第3—6节及结论，重点为制作、接受和文化三个层次及脱钩的限定。第三十五章作跨领域机制比较，不把艺术论说或作者的实践展示当训练因果证据。原作不把旧工艺当唯一有效路径；本稿也不以生产更多成果或保留更多手工步骤单独证明能力形成。
+
+## 本轮修订与可推翻的比较
+
+第三十三章不再只比较能力是否扩散，而加入执行实例、控制来源、责任和公共地位的分离。第三十四章将人机组合的基线和任务边界变化补入替代模型；错误率随复核时间下降被明确保留为需检验的模型假设。第三十五章说明产出可以失去作为训练经历的可靠代理作用，却不因此证明实践必然消失。
+
+第三十六章保留六项预测的全部时间窗，新增三组记录：执行实例与独立控制者及责任主体的对应；验收标准与边界外劳动及完整责任；撤回授权、改写目标和异议对实际行动的效力。它们用于区分原判断中的竞争机制，不构成用新口径替旧预测免责。
+
+第三十七章进一步分开规则遵守、既定目标达成和规则修订地位。若只改变执行后果便改善合格产出，这是机制实施的证据；若目标变更与申诉仍无实际效力，就不能同时宣布共同自由改善。反之，允许异议但无法执行任何修复，也不足以满足制度要求。
+
+近期原作表明，本书不能以“技术具有社会条件”“个体表现不等于共同能力”或“权力参与技术选择”宣告独创。应当检验的贡献是把这些连接落实为同一套观察、权限、共同可行性与再生产比较，并说明它何时给出不同于单一机制的判断。
 
 ## 从文献到本书论证：第二版的比较结构
 

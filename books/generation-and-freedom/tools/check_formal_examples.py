@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite checks of selected mathematical claims in chapters 3–5 and 34–37.
+"""Finite checks of selected mathematical claims in the manuscript.
 
 These computations supplement the proofs in the text. They verify only the
 finite instances described below, not the corresponding general theorems.
@@ -176,6 +176,99 @@ def main():
             assert actual == closed
             training_cases += 1
 
+    # Chapter 9: one-step covariance propagation for the stipulated linear
+    # Gaussian process. Distributional independence also uses joint Gaussianity;
+    # it is not inferred from zero covariance for arbitrary distributions.
+    coupling = [[Fraction(0), Fraction(1, 2)],
+                [Fraction(1, 2), Fraction(0)]]
+    stationary = [[Fraction(1), Fraction(0)],
+                  [Fraction(0), Fraction(1)]]
+    noise = [[Fraction(3, 4), Fraction(0)],
+             [Fraction(0), Fraction(3, 4)]]
+    propagated = [
+        [sum(coupling[i][a] * stationary[a][b] * coupling[j][b]
+             for a in range(2) for b in range(2)) + noise[i][j]
+         for j in range(2)]
+        for i in range(2)
+    ]
+    assert propagated == stationary
+    cross_time_covariance = sum(
+        coupling[0][a] * stationary[a][1] for a in range(2)
+    )
+    assert cross_time_covariance == Fraction(1, 2)
+
+    # Chapter 11: exhaust the four policies based only on the independent
+    # color bit, averaging over all four equally likely environment states.
+    semantic_channel_cases = 0
+    for color_policy in product([0, 1], repeat=2):
+        success = sum(
+            Fraction(1, 4)
+            for position, color in product([0, 1], repeat=2)
+            if color_policy[color] == position
+        )
+        assert success == Fraction(1, 2)
+        semantic_channel_cases += 1
+
+    # Chapter 12: evaluate KL from the distributions over a finite grid;
+    # the derivative argument in the chapter establishes the general minimum.
+    approximation_cases = 0
+    restricted_minimum = math.log(1.5)
+    for numerator in range(1, 20):
+        theta = Fraction(numerator, 20)
+        approximate = (theta, 1 - theta, Fraction(0))
+        posterior = (Fraction(1, 3),) * 3
+        divergence = sum(
+            float(q) * math.log(float(q / p))
+            for q, p in zip(approximate, posterior) if q
+        )
+        assert divergence >= restricted_minimum - 1e-12
+        assert (abs(divergence - restricted_minimum) < 1e-12) == (
+            theta == Fraction(1, 2)
+        )
+        approximation_cases += 1
+
+    # Chapter 13: enumerate all eight independent member outcomes. The action
+    # A need not be correct or desirable; this is a probability of action.
+    majority_cases = 0
+    for numerator in range(11):
+        probability = Fraction(numerator, 10)
+        majority_a = Fraction(0)
+        random_member_a = Fraction(0)
+        for votes in product([0, 1], repeat=3):
+            total = sum(votes)
+            weight = probability ** total * (1 - probability) ** (3 - total)
+            majority_a += (total >= 2) * weight
+            random_member_a += Fraction(total, 3) * weight
+        assert majority_a == 3 * probability ** 2 - 2 * probability ** 3
+        assert random_member_a == probability
+        majority_cases += 1
+
+    # Chapter 18: enumerate joint choices, not only each person's marginal.
+    # Exact fractions check coverage and an arbitrary common payoff table.
+    exploration_cases = 0
+    for people, methods in product(range(1, 6), range(1, 5)):
+        payoff = [Fraction(j * j - 2 * j) for j in range(methods)]
+        independent_coverage = Fraction(0)
+        independent_first_payoff = Fraction(0)
+        for choices in product(range(methods), repeat=people):
+            weight = Fraction(1, methods ** people)
+            independent_coverage += len(set(choices)) * weight
+            independent_first_payoff += payoff[choices[0]] * weight
+        shared_coverage = Fraction(0)
+        shared_first_payoff = Fraction(0)
+        for chosen in range(methods):
+            choices = (chosen,) * people
+            shared_coverage += Fraction(len(set(choices)), methods)
+            shared_first_payoff += payoff[choices[0]] / methods
+        assert independent_coverage == methods * (
+            1 - Fraction(methods - 1, methods) ** people
+        )
+        assert shared_coverage == 1
+        assert independent_first_payoff == shared_first_payoff
+        if people == methods == 3:
+            assert independent_coverage == Fraction(19, 9)
+        exploration_cases += 1
+
     print(json.dumps({
         "observation_cases": observation_cases,
         "closure_cases": closure_cases,
@@ -184,6 +277,11 @@ def main():
         "inspection_cost_cases": inspection_cases,
         "error_distribution_cases": error_distribution_cases,
         "training_recurrence_cases": training_cases,
+        "gaussian_stationary_coupling_example": "passed",
+        "irrelevant_channel_policy_cases": semantic_channel_cases,
+        "restricted_approximation_grid_points": approximation_cases,
+        "majority_action_probability_cases": majority_cases,
+        "joint_exploration_cases": exploration_cases,
         "numeric_examples": "passed",
         "scope": "Finite instance checks; the general proofs are in the manuscript."
     }, ensure_ascii=False, indent=2))

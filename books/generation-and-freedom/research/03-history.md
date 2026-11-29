@@ -6,7 +6,7 @@
 
 语言使参与者能够共同指认不在场的对象、说明行动理由、争论分类；技术把部分组织活动稳定在外部材料中；规范将结果评价和相互期待转为行动依据；制度把这些期待连同资格、资源和执行方式维持下来。历史性出现于它们改变下一轮活动的初始条件。这些机制相互依赖，章节顺序是解释顺序，不是断言人类先拥有完整语言、再发明工具、最后才产生制度。
 
-本部将“主体—条件相互形成”用于组织材料，这一综合及正文的构造案例由本稿提出。下列文献分别支持其中可辨认的环节；本部不以一个学派解释全部历史。
+本部以主体与条件相互形成为组织问题，正文的具体构造由本稿承担。这个问题及其若干重要连接已有成熟传统和近年的直接研究，不能因本稿重新安排论证就归为问题首创。下列文献说明各连接的已有成果及本稿采用的具体范围；本部不以一个学派解释全部历史。
 
 ## 原始文献
 
@@ -190,6 +190,55 @@
 - 支持：工作日的界限不能由抽象交换权利单独确定；立法的实际效力牵连集体行动、执行能力和生产组织。
 - 使用：第18章唯一展开的历史主案例。正文以Marx对当时报告和立法的分析为材料，明确属于其叙述，不将全章引证替代完整英国劳动史研究。
 - 边界：1833年规定首先针对儿童和少年，1844年纳入成年女性，1847年缩短的是相应受保护类别的工时；不能写成所有成年男性已经同时取得十小时工作日。
+
+## 2026 年 11 月增补：近年直接对话
+
+### 〔III-23〕Matteo Pasquinelli，2023，*The Eye of the Master: A Social History of Artificial Intelligence*；“The Automation of General Intelligence”
+
+- 版本：Verso，2023；ISBN 9781788730068。公开结章发表于 *e-flux journal* 141，2023 年 12 月，编者注明经过轻微编辑。
+- 原始来源：[作者书目及版本](https://www.matteopasquinelli.com/the-eye-of-the-master/)；[公开结章](https://www.e-flux.com/journal/141/577253/the-automation-of-general-intelligence)。
+- 读取：作者书介及公开结章正文，重点劳动计量、自动化与社会组织的关系；未取得全书逐章全文，不能据此评价全书所有历史论证。
+- 对话：第15章承认技术构造的社会形成已有直接分析，再以灌溉构造追踪记录选择和部署后的新实践。社会起源与后续功能边界是本稿另作区分的问题。
+
+### 〔III-24〕Benjamin Bratton，2025，“For a General Theory of Simulations”
+
+- 刊载：*Antikythera*，作者讲演转录。[原文](https://theoryofsim.antikythera.org/)。
+- 读取：第一部分模型类型及递归、反身关系；“Ontological Asymmetry”“Political Simulationism”及个人数字画像段落。论说与案例不是因果识别研究。
+- 对话：第17章明确模型参与形成对象已有直接理论；本稿的灌溉构造另外区分干预成功、资格排除造成的资料变化，以及分类修订地位。
+
+### 〔III-25〕Moshe Glickman、Tali Sharot，2024/2025，“How human–AI feedback loops alter human perceptual, emotional and social judgements”
+
+- 版本：2024 年 12 月 18 日在线；*Nature Human Behaviour* 9(2):345–359，2025 年卷期。
+- 原文：[PMC 正文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11860214/)；[DOI 10.1038/s41562-024-02077-2](https://doi.org/10.1038/s41562-024-02077-2)。
+- 读取：正文实验、模型说明与讨论；未重跑数据。系列实验共 1,401 名参与者，分别使用知觉、情绪与社会判断任务。
+- 对话：第16章据此细化规范安排改变其自身评价者的可能路径；从判断任务进入道德认可与制度评价的应用由本稿提出，需另行实证，不能把实验结果扩大为普遍的人群特性。
+
+### 〔III-26〕Levin Brinkmann、Thomas F. Eisenmann、Anne-Marie Nussberger、Maxime Derex、Sara Bonati、Valerii Chirkov、Iyad Rahwan，2026，“Propagation and preservation of AI-discovered problem-solving strategies in human culture”
+
+- 版本：2026 年 8 月 18 日在线；*Nature Communications* 17:8255。
+- 原文：[作者提供的正式 PDF](https://maximederex.github.io/assets/pdf/brinkmann2025.pdf)；[DOI 10.1038/s41467-026-76113-2](https://doi.org/10.1038/s41467-026-76113-2)。PDF 文件名含 2025，不是正式发表年。
+- 读取：正文、图2—4、讨论及方法中的分组与传递程序；未复现补充模拟。实验包含 30 个群体、五个实验世代，不能将此写成真实人类世代的长期观察。
+- 对话：第15章区分获得当期服务、形成可转移方法与跨参与者传承，检查不同依赖的持续条件；不将任务中的探索资源差异当作生物与机器的绝对能力边界。
+
+### 〔III-27〕Anil R. Doshi、Oliver P. Hauser，2024，“Generative AI enhances individual creativity but reduces the collective diversity of novel content”
+
+- 版本：2024 年 7 月 12 日；*Science Advances* 10(28):eadn5290。
+- 原文：[UCL 正式版及下载](https://discovery.ucl.ac.uk/id/eprint/10195027/)；[DOI 10.1126/sciadv.adn5290](https://doi.org/10.1126/sciadv.adn5290)。
+- 读取：正式 PDF 的结果、讨论与方法。分析包含 293 篇八句短篇故事，参与者可取得有限数量的构思建议，不能自定义提示或与模型持续互动。
+- 对话：第18章由局部实验引出尺度区别；均匀边际与不同联合探索结构的计数例子为本稿自设，没有用论文数据拟合，也未断言覆盖种类越多总是越好。
+
+### 〔III-28〕殷杰，2024，《生成式人工智能的主体性问题》
+
+- 刊载：《中国社会科学》2024 年第8期，124–145页；官网发布日 2024 年 10 月 11 日。
+- 原文：[中国社会科学网正文](https://www.cssn.cn/dkzgxp/zgxp_zgshkx/shkx2408/202410/t20241011_5790293.shtml)。
+- 读取：官网正文，重点第三、四节；该转载说明注释略去，未把它当作包含全部原刊注释的版本。
+- 对话：第14章承认交互主体性已用于解释生成式人工智能，再区分互动表现、公共授权和责任承担。本文没有沿用原作关于全部语言模型的能力边界与未来发展路线的概括；这些技术判断需要独立检验。
+
+### 〔III-29〕Benjamin Bratton，2025，“Speculative Philosophy of Planetary Computation”
+
+- 刊载：*Antikythera*，作者讲演转录。[原文](https://spoc.antikythera.org/)。
+- 读取：开篇计算与宇宙观、行星基础设施、多尺度认知、双向对齐及认知基础设施段落。
+- 对话：导论承认把计算、认知与政治置于同一尺度的研究计划已经存在；本书以逐层实现条件及修订地位组织论证。行星性与统一主体、认识能力与政治资格之间的区别，由本稿承担论证，不归于原作结论。
 
 ## 竞争理论的比较与第二版推进
 
