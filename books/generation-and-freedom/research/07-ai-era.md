@@ -1,6 +1,6 @@
 # 第七部文献调研：AI 时代的变化、判断与制度实践
 
-研究截止：2026 年 11 月 29 日；第 36 章六项预测保留 11 月 28 日的判断基线与时间窗。本部区分技术能力、组织采用、任务变化、就业与收入结果，随后从本书关于行动条件、权力和自由的理论提出判断与制度方案。研究材料不能直接给出一个全世界通用的失业时间表。
+研究截止：2026 年 11 月 29 日；第 36 章六项预测保留原有时间窗，判断基线在2.3版修正为 11 月 29 日（原为 11 月 28 日），见第36章。本部区分技术能力、组织采用、任务变化、就业与收入结果，随后从本书关于行动条件、权力和自由的理论提出判断与制度方案。研究材料不能直接给出一个全世界通用的失业时间表。
 
 ## 核心文献与使用范围
 
@@ -20,13 +20,15 @@ Erik Brynjolfsson, Danielle Li, Lindsey Raymond. 2025. “Generative AI at Work.
 
 Anders Humlum, Emilie Vestergaard. 2026. “Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI.” RFBerlin Discussion Paper 078/26，2026 年 3 月 13 日版本。[作者论文](https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf)。
 
-丹麦调查与行政记录相连，记录期到 2024 年底。在其双重差分设计下，收入和登记工时的估计效应接近零，排除了幅度超过 2% 的效应，同时发现工作内容的重组。它支持“组织先调整任务，常规结果指标可能后变化”的研究问题，不证明后续更强系统也没有影响。
+丹麦调查与行政记录相连，记录期到 2024 年底。在其双重差分设计下，劳动者和工作场所两个层面的收入和登记工时估计效应都接近零，排除了幅度超过 2% 的效应，同时发现工作内容的重组。它支持“组织先调整任务，常规结果指标可能后变化”的研究问题，不证明后续更强系统也没有影响。
+
+2.3版核对（该版第3.4节）：作者也直接检查了入口。鼓励使用聊天机器人的工作场所，总工时、就业以及22—25岁人员的就业占比都没有差异性变化，占比的效应可排除超过三分之一个百分点；采用前已在该工作场所的在职者，工时和职业流动也无差异。作者同时复现了丹麦若干高暴露职业中青年就业的总量下降，并据此认为这一下降不来自实际采用者。所以不能说这项研究只观察在职者、识别不到入口效应。第34章把它当作“替代先落在入口”这一判断最有分量的经验挑战：它与〔VII-04〕不矛盾，但表明到2024年底，入口下降还不能归于实际采用；本书的顺序判断，要在实际采用已使单位业务人工下降的地方检验。
 
 ### VII-04　Brynjolfsson、Chandar、Chen：青年就业的早期信号
 
 Erik Brynjolfsson, Bharat Chandar, Ruyu Chen. 2026. “Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence.” 2026 年 8 月修订。[研究主页](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/)；[该版论文](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf)。
 
-ADP 样本到 2026 年 6 月。高暴露职业中 22—25 岁人员的就业，相对跟随低暴露同龄人走势的基准低约 19%，差异主要体现为招聘减少。作者将其定位为描述性信号；教育构成、事前趋势和样本代表性会影响解释。第 36 章由此提出优先观察入职流量的预测，而不把该比例写成被 AI 裁退的比例。
+ADP 样本到 2026 年 6 月。高暴露职业中 22—25 岁人员的就业，相对跟随低暴露同龄人走势的基准低约 19%，差异主要体现为招聘减少。作者将其定位为描述性信号；教育构成、事前趋势和样本代表性会影响解释。第 36 章由此提出优先观察入职流量的预测，而不把该比例写成被 AI 裁退的比例。第34章与〔VII-03〕并读：本项按职业暴露划分，后者按实际采用划分，两者方向相容，但本项不能单独把青年就业的下降归于 AI 采用。
 
 ### VII-05　国际劳工组织：发展差距与采用条件
 
@@ -116,7 +118,7 @@ John Maynard Keynes. 1930. “Economic Possibilities for Our Grandchildren.” �
 
 Philippe Van Parijs. 1991. “Why Surfers Should Be Fed: The Liberal Case for an Unconditional Basic Income.” *Philosophy & Public Affairs* 20(2): 101–131。[作者机构书目](https://research.dial.uclouvain.be/entities/publication/534c7134-40b6-4992-a63e-62348da4af63)；[期刊稳定页](https://www.jstor.org/stable/2265291)；[本轮对读的原刊扫描](https://family.piercespace.com/wp-content/uploads/2020/09/Philippe-Van-Parijs-Why-Surfers-Should-be-Fed-The-Liberal-Case-for-an-Unconditional-Basic-Income.-Philosophy-Public-Affairs-Vol.-20-No.-2-Spring-1991-.pdf)。
 
-核对外部资源、就业租金和真实自由的辩护。用于第 35 章提出基本收入的强论据。本书随后讨论参与地位和共同活动的缺口，不把现金保障与完整自由画等号。
+核对外部资源、就业租金和真实自由的辩护。用于第 35 章提出基本收入的强论据。本书随后讨论参与地位和共同活动的缺口，不把现金保障与完整自由画等号；第35章据此主张现金是底线而不是中心，这是本书的判断，不是 Van Parijs 的结论。
 
 ### VII-20　芬兰基本收入实验：经验效果的范围
 
@@ -156,7 +158,7 @@ Charles I. Jones, Christopher Tonetti. 2020. “Nonrivalry and the Economics of 
 
 Arvind Narayanan, Sayash Kapoor. 2025. “AI as Normal Technology.” Knight First Amendment Institute。[机构原文](https://knightcolumbia.org/research/ai-as-normal-technology)。网页显示4月15日，页面建议引文写4月14日，本稿保留这一日期差异。
 
-读取导言、第一部分的扩散、应用验证与经济影响讨论，第二部分能力、权力与控制的论证，以及第四部分政策分歧相关段落。属于明确提出世界观和预测的学术论说，不是已验证的扩散时间定律。第三十三、三十六章认真比较其缓慢转型路径；本书的局部入口判断与总体扩散须使用不同观察单位，不能只凭模型评测反驳它。
+读取导言、第一部分的扩散、应用验证与经济影响讨论，第二部分能力、权力与控制的论证，以及第四部分政策分歧相关段落。属于明确提出世界观和预测的学术论说，不是已验证的扩散时间定律。第三十三、三十六章认真比较其缓慢转型路径；本书的局部入口判断与总体扩散须使用不同观察单位，不能只凭模型评测反驳它。第33章承认其关于总体扩散速度的判断，分歧在于入口与决定权可以先于整体转型转移；其关于监督可由多种方式承担的主张，回答的是有没有人能改变系统，不回答受影响者能否参与修改。
 
 ### VII-26　Vaccaro等：组合绩效与比较基线
 
@@ -258,7 +260,7 @@ Peter John Lambert, Yannick Schindler. 2026. “The Broken Ladder: AI, Remote Wo
 1. **完整替代成本。** 在同等可接受标准下，将人工、运行、残余损失与摊销比较；私人未承担的损失另列。
 2. **复核时间选择。** 在指数衰减且具有错误下限的构造下，以凸性求成本最小复核时间；硬性权利和质量约束先限制可行域。
 3. **共同错误。** 对比独立错误与完全共同错误的损失方差，说明均值相同也可能需要不同恢复能力。
-4. **需求吸收条件。** 在固定需求尺度、常弹性和指定价格传导下推导人工工时随生产率的变化；不将局部关系当作总体就业定律。
+4. **需求吸收条件。** 在固定需求尺度（需求曲线不移动，按基期产出与基期价格写成相对价格形式）、常弹性和指定价格传导下推导人工工时随生产率的变化：工时增加要求需求弹性大于降价传导率的倒数，因而至少大于 1；不将局部关系当作总体就业定律。
 5. **能力再生产。** 用固定参数存量递推说明训练入口缩小可以被既有能力暂时掩盖；真实训练时滞和导师约束需单独估计。
 6. **延迟控制。** 在两种明确线性模型中证明稳定区间，展示反馈时间的作用；没有将参数直接校准为社会政策。
 7. **施为性例子。** 分开总体均值重复训练与部署风险最优，进而区分数学最优与规范正当。
@@ -290,4 +292,4 @@ Damon Jones, Ioana Marinescu. 2022. “The Labor Market Impacts of Universal and
 
 Wolfgang Dauth, Sebastian Findeisen, Jens Suedekum, Nicole Woessner. 2021. “The Adjustment of Labor Markets to Robots.” *Journal of the European Economic Association* 19(6): 3104—3153。
 
-德国制造业的机器人采用没有造成在职者大规模失业，调整主要通过减少新进入者来完成。第36章据此承认：“先减招聘、后裁员”是自动化冲击中常见的调整顺序，它本身不能区分 AI 与其他冲击；第一项预测必须靠与低暴露对照组的差异来检验。本轮只使用其主要结论的方向。
+德国制造业的机器人采用没有造成在职者大规模失业，调整主要通过减少新进入者来完成。第34、35章用它说明“先减招聘、后裁员”是自动化冲击常见的调整顺序，入口因此最先承受压力；第36章据此承认：“先减招聘、后裁员”是自动化冲击中常见的调整顺序，它本身不能区分 AI 与其他冲击；第一项预测必须靠与低暴露对照组的差异来检验。本轮只使用其主要结论的方向。
