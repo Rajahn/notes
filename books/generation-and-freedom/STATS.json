@@ -1,95 +1,95 @@
 {
-  "version": "2.3",
-  "research_cutoff": "2026-11-29",
-  "body_han_characters": 256220,
+  "version": "2.4",
+  "research_cutoff": "2026-11-30",
+  "body_han_characters": 233837,
   "numbered_chapters": 37,
   "introduction_and_conclusion": 2,
-  "reference_entries": 286,
-  "cited_reference_entries": 286,
-  "research_han_characters": 87047,
+  "reference_entries": 365,
+  "cited_reference_entries": 364,
+  "research_han_characters": 123919,
   "parts": [
     {
       "part": 1,
       "title": "过程、计算与组织的数学基础",
       "chapters": 8,
-      "han_characters": 35725
+      "han_characters": 32803
     },
     {
       "part": 2,
       "title": "组织、意义与主体的生成",
       "chapters": 5,
-      "han_characters": 30104
+      "han_characters": 27552
     },
     {
       "part": 3,
       "title": "语言、技术与历史的生成",
       "chapters": 5,
-      "han_characters": 33789
+      "han_characters": 30313
     },
     {
       "part": 4,
       "title": "经济的一般理论",
       "chapters": 5,
-      "han_characters": 38906
+      "han_characters": 35673
     },
     {
       "part": 5,
       "title": "政治的一般理论",
       "chapters": 5,
-      "han_characters": 33603
+      "han_characters": 30626
     },
     {
       "part": 6,
       "title": "自由、价值与共同生活",
       "chapters": 4,
-      "han_characters": 33081
+      "han_characters": 29801
     },
     {
       "part": 7,
       "title": "AI 时代的变化、判断与制度实践",
       "chapters": 5,
-      "han_characters": 40246
+      "han_characters": 37479
     }
   ],
   "chapter_sha256": {
-    "src/00-introduction.md": "ba66a9e4bc768b766807f1b0fe1c1728ca9d295b399ead599fef647a23a461b7",
-    "src/01-process-and-realization.md": "35417a1214adc5f933d8143ab69379d308f91ab1f6e225d5f4793f8a786fad53",
-    "src/02-computation-and-finitude.md": "5589d33b67d0acf751a42ebe4a39ebe9c55baa3e76243def98afde938d03c74d",
-    "src/03-observation-and-representation.md": "0cae3e1e4c4138e577993f4cc3d5e15d430d012bab1035b8745ef57a2c0900f1",
-    "src/04-scale-and-structure.md": "13c33587db709829fc2ecfdc870f9dff8a5355625c08ae51af5feeb49a20c203",
-    "src/05-action-and-viability.md": "5ff4e6ab5d69ea52e0b0f7913474e480ce1a4b98bf903bd7a545d590accb8a16",
-    "src/06-interdependence-and-feasibility.md": "7db7f72c92a6b699c2b274bdf6fb54f12b51f4477ba5323dd9ba378f9e6a270c",
-    "src/07-records-and-rule-change.md": "0ad06e9f2b677872b9c8169967acd4e795fb20735420b7dacef8761f9fd6db19",
-    "src/08-models-and-possibility.md": "600b7016984ec9c6e2cf04798b7c1348e43f5ccd3b521f65c68d89a52a78365d",
-    "src/09-boundaries-and-persistence.md": "160864d247bd5fcceae86f053c7843a3e97d3082ffccf0eadc2bb3687a30f794",
-    "src/10-records-and-memory.md": "c8241182681ae5b5c0c961279b7c42833d912885a731605d035462849d1893c1",
-    "src/11-information-and-meaning.md": "eaf4bf1e0e2b1f74ce8912be4b6b9d6d3c67618e18ffff02c38ddd34bcc190b0",
-    "src/12-action-and-purpose.md": "bc79466e5ce1c35f06ff267f11eee1659dcc4efcc91627633a384e1477d28372",
-    "src/13-self-description-and-observer.md": "3db04c7751164dfeb8fbdae9e9b648a0be8cee1eaf13405d43ae446d6587e9d1",
-    "src/14-communication-and-language.md": "ddeb4e568ded68946de50ad73eea64ae8a22060840cf3d91cc26249ccc998799",
-    "src/15-technology-and-external-memory.md": "d3d94ddf5724807c41563f73289eaca70108e5a7d34ea58cee93c4d1a003612b",
-    "src/16-norms-and-values.md": "2ec81d85eb59e85573a060139f265ead67a93fd144ef8ff05ae6ff15e09c7dea",
-    "src/17-institutions-and-reproduction.md": "3483c69d7942cdc3b60fcd08969574310546b8a8af43ea4970b3c9c0917fa47d",
-    "src/18-historical-change.md": "e0c04bcea8414f4f5d6631f202a0904a324095df0591234c43231e87876ea2f0",
-    "src/19-needs-and-production.md": "3269e7f5174494b58165716de2de1c9e80b216eead20fc1ac4ad045e623bbf76",
-    "src/20-division-and-exchange.md": "b1d3446ddd91ade8d41b6262c1751bf689fe93b2a8a90a6dbcd123600b6aa435",
-    "src/21-money-prices-and-expectations.md": "84716c06e916e27ab94fff4bb8d44d6614b3fbfb528b27bad0e9f8cc61e3a930",
-    "src/22-property-capital-and-distribution.md": "9fcf5a0eee43b2eef473047e36d039b73009ce0904706a1c0cbd5c8e69bcf694",
-    "src/23-accumulation-and-crisis.md": "582c3cf2ca0d660c5907f02fb0246227bb32b02ba5959a5d121b26365d074f88",
-    "src/24-power-and-interdependence.md": "f8dc5929572350edf17f51a5609691ac22fc7ef323c714510663e491c0030c2d",
-    "src/25-authority-rules-and-coercion.md": "835f1e1cf4b63098dbfa761bab4520cbfd83de8105b2f1887de0e0917a191611",
-    "src/26-state-and-public-organization.md": "78a07f59f9c920c4735b2cde7f7274c57dbe187e3aeac4f757fa610af9ac93be",
-    "src/27-representation-and-legitimacy.md": "f4dea598aa0053fbc96d408f24c743cc0aae7993eb22560e6bc87c9c8ce7549d",
-    "src/28-conflict-and-institutional-change.md": "8e0ccae266eef19dd15e952bfbfb34b6b059372ffffb48b06c8ce736d61397af",
-    "src/29-capabilities-and-standing.md": "4dabd236702ef7b77115a1f7575388b3d97852cb74c490b973fe75bdf8f3c5a6",
-    "src/30-formation-and-revision-of-purposes.md": "cc8cdbae74d6b3348ce2aec67c0017a9c36fe1019e795edb1e47553835b76b92",
-    "src/31-common-freedom-and-recognition.md": "bd512bc9145565c0792a066ddd99e1ff6ad10585a894fde4c90a8d93a1c75023",
-    "src/32-historicity-and-self-reference.md": "740660ea496ef47a815706b0c7a09bfe4800ed637050c48bac3b0e32a7b2b824",
-    "src/33-ai-and-technical-externalization.md": "e8724f466f01ae9707fb14ebe91460ce206c21fdf509451a0c49c93410d2648a",
-    "src/34-automation-labor-and-income.md": "a640e8b008085f41af0372134ef8e28d2db85311e06a886092d384d3b8708832",
-    "src/35-employment-and-social-institutions.md": "e85bc04c0ba606d9583a789e195fd02a1710922fbaba09d1eb7daf9fe16da61b",
-    "src/36-judgments-and-tests.md": "60f7cdcbe732ffe9467e98fa1bebb5705542ba1e0cf653c5ba51a06a156becca",
-    "src/37-institutions-of-common-freedom.md": "732532e2da9d79ac2fc221007e4f8553d7d8a9590057496a3dcecd267776b8cc",
-    "src/38-conclusion.md": "bc1482a65198c9fbc566ec60fabc79ee2a4b6c5387e4421f5a1e13deee18ad4b"
+    "src/00-introduction.md": "2e19851e1fffab0e60912cf9f9fb15becbf4ecbaf6a8bd390bd8c2bef382ddaa",
+    "src/01-process-and-realization.md": "9627f8ce2785b8e9bed7300eadf657e56e7b5d8cc995d13d82f1148c94047713",
+    "src/02-computation-and-finitude.md": "c8bdadc332ab0094d6048e5334fed7df65871305f88c59f02ca90ee93add587a",
+    "src/03-observation-and-representation.md": "24230ad78367d96c0970a3eb24ecaa19ec8c820c16c62f6d208e8d9a9cd18e11",
+    "src/04-scale-and-structure.md": "55d99ab69ed63f5e294e53f42617822339c24b40a4c9464dc47e738280b694ab",
+    "src/05-action-and-viability.md": "1eeed732960566f2fd393cdf376455fd79c6a06320df80362f105af20ce257d5",
+    "src/06-interdependence-and-feasibility.md": "912c1ca2f0ac9eab49f73fad84c274ca74bb22bd601535b1a244d37c7eb43db3",
+    "src/07-records-and-rule-change.md": "2a4be2f21da4b2e8ef4b66355f64c3d009d7400aa328a39e8c0d5467b8766b96",
+    "src/08-models-and-possibility.md": "01fdb63f6045ca32ad3ce1559e890b6a21ac4178fca54d55c98ee2e79afc82bc",
+    "src/09-boundaries-and-persistence.md": "dd51ca11317f10f2c3ca4699809be00b2a02ccb0780a82df09f5b095907cbf00",
+    "src/10-records-and-memory.md": "0f46d9aff1aafbefc8edc4d1d56558fbc6e1129ed2b2ac25f3a3d6376bcd9908",
+    "src/11-information-and-meaning.md": "efeda86e6b017854fb76aab46d26a2e09601877feee558313e87c0e8ff7bf9aa",
+    "src/12-action-and-purpose.md": "eb9229b8e1ccd1329c805b1f837041ecca950424bbf91a0af133043eb3eb1973",
+    "src/13-self-description-and-observer.md": "198f41e3ed292615ccb3c3ae90f7ba7972de58e1e3f9cb28fdadc449da4945e8",
+    "src/14-communication-and-language.md": "578c792e7b8a30a4e8403b83daf4155af81f1907c23eaa7abcb10b4954d5715e",
+    "src/15-technology-and-external-memory.md": "4d876232b53e02ea2ebc26ec955f4cf878af43534ebaddeba5ef1ba704d8d55a",
+    "src/16-norms-and-values.md": "a86352182fd1fe1a2fa965926c5dd50eab7dee83018e01e4af860111a1acb08e",
+    "src/17-institutions-and-reproduction.md": "de22836c56453b2736ea8ffa010e2dd2bc59226afe152860443e902b5df15654",
+    "src/18-historical-change.md": "37248dff821a22f40db5c4579c50d6018180f14c93cb317afdee8053a56aa095",
+    "src/19-needs-and-production.md": "bd815a5f3104466b109173a68a7dc15036081670453e953b32b218f2e014c8fe",
+    "src/20-division-and-exchange.md": "2154243039b2b584e2c03ab343a0555dd4f49fb531e31af3253d9337ce9832c5",
+    "src/21-money-prices-and-expectations.md": "7000581148d426f81fc0f5c323dfa86b883f154d4843b30ec3468f67a14fe120",
+    "src/22-property-capital-and-distribution.md": "e9651b1c6c95ac415b7874e6efea770cd3a77dacef6d556895b3031b46ddb4ac",
+    "src/23-accumulation-and-crisis.md": "78d1f9c49b492ef12abc0330fac56e7484c0d18565edc3242d0ae2d3ee181afa",
+    "src/24-power-and-interdependence.md": "6f172176ff7c246b6fffabc571a85035ca18da484e11a8f97ccbc549b0aa3ea0",
+    "src/25-authority-rules-and-coercion.md": "16ca487e84dd3dc51ac75b1646872f2344269d9505cc33cd65fb51767a7ffb4a",
+    "src/26-state-and-public-organization.md": "e9c986c17672ba923b0388abc2dd4e8a2406fec5e491b95fc7f620f09f2a60e0",
+    "src/27-representation-and-legitimacy.md": "f76390039550c8f93295afdc3aa7f755a4b600d7aa51cd94f827244f81c9013a",
+    "src/28-conflict-and-institutional-change.md": "c89969175e41494c464118d198e0638802f0ff719a60a8f280113045d29ed9a4",
+    "src/29-capabilities-and-standing.md": "008e15200928006eb7df93e30c4e4fad78576be2fd4c1e86c0412ef2c4d4c86c",
+    "src/30-formation-and-revision-of-purposes.md": "e5dcd5d0146a13cdcd50aee501fe7ab4bb2632004d069580a70a52bd7c0cb2cf",
+    "src/31-common-freedom-and-recognition.md": "fcdda9c725b99d4e1e29dedddb6f9b594fa024fcd5b6a82a82f24f131242e828",
+    "src/32-historicity-and-self-reference.md": "64fa5cd5829177ac3f731f819de4cd771dc8882ba86602b83d095cba11dfe650",
+    "src/33-ai-and-technical-externalization.md": "9af0f16c0d7a341a27f67e3d7a2ebf532c5e3c3cf309704305d9c757b6d70229",
+    "src/34-automation-labor-and-income.md": "d6a31dc54efbb4ce3e5956518e2fe08167670675c1e0d19ba417e53c221ad2a0",
+    "src/35-employment-and-social-institutions.md": "f889a1cdfcfd5f36c86d51861ef5395d16e6e5ca52aa9f27aa625579a6b49a03",
+    "src/36-judgments-and-tests.md": "6cead5696113ede994f71f9deee12d6904ba5aa13dfde8d79a6a438a7a02a83d",
+    "src/37-institutions-of-common-freedom.md": "488e5f199b0aa6c9e3b7d124759f515c98b9bca8636c0d36ab0c3e3af95a8fbe",
+    "src/38-conclusion.md": "59cc6c0194d7a96db6575ac48488414fa768aa60ff470620e263e5dd8a1852d6"
   }
 }

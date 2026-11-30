@@ -336,3 +336,126 @@
 - 实际读取：没有逐页读报告原文。依据二手来源核对：*Nederlands Juristenblad* 对报告的评论及其引文（行政机关以成批处理、“全有或全无”的做法和“故意／重大过失”的适用方式严重违反法治原则；责任及于立法和司法）；最高行政法院的反思材料（全额追缴的解释及其2019年10月的改变，见〔V-47〕）；英文维基百科“Dutch childcare benefits scandal”条（“故意／重大过失”标签使家长不得适用通常的分期安排）。
 - 使用：第24、25章：津贴部门按“全有或全无”追缴育儿津贴，被贴上“故意或重大过失”标签的家长不得按通常安排分期；报告认定这些做法侵犯法治国家的基本原则，行政、立法、司法三方有责。第24章用于说明追缴规则和标签是决定性的一步；第25章用于说明规则争议在个案里也难胜诉，以及家长的基本地位没有得到承认。
 - 边界：本条不是数据保护机构认定的出处（见〔V-41〕），也不是内阁辞职的出处（见〔V-42〕）；2013年议会要求从严一事见〔V-48〕。正文不写人数、金额和筛查模型的细节；“全有或全无”的立法来历没有核到，正文不写。
+
+## 2.4版增补：归还前人与核实出处所用的文献
+
+这一节的条目用于两件事：把正文里前人已有的论点归还前人，为事实陈述补上独立出处。每条写明实际读取的范围；没有逐页读过的，正文只作定性陈述，不引页码和引语。
+
+### 〔V-40〕Federal Court of Australia，2019，*Amato v The Commonwealth of Australia*（VID611/2019），合意命令
+
+- 出版：联邦法院 Davies J 2019年11月27日依双方同意作出的命令与宣告。说明页：[Victoria Legal Aid 对本案的说明](https://www.legalaid.vic.gov.au/explainer-deanna-amatos-robo-debt-case)。
+- 实际读取：没有取得法院命令的官方文本。依据两项二手来源核对：Victoria Legal Aid（本案申请人的代理机构）的说明页全文；网络检索所见一份命令副本的摘录（第1段：追债要求无效，因为决定者面前的材料不足以使其确信债务存在）。
+- 使用：第24、25章：政府在开庭前认输，法院依双方同意宣告，仅凭平均后的税务数据作出的追债要求无效；同时承认加收的追缴费和扣划退税没有依据。第25章用它说明规则层的裁断直到2019年11月才出现，而且是合意的结果。
+- 边界：这是合意命令，没有经过对抗审理的判决理由；正文不称“判决”，不引命令的条文编号，不引金额。
+
+### 〔V-41〕Autoriteit Persoonsgegevens，2020，*Belastingdienst/Toeslagen: De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag*（调查报告）
+
+- 出版：报告署2020年7月16日，7月17日公布。政府对报告的回应见 [Kamerstuk 31 066, nr. 683](https://www.officielebekendmakingen.nl/kst-31066-683.pdf)。
+- 实际读取：没有逐页读报告原文。依据检索所见的政府回应函摘要和当日新闻报道（NOS、Hart van Nederland）核对结论。
+- 使用：第24、25章：数据保护机构认定津贴部门处理申请人国籍数据没有法律依据，定性为“违法、歧视，因而不当”。这是与议会报告〔V-39〕分开的另一项认定。
+- 边界：各来源对违法期间的起止说法不一（2016年1月至2020年6月；2014年1月至2018年5月），正文不写期间，不区分“国籍”与“双重国籍”在风险模型中的不同用法，只说“处理国籍数据”。
+
+### 〔V-42〕Kabinet-Rutte III，2021，Kabinetsreactie op het rapport “Ongekend onrecht” 及首相2021年1月15日声明
+
+- 出版：2021年1月15日。[部长会议后记者会实录](https://www.rijksoverheid.nl/documenten/2021/01/15/letterlijke-tekst-persconferentie-na-ministerraad-15-januari-2021)；[首相声明](https://www.rijksoverheid.nl/documenten/videos/2021/01/15/verklaring-minister-president-rutte-na-afloop-van-ministerraad-15-januari-2021)。
+- 实际读取：没有通读内阁回应函。依据检索所见的政府网站条目摘要、致国王函中对议会报告的援引，以及英文维基百科“Dutch childcare benefits scandal”条核对日期和辞职缘由。
+- 使用：第24章：内阁2021年1月15日辞职，是对2020年12月17日议会调查报告〔V-39〕的回应，不是对数据保护机构认定〔V-41〕的回应。
+- 边界：只用日期和缘由。正文不引赔付金额，不评价辞职的政治效果。
+
+### 〔V-43〕Geoffrey C. Bowker、Susan Leigh Star，1999，*Sorting Things Out: Classification and Its Consequences*
+
+- 出版：MIT Press。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第24章定位段：分类系统作为基础设施，每个类别都抬高一些处境、埋没另一些。
+- 边界：只作最近邻文献的定位，不引其具体案例（疾病分类、种族分类等）。
+
+### 〔V-44〕Richard H. Thaler、Cass R. Sunstein，2008，*Nudge: Improving Decisions about Health, Wealth, and Happiness*
+
+- 出版：Yale University Press。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第24章定位段：选择架构与默认选项对结果的分量。本书“默认值”的定义（没有人采取行动时自动生效的结果或推定）与这一文献的“默认选项”同义；第24章另外区分延续型的默认值和举证上的推定两种形态。
+- 边界：本书不采纳其自由至上家长主义的规范立场，也不讨论助推的效果量。
+
+### 〔V-45〕Pamela Herd、Donald P. Moynihan，2018，*Administrative Burden: Policymaking by Other Means*
+
+- 出版：Russell Sage Foundation。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第24章定位段：申请、举证和等待的成本（学习成本、合规成本、心理成本）构成行政负担，负担怎样分配本身是政策。
+- 边界：只作定位。第25章“把举证责任转给受助者就是把纠错成本压到受损的人身上”与这一文献一致，不另称为本书的发现。
+
+### 〔V-46〕Mark Bovens、Stavros Zouridis，2002，“From Street-Level to System-Level Bureaucracies: How Information and Communication Technology Is Transforming Administrative Discretion and Constitutional Control”
+
+- 出版：*Public Administration Review* 62(2): 174—184。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第24章定位段：裁量从窗口办事员移到系统设计者手里，即从街头官僚到屏幕官僚再到系统官僚。
+- 边界：本书没有用它支持趋势判断。第24章的论点是结构性的条件命题，不依赖“系统官僚的比重在上升”。
+
+### 〔V-47〕Afdeling bestuursrechtspraak van de Raad van State，2019年10月23日两项裁决（ECLI:NL:RVS:2019:3535；ECLI:NL:RVS:2019:3536）
+
+- 出版：[最高行政法院新闻稿：Belastingdienst maatwerk bij toeslagen](https://www.raadvanstate.nl/actueel/nieuws/@118168/belastingdienst-maatwerk-bij-toeslagen/)。
+- 实际读取：没有读裁决全文。依据检索所见的法院新闻稿摘要和该院2021年反思报告的摘要核对。
+- 使用：第25章：最高行政法院长期维持全额追缴的解释，2019年10月改变立场，承认津贴部门可以按情节权衡、不必一律全额追缴。
+- 边界：只用“何时改变立场、改成什么”这一点；裁决的具体法律检验标准正文不转述。
+
+### 〔V-48〕Wet aanpak fraude toeslagen en fiscaliteit（Kamerstukken 33 754），2013
+
+- 出版：[上院议案页](https://www.eerstekamer.nl/wetsvoorstel/33754_wet_aanpak_fraude_toeslagen)。下院2013年11月19日通过，上院12月17日通过，2014年1月1日起生效（部分条款另定）。
+- 实际读取：上院议案页的摘要与立法进程。
+- 使用：第25章：2013年春津贴欺诈（所谓“保加利亚人欺诈”）曝光后，下院施压要求从严，并在当年通过加强监督、扩大罚则、强化追缴的法律。用于说明严厉路线有民选代表推动，修订通道存在不等于规则内容正当。
+- 边界：“全有或全无”的追缴做法的立法来历没有核到，正文不说它是2013年规定的。本条只支持“2013年议会要求并立法加强反欺诈”。
+
+### 〔V-49〕Commonwealth Ombudsman，2017，*Centrelink's automated debt raising and recovery system*
+
+- 出版：2017年4月，调查报告。[报告PDF](https://www.ombudsman.gov.au/__data/assets/pdf_file/0022/43528/Report-Centrelinks-automated-debt-raising-and-recovery-system-April-2017.pdf)（本轮访问被拒，未能打开）。
+- 实际读取：没有读报告原文。依据检索所见的报告摘录与当时的报道核对：受助者没有逐期录入收入时，税务局的年度收入数据会被平均到各期；没有回应的，系统自动加收追缴费。
+- 使用：第24章：平均法是当事人不回应或不逐期补报时生效的处理方式，即举证上的默认值。
+- 边界：只用这一程序事实。初始通知的措辞、期限和追缴费比例没有核对原文，正文不写。监察专员当时认为系统能够准确计算债务，这一判断后来被皇家委员会〔V-38〕否定，正文不引。
+
+### 〔V-50〕David Beetham，1991，*The Legitimation of Power*
+
+- 出版：Macmillan（Issues in Political Theory 丛书）。[原书扫描件](https://psi412.cankaya.edu.tr/uploads/files/Beetham%20-%20The%20Legitimation%20of%20Power%20(1991).pdf)。
+- 实际读取：第一章“Towards a Social-scientific Concept of Legitimacy”第6—13页，据扫描件的文字层核对：对韦伯式定义的转述与批评；Lipset 与 Merelman 的定义被举为这种用法的例子；“A given power relationship is not legitimate because people believe in its legitimacy, but because it can be justified in terms of their beliefs”一句及其后的三项标准。第三章以下没有读。
+- 使用：第27章。（1）韦伯把正当性定义为正当性信念，是社会科学的报告，不是道德判断，Beetham 也是这样转述的；本书据此不再把韦伯当作规范上的对手。（2）“把正当性定义成政权让人相信的能力，正当与否就落到掌权者手里”这一批评归于 Beetham，不写成本书的发现。（3）他的替代标准为三项：合乎既定规则；规则能按支配方与从属方共有的信念得到辩护；从属方以行动表示的同意。
+- 边界：Beetham 的标准仍以所研究社会中通行的信念为尺度，他自己把它定位为社会科学的判断而非政治哲学。本书只说自己的条件加在哪里（持有信念的人是谁、在什么选项间表态，要能被复核），不断言他没有处理信念被权力塑造的问题；该书后面各章对此有讨论，本轮没有读。
+
+### 〔V-51〕Jacob S. Hacker，2004，“Privatizing Risk without Privatizing the Welfare State: The Hidden Politics of Social Policy Retrenchment in the United States”
+
+- 出版：*American Political Science Review* 98(2): 243—260。[DOI](https://doi.org/10.1017/S0003055404001121)。
+- 实际读取：原文没有逐页读。论文题目、卷期和摘要要点据 Cambridge 期刊页的检索结果；漂移的定义和“受益者只需挡住更新”据 Daniel J. Galvin、Jacob S. Hacker，2020，“The Political Effects of Policy Drift: Policy Stalemate and American Political Development”，*Studies in American Political Development*，第1—3页（[作者网页PDF](https://faculty.wcas.northwestern.edu/djg249/galvin-hacker-drift.pdf)，已读），该文把这一概念追溯到本条和 Hacker 2005 年收入 *Beyond Continuity* 的一章。
+- 使用：第28章：漂移指规则或政策不随外部环境更新，其实际效果因此改变；美国的多数社会项目顶住了削减，保障却在不修法的情况下变得不完整。正文把“漂移”的出处归于本条。
+- 边界：Galvin 与 Hacker 说明漂移不必出于蓄意阻挡，联盟不够或议程排不上也会造成漂移；正文“受益的一方只需挡住更新”说的是受益者所需的最低行动，不是说每次漂移都有人蓄意为之。不引用原文页码。
+
+### 〔V-52〕Wolfgang Streeck、Kathleen Thelen，2005，“Introduction: Institutional Change in Advanced Political Economies”
+
+- 出版：Wolfgang Streeck、Kathleen Thelen编，*Beyond Continuity: Institutional Change in Advanced Political Economies*. Oxford University Press，1—39。
+- 实际读取：依据通行解读和二手来源（Mahoney–Thelen 2010 第一章的参考文献、Galvin–Hacker 2020 的注释），未逐页复核。
+- 使用：第28章：渐进制度变迁的类型（替代、叠加、漂移、转用）出自此文；原文另列“耗竭”一种，Mahoney 与 Thelen 2010 的四分法没有保留。正文只用来交代类型的出处。
+- 边界：正文对四种类型的释义按 Mahoney–Thelen 2010 的通行表述，不据本条引页码。
+
+### 〔V-53〕Bengt Holmström、Paul Milgrom，1991，“Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design”
+
+- 出版：*Journal of Law, Economics, & Organization* 7（特刊）: 24—52。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第28章：代理人承担多项任务而只有一部分产出量得到时，按可测产出给激励会把努力从不可测的任务上挤走。正文用它说明档案试点的预测（考核口径不改，新标准的采用稳不住）并非本书独有。
+- 边界：正文不使用其模型的任何具体结果，只取这一定性结论。
+
+### 〔V-54〕Donald T. Campbell，1979，“Assessing the Impact of Planned Social Change”
+
+- 出版：*Evaluation and Program Planning* 2(1): 67—90。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第28章：通称“坎贝尔定律”的命题，即一项量化指标越是被用于社会决策，越容易受到扭曲的压力，也越容易扭曲它本来要监测的过程。与V-53并列，说明“考核只量得到一部分产出，力气就流向量得到的那部分”是已有的预测。
+- 边界：不引原文措辞。
+
+### 〔V-55〕John Rawls，1993，*Political Liberalism*
+
+- 出版：Columbia University Press。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第27章：自由主义正当性原则，即政治权力的行使只有合乎一部宪法，而这部宪法的根本要素是全体公民可以合理地期待按他们共同的理性所能接受的原则来认可的，才是正当的。正文把它作为公共理由论的标准表述。
+- 边界：正文只说它检验的是理由能否被接受，本章的条件检验的是被治理者有没有启动复核的通道，两者可以分离。不断言罗尔斯没有处理参与渠道；他对政治自由公平价值的要求见VI-16。
+
+### 〔V-56〕A. John Simmons，1979，*Moral Principles and Political Obligations*
+
+- 出版：Princeton University Press。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第27章：对同意论的经典批评：多数公民从未明示同意；以居住或受益推定的默示同意，在离开代价很高时不具备同意所需的自愿性。正文据此交代同意论的已知困难。
+- 边界：正文加上的一点（同意可以是在被限定的选项之间作出的）是本书据住房构造例子所说，不归于本条。

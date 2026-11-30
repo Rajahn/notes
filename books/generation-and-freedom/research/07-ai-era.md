@@ -1,6 +1,6 @@
 # 第七部文献调研：AI 时代的变化、判断与制度实践
 
-研究截止：2026 年 11 月 29 日；第 36 章六项预测保留原有时间窗，判断基线在2.3版修正为 11 月 29 日（原为 11 月 28 日），见第36章。本部区分技术能力、组织采用、任务变化、就业与收入结果，随后从本书关于行动条件、权力和自由的理论提出判断与制度方案。研究材料不能直接给出一个全世界通用的失业时间表。
+研究与修订截止：2026 年 11 月 30 日；第 36 章六项预测保留原有时间窗，2.4 版在时间窗开启前重新登记，登记日为 11 月 30 日（2.3 版为 11 月 29 日，2.2 版为 11 月 28 日），各次原文见 2.3、2.4 版修订记录。本部区分技术能力、组织采用、任务变化、就业与收入结果，随后从本书关于行动条件、权力和自由的理论提出判断与制度方案。研究材料不能直接给出一个全世界通用的失业时间表。
 
 ## 核心文献与使用范围
 
@@ -305,3 +305,89 @@ Damon Jones, Ioana Marinescu. 2022. “The Labor Market Impacts of Universal and
 Wolfgang Dauth, Sebastian Findeisen, Jens Suedekum, Nicole Woessner. 2021. “The Adjustment of Labor Markets to Robots.” *Journal of the European Economic Association* 19(6): 3104—3153。
 
 德国制造业的机器人采用没有造成在职者大规模失业，调整主要通过减少新进入者来完成。正式版摘要的其余要点（2.4版经检索核对摘要，未读全文）：制造业的岗位损失被服务业的新增岗位完全抵消；在职者在原企业的就业更稳定，靠的是在原厂承担新任务，这些新岗位质量更高；年轻人把教育选择从职业训练转向高校。第34章第七节完整引述这四点，并说明认知工作可能不同的一条待检验理由（AI 的暴露集中在当年接住新人的服务部门）；这条理由是本书的，不是该文的。第34、35章用它说明“先减招聘、后裁员”是自动化冲击常见的调整顺序，入口因此最先承受压力；第36章据此承认：“先减招聘、后裁员”是自动化冲击中常见的调整顺序，它本身不能区分 AI 与其他冲击；第一项预测必须靠与低暴露对照组的差异来检验。本轮只使用其主要结论的方向。
+
+## 2.4版增补：归还前人与核实出处所用的文献
+
+这一节的条目用于两件事：把正文里前人已有的论点归还前人，为事实陈述补上独立出处。每条写明实际读取的范围；没有逐页读过的，正文只作定性陈述，不引页码和引语。
+
+### VII-40　Noy、Zhang：写作任务中的生产率与差距压缩
+
+Shakked Noy, Whitney Zhang. 2023. “Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence.” *Science* 381(6654): 187–192，7 月 14 日。DOI: [10.1126/science.adh2586](https://doi.org/10.1126/science.adh2586)。[作者 2023 年 3 月工作稿](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf)。
+
+预注册的在线实验：受过高等教育的专业人员完成与职业相关、有报酬的写作任务，一半人随机获得 ChatGPT。工作稿摘要（444 人）报告用时下降 0.8 个标准差、质量提高 0.4 个标准差，并明言工人之间的差距缩小，低能力者获益更大；期刊版（453 人）报告用时减少约 40%、质量提高约 18%。实际读取：工作稿摘要全文；期刊版的样本与两个百分比依据检索到的期刊摘要转述和 MIT 的介绍，期刊正文与卷期页码未逐页复核。第34章只用“新手获益更大”这一方向，与〔VII-02；VII-41〕并列，作为“被压缩的是经验溢价而非入口”这一相反假说的依据。边界：一次性的在线写作任务，不识别雇佣、工资或长期学习。
+
+### VII-41　Dell'Acqua 等：咨询顾问实验与“锯齿状前沿”
+
+Fabrizio Dell'Acqua, Edward McFowland III, Ethan Mollick, Hila Lifshitz-Assaf, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, Karim R. Lakhani. “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality.” Harvard Business School Working Paper 24-013，2023 年 9 月 22 日，[SSRN 4573321](https://ssrn.com/abstract=4573321)；正式发表于 *Organization Science* 37(2): 403–423，2026，DOI: [10.1287/orsc.2025.21838](https://doi.org/10.1287/orsc.2025.21838)。
+
+预注册实验，波士顿咨询公司 758 名顾问，随机分为无 AI、可用 GPT-4、可用 GPT-4 并附提示方法说明三组。工作稿摘要报告：在 AI 能力范围以内的 18 项任务上，使用者多完成 12.2% 的任务，快 25.1%，质量高四成以上；各技能水平都获益，基线表现低于平均者提高 43%，高于平均者提高 17%；在一项选在能力范围以外的任务上，使用 AI 者得出正确答案的可能性低 19 个百分点。实际读取：工作稿摘要全文；期刊版只核对了书目信息，其数值若与工作稿不同，以期刊版为准。第34章只用“基线较低者提高更多”一点。边界：单一公司的短时任务；“范围以外”那一项结果提醒，辅助下的表现改善不能一概外推，正文没有展开。
+
+### VII-42　Hosseini、Lichtinger：按企业采用划分的初级就业
+
+Seyed M. Hosseini, Guy Lichtinger. “Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Résumé and Job Posting Data.” 初版 2025 年 8 月 31 日，所读版本 2026 年 5 月 6 日。[SSRN 5425555](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555)；[作者网站的该版全文](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)。〔VII-03〕所引 “Lichtinger and Hosseini Maasoum 2025” 是同一篇的早期版本。
+
+美国简历与招聘广告数据（Revelio Labs），2015—2025 年，28 万多家企业、约 6,500 万劳动者。以是否发布过“生成式 AI 集成”（GenAI integrator）岗位识别采用企业，到 2025 年 3 月共 10,433 家，占样本企业约 3.7%、就业约 16%。主要结果：2015—2022 年采用与未采用企业的初级就业走势平行；自 2023 年第一季度起，采用企业的初级就业相对下降，六个季度后约低 9%，资深就业的走势没有断点；高暴露职业的降幅更大；下降主要来自招聘减少，初级人员的离职率相对也有下降，晋升率小幅上升；高暴露任务从初级岗位的广告中减少，资深任务未见明显下移到初级岗位。作者提出，下降出现得这样早，可能反映企业对未来自动化的预期而非已发生的任务替代，并说明其数据不能直接检验这一渠道；还提醒横截面比较不能直接推到总量（“缺失截距”）。实际读取：该版摘要、导言（第1—8页）和文献综述开头，未复核回归表。第34章把它与〔VII-03〕并列为按实际采用划分、读数相反的两项研究。边界：观察性工作论文；采用的识别依赖招聘广告，未捕捉员工自发使用。对“青年就业下降出自 AI”的质疑见 Iscenko 与 Curto Millet（“Looking for the Ladder”，Economic Innovation Group，2026 年 1 月）等，本轮只见到书目和摘要性介绍，正文未引。
+
+### VII-43　Amodei（Axios 访谈）：入门级白领岗位的失业警告
+
+Jim VandeHei, Mike Allen. 2025. “Behind the Curtain: A White-Collar Bloodbath.” *Axios*，5 月 28 日。[原文](https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic)。
+
+报道 Anthropic 首席执行官 Dario Amodei 在访谈中的判断：AI 可能在一到五年内消除一半入门级白领岗位，并使失业率升到 10%—20%。实际读取：检索到的报道导语及多家转载；〔VII-03〕导言脚注以同一出处引用了这一预测。第34章用它说明，最著名的失业警告说的就是入门岗位，“入口先受冲击”不是本书首先提出的。边界：这是访谈中的预测，不是研究结果；本书不采用其幅度和时间。
+
+### VII-44　Ide：入门工作自动化与隐性知识的代际传递
+
+Enrique Ide. “Automation, AI, and the Intergenerational Transmission of Knowledge.” arXiv:[2507.16078](https://arxiv.org/abs/2507.16078)，初版 2025 年 7 月 21 日，第 9 版 2026 年 6 月 8 日。
+
+以任务为基础的世代交叠模型：新手靠与专家一起工作习得隐性知识，这种知识不可验证，传授合同因此不完全；均衡中只有最有本事的专家管理生产并带多名新手。主要结论：入门工作的自动化在采用时提高产出，却可以降低增长和福利，即使入门就业并不减少，因为它使新手离开最有生产力的专家，最佳做法传播变慢；反过来，让更多新手跟随最有生产力专家学习的技术会提高增长。实际读取：arXiv 摘要页，未读正文与证明。第34章第七节承认它是“入口收缩造成能力再生产缺口”一点上的形式化前人。边界：理论模型，摘要没有给出数量结果。
+
+### VII-45　Garicano、Rayo：AI 之下训练能否自负盈亏
+
+Luis Garicano, Luis Rayo. 2025. “Training in the Age of AI: A Theory of Career Viability.” CEPR Discussion Paper 20634（另有题为 “A Theory of Apprenticeship Viability” 的版本）。[RePEc 记录](https://ideas.repec.org/p/cpr/ceprdp/20634.html)；[Kellogg 记录](https://www.kellogg.northwestern.edu/academics-research/research/detail/2025/training-in-the-age-of-ai-a-theory-of)。
+
+动态学徒模型：新人以承担常规、低端任务来抵偿所受的训练；AI 接手这些任务后，这一安排受到威胁。模型引入自动化门槛和 AI 对专家的互补，结论由一个比率决定，作者称为“专长杠杆率”，即出师者（在 AI 辅助下）的产出相对 AI 单独产出（另一版表述为刚好胜过 AI 的新手的产出）的倍数：高于临界值（自然常数 e）时，训练时长不变，通向专长的路径不受威胁；低于它时，专家可出售的知识缩水，训练缩短，AI 再进步可能使这类安排整体垮掉。实际读取：两处机构记录的摘要，未读全文，两个版本对比率的表述略有出入，正文只写“出师者的产出比 AI 单独的产出高多少”。第34章第七节承认它是“新阶梯无人付费”一点上的形式化前人。边界：理论模型；讨论的是私人训练安排是否维持得下去，不涉及公共筹资。
+
+### VII-46　Beane：新手与专家之间的纽带
+
+Matt Beane. 2024. *The Skill Code: How to Save Human Ability in an Age of Intelligent Machines*. New York: Harper Business。
+
+实际读取：没有读原书。依据两处：Autor 等〔VII-33〕2026年10月7日作者稿第2.2节的转述（Beane 根据机器人手术等技术中介工作的田野研究，认为提高当期生产率的工具常切断技能由资深者传给新手的过程），以及出版方和作者所在机构的内容介绍（技能靠挑战、复杂性和联系三项条件养成；组织从使用新工具的专家那里得到更多产出，代价是新手的技能养成受阻；少数受训者靠“影子学习”绕开障碍）。书目信息经检索核对。
+
+使用：第35章第四节，一句话：在机器人手术等现场，提高当期产出的工具常把新手从专家身边挤开。用于说明“自动化损害能力传递”有田野研究的前人。
+
+边界：未逐页复核，不用它支撑任何细节论断，不引页码。它是面向一般读者的著作，田野材料主要来自生成式 AI 之前的技术（手术机器人等）；向认知工作入门任务的延伸是本书和 Autor 等的推断。
+
+### VII-52　Card、Kluve、Weber：积极劳动力市场项目的元分析
+
+David Card, Jochen Kluve, Andrea Weber. 2018. “What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations.” *Journal of the European Economic Association* 16(3): 894–931. DOI: [10.1093/jeea/jvx028](https://doi.org/10.1093/jeea/jvx028)。[NBER 工作论文版（WP 21431，2017 年 4 月修订）](https://www.nber.org/papers/w21431)。
+
+对 207 项评估、857 个估计值的元分析。平均效果短期接近零，项目结束两三年后转正。按类型分：强调“先就业”的求职援助类项目短期与长期效果相近；培训和私人部门就业补贴短期效果小，中长期更大；公共部门就业项目在各个期限上效果都微小甚至为负。长期失业者和女性的效果较大，青年和年长者较小；衰退期的效果较大。实际读取：期刊版摘要，NBER 工作论文版导言与结论的归纳段落；未复核回归表。第37章第六节用两点：培训类项目要两三年才见效；公共部门直接创造岗位的项目无效，据此主张受监督的实践要放在真实的生产组织里。边界：评估对象是面向失业者的项目，不是面向新进入者的专业训练通道；审稿意见凭记忆所说“脱离雇主的课堂培训效果最弱”在摘要和结论里没有对应的表述，正文没有这样引。
+
+### VII-53　Katz、Roth、Hendra、Schaberg：行业培训项目为何有效
+
+Lawrence F. Katz, Jonathan Roth, Richard Hendra, Kelsey Schaberg. 2022. “Why Do Sectoral Employment Programs Work? Lessons from WorkAdvance.” *Journal of Labor Economics* 40(S1): S249–S291. DOI: [10.1086/717932](https://doi.org/10.1086/717932)。[NBER 工作论文版（WP 28248，2020 年 12 月）](https://www.nber.org/papers/w28248)。
+
+综述美国面向低工资劳动者的行业培训项目的随机评估，以 WorkAdvance 为主。这些项目把事先筛选、职业技能与软技能训练、配套支持服务结合起来。工作论文版摘要报告：完成训练后收入有大幅而持续的提高（11%—40%），主要来自进入高工资行业和职业的岗位，不只是就业率上升；作者归结为两条机制，一是可迁移、可认证技能的训练，这类训练因雇主担心被挖角而很可能供给不足，二是为非传统求职者降低进入高工资部门的障碍。实际读取：NBER 工作论文版摘要；期刊版的书目信息；未读正文，期刊版的数字区间可能与工作论文版略有出入。第37章第六节用它支持“可认证技能的训练因搭便车而供给不足”，并把它当作警告：这些项目都筛选学员、瞄准特定行业。边界：对象是低工资劳动者进入中等技能岗位，规模小；摘要没有直接说明雇主参与的程度，也没有讨论扩大规模后的效果。
+
+### VII-54　Wielechowski v. State：分红须经年度拨款
+
+*Wielechowski v. State*, Alaska Supreme Court, S-16558，2017 年 8 月 25 日。[判决文本](https://law.justia.com/cases/alaska/supreme-court/2017/s-16558.html)；[Anchorage Daily News 当日报道](https://www.adn.com/politics/2017/08/25/alaska-supreme-court-upholds-gov-walkers-2016-veto-of-half-of-permanent-fund-dividend/)。
+
+2016 年州长 Walker 否决了约一半的永久基金分红拨款（约 6.5 亿美元），当年每人分红 1,022 美元，约为原定的一半。州最高法院一致维持：1976 年设立永久基金的修宪没有使基金收益的使用豁免于州宪法的禁止专款条款，分红须经通常的立法拨款程序，州长可以否决。实际读取：检索所得的判决要点摘录和当日报道；判决文本页面本轮访问被拒，未逐页阅读。第37章第二节把它当作警示案例：写进产权的“公众份额”，若分配仍经年度拨款，在预算面前同转移支付没有差别。边界：这是一个州的宪法结构下的判决；本书由此提出的两条抗削减条件（分配不经年度拨款、受益人有可诉的请求权）是本书的推断，不是判决的内容。
+
+### VII-55　奥地利跨企业学徒训练（ÜBA）
+
+European Commission, Eurydice. “Austria: Organisational variations and alternative structures.” 页面最后更新 2025 年 10 月 26 日。[原页面](https://eurydice.eacea.ec.europa.eu/eurypedia/austria/organisational-variations-and-alternative-structures-1)。另见 Cedefop 的学徒制度国别资料（本轮只见到检索摘要）。
+
+找不到企业学徒位置的年轻人，可以受公共就业服务机构（AMS）委托进入跨企业学徒训练（Überbetriebliche Lehrausbildung）；训练在培训机构的车间进行，其中一种形式与实习企业分担；取得的职业资格与企业学徒等同。检索到的 Cedefop 摘要称它完全由公共就业服务机构出资，是双元学徒的“安全网”。实际读取：Eurydice 页面的相关段落；Cedefop 页面访问被拒，只用检索摘要。第37章第六节用它说明“准入与雇佣合同脱钩、通向同一种资格”的制度已经存在。边界：没有核对规模、成本和结业者的就业结果；页面没有明说是否参加同一场结业考试，正文只写“资格等同”。
+
+### VII-56　美国联邦医疗保险对住院医师训练的拨款
+
+Congressional Research Service. 2025. “Medicare Graduate Medical Education, 2025.” In Focus IF13088，8 月 20 日。[报告](https://www.everycrsreport.com/reports/IF13088.html)。
+
+2023 财年联邦医疗保险的住院医师训练拨款估计为 212 亿美元，其中直接成本拨款 61 亿、间接成本拨款 150 亿；后者用于补偿教学医院高于非教学医院的诊疗成本。拨款主要付给教学医院，当年支持的全时名额约 11.2 万（直接）和 11.9 万（间接）。国会把医疗保险支持的名额按各医院 1996 年的人数封顶，其后只有立法才能增加。实际读取：报告全文的要点（经网页读取工具摘出）。第37章第六节用它说明“筹资与雇主订单脱钩、实践仍在生产组织里”，并作单位成本的参照：212 亿美元除以约 11.2—11.9 万名额，折合每个全时名额每年约 17.8—18.9 万美元，间接部分占 71%；这两个数是本书的除法，不是报告的数字。边界：间接拨款补偿的是诊疗成本而非训练本身，所以这是上限的参照；住院医师是医院的雇员，脱钩的只是筹资。
+
+### VII-57　美国对数字服务税的 301 调查
+
+Office of the United States Trade Representative. 2021. “USTR Announces, and Immediately Suspends, Tariffs in Section 301 Digital Services Taxes Investigations.” 6 月 2 日。[新闻稿](https://ustr.gov/about-us/policy-offices/press-office/press-releases/2021/june/ustr-announces-and-immediately-suspends-tariffs-section-301-digital-services-taxes-investigations)。
+
+美国贸易代表办公室认定奥地利、印度、意大利、西班牙、土耳其和英国的数字服务税歧视美国数字企业，2021 年 6 月宣布对六国部分商品加征 25% 关税并立即中止，为多边税收谈判留出时间；同年 10—11 月与其中五国及土耳其达成安排后终止。对法国的调查另案处理。实际读取：检索所得的新闻稿要点和律所通告摘要，未读调查报告。第37章第四节用它说明按使用地征收的份额会招来对方辖区的反制。边界：数字服务税按收入征收，与本书的“使用量份额”形式不同，只作先例；印度一案的后续本轮未核。

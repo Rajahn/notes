@@ -306,3 +306,77 @@
 - 实际读取：2.3版只用它做概念对照，依据的是该著作的核心论点和通行解读；本轮没有逐页复核，不用它支撑细节论断。
 - 使用：第2章：卢卡斯论证的扩展版本，主张人的数学理解不可计算。
 - 边界：同上，本书不讨论其关于量子引力的物理假说。彭罗斯在《心灵的影子》里为“人能正确解决机器解决不了的问题”“人确知自己的推理可靠”两个前提作了长篇辩护；正文的说法是这些辩护没有被普遍接受、极限定理本身推不出这两个前提，不说他“没有拿出证据”。
+
+## 2.4版增补：归还前人与核实出处所用的文献
+
+这一节的条目用于两件事：把正文里前人已有的论点归还前人，为事实陈述补上独立出处。每条写明实际读取的范围；没有逐页读过的，正文只作定性陈述，不引页码和引语。
+
+### I-36 David J. Chalmers，1996
+
+- 出版：“Does a Rock Implement Every Finite-State Automaton?” *Synthese* 108(3): 309—333。DOI：https://doi.org/10.1007/BF00413692 。作者存稿：https://consc.net/papers/rock.html 。
+- 实际读取：经作者存稿页核对了论证结构，未逐页通读。核对到的要点：普特南的构造只覆盖实际发生的那一段轨迹，状态转移条件句须作模态（反事实）读法并覆盖自动机规定的全部转移；即使这样加强，含有“时钟”和“刻度盘”的物理系统仍实现任何无输入的有限自动机；作者因此改用组合状态自动机（CSA），要求状态向量的各分量由物理上相互独立的部件实现。书目信息经 Springer 著录核对。
+- 使用：第1章第二、三节。作为对普特南、塞尔平凡化论证的标准回应的出处：实现要求状态转移在未发生的情形下也成立；带内部状态的装置，声明要覆盖每一种“状态加输入”的组合；对无输入自动机单加反事实条件仍不够。
+- 边界：作者自己承认带输入输出的情形“仍然麻烦”，并留下两个未决问题（逻辑上可能的巨大伪实现、分量独立性条件）；正文不说这篇文章了结了争论。第1章给机制标准与使用回路标准划定管辖，是本书的工作立场，不归于该文。
+
+### I-37 B. Jack Copeland，1996
+
+- 出版：“What is Computation?” *Synthese* 108(3): 335—359。DOI：https://doi.org/10.1007/BF00413693 。
+- 实际读取：依据通行解读和二手文献的转述，未取得全文。题名、卷期、页码和 DOI 经检索核对。
+- 使用：第1章第二节。与〔I-36〕并列，作为 1996 年对“任何对象在某种描述下都是数字计算机”一说的标准回应之一：实现不能只靠事后给已发生的轨迹贴标签。
+- 边界：该文自己的正面方案（计算即执行算法、对“诚实模型”的要求）正文没有使用，也不转述其细节。二手文献（Scheutz 1998；Campbell、Yang 2019）对该方案是否真能挡住平凡化有争议，正文不就此下判断。
+
+### I-38 Gualtiero Piccinini，2015
+
+- 出版：*Physical Computation: A Mechanistic Account*. Oxford University Press。第 4 章讨论泛计算主义。
+- 实际读取：依据通行解读和二手来源（Shagrir 对该书的书评、作者本人的公开介绍），未取得全书，未逐页复核。
+- 使用：第1章第一节。只借用对泛计算主义的分型：无限制版本（每个物理系统实现每一种计算，即普特南、塞尔式的平凡化）；有限制版本（每个物理系统都在做某种计算）；本体版本（宇宙在基本层面上就是计算，通常举 Zuse、Fredkin、Lloyd 为代表）。正文据此说明，“凡可数学描述者皆在计算”取消了失败，而本体版本是有物理内容、可以落空的假说，不在这项批评之内。
+- 边界：正文没有逐一讨论 Zuse、Fredkin、Lloyd 的原著，他们的名字只在本条目出现；本书对本体版本的态度是“不以它为前提”（第2章第一节），没有反驳它。三种版本的精确定义以原书为准，正文的概括是通行说法。
+
+### I-39 Juris Hartmanis、Richard E. Stearns，1966
+
+- 出版：*Algebraic Structure Theory of Sequential Machines*. Prentice-Hall。
+- 实际读取：依据通行解读，未取得原书，未逐页复核。书名、出版者、年份经检索核对；“替换性质划分”一词及其在该书中的中心地位，依据二手描述。
+- 使用：第4章第一节。时序机状态集上具有替换性质的划分（同块状态在每个输入下的后继仍同块），是“对每个动作都保持的粗粒化”的早期形式。正文据此把受控闭包的第二条归还前人。
+- 边界：该书处理的是有限时序机的分解与状态分配；正文的受控闭包另加“同类状态允许动作相同”一条，并把它接到维持问题上，这两点的表述和证明由本书承担，不归于该书。与 I-02 是同两位作者的不同著作。
+
+### I-40 Robin Milner，1989
+
+- 出版：*Communication and Concurrency*. Prentice Hall。
+- 实际读取：依据通行解读，未逐页复核。
+- 使用：第4章第一节。互模拟：两个状态等价，是指每一个带标记的动作都能被对方以同标记的动作匹配，且后继仍然等价。正文用它说明“逐动作保持的等价”在并发理论里早有标准形式。
+- 边界：互模拟的概念通常追溯到 Park 1981，Milner 的书是标准表述；正文只借概念，不涉及进程演算的技术内容。
+
+### I-41 Robert Givan、Thomas Dean、Matthew Greig，2003
+
+- 出版：“Equivalence Notions and Model Minimization in Markov Decision Processes.” *Artificial Intelligence* 147(1—2): 163—223。
+- 实际读取：依据通行解读和二手文献的转述，未逐页复核。卷期页码经检索核对。
+- 使用：第4章第一节。把互模拟推广到马尔可夫决策过程：按随机互模拟合并状态得到的缩减模型，其最优策略直接给出原模型的最优策略。这是“粗层面规划对细层面有效”的已有定理形式。
+- 边界：该文处理带回报的随机决策过程和最优性；正文的小结论只涉及确定性系统和“留在安全集内”，是它的一个极简特例，由本书自行证明并另写脚本核对。
+
+### I-42 Balaraman Ravindran、Andrew G. Barto，2003
+
+- 出版：“SMDP Homomorphisms: An Algebraic Approach to Abstraction in Semi-Markov Decision Processes.” *Proceedings of the 18th International Joint Conference on Artificial Intelligence*（IJCAI-03），1011—1017。会议页面：https://ijcai.org/proceedings/2003/144 。
+- 实际读取：依据通行解读，未逐页复核。题名和会议经检索核对；页码依会议论文集页面作 1011—1017，另有著录作 —1018。
+- 使用：第4章第一节。马尔可夫决策过程之间的同态：保持转移结构和回报的状态—动作映射。作为“同态”一词在决策过程抽象里的出处。
+- 边界：只借概念。
+
+### I-43 Lihong Li、Thomas J. Walsh、Michael L. Littman，2006
+
+- 出版：“Towards a Unified Theory of State Abstraction for MDPs.” *Proceedings of the Ninth International Symposium on Artificial Intelligence and Mathematics*（ISAIM 2006），531—539。
+- 实际读取：依据通行解读和后续文献的转述，未逐页复核。题名、会议经检索核对。
+- 使用：第4章第一节。把保持模型、保持价值函数、保持最优动作等几种状态抽象排成由细到粗的序列。正文用它说明：受控闭包对应其中最细的一类（保持模型），所以它对“支撑行动”只是充分条件。
+- 边界：只借分类框架，不使用其具体定理。
+
+### I-44 Joseph Farrell、Garth Saloner，1992
+
+- 出版：“Converters, Compatibility, and the Control of Interfaces.” *The Journal of Industrial Economics* 40(1): 9—35。
+- 实际读取：依据摘要和通行解读，未逐页复核。2026 年 11 月 30 日经 RePEc 著录页（https://ideas.repec.org/a/bla/jindec/v40y1992i1p9-35.html）核对了题名、卷期、页码和摘要；正式全文在 JSTOR，未取得。
+- 使用：第7章第二节。只用摘要写明的两点：转换器存在时市场结果可以比没有转换器时更差；独家供应某种技术的企业可能有动机让转换变得昂贵。正文据此说明，兼容转换是解开锁定的一条路，但成本由谁承担、谁有权发起转换才是先决问题。
+- 边界：正文里“转换器让使用者得到另一接口兼容收益的 θ 倍、阈值升到 Δ̄/[α(1−θ)]”是本书在自己的锁定模型（I-18 条目所述构造）上另加的一步，不是该文的模型，不归于两位作者。不用该文支持任何关于具体产业的判断。
+
+### I-45 Himabindu Lakkaraju、Jon Kleinberg、Jure Leskovec、Jens Ludwig、Sendhil Mullainathan，2017
+
+- 出版：“The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables.” *Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining*（KDD '17），275—284。DOI：https://doi.org/10.1145/3097983.3098066 。作者存稿：https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf 。
+- 实际读取：依据摘要和通行解读，未逐页复核。2026 年 11 月 30 日核对了会议著录、页码和问题表述（结果标签只在先前决策者作出某一种决定时才被观察到）。
+- 使用：第8章第五节。只借用“选择性标签”这个名称和问题本身：被拒绝的申请人没有考核记录，所以档案类内“带得出来”的比例 ρ 和模型在记录之外的错误，都无法从已有记录直接估计。
+- 边界：该文的对象是保释决定，方法（利用决策者宽严差异的收缩法）和实证结果本书没有使用。招聘例是构造例子，不是该文结论的应用。

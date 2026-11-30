@@ -50,7 +50,7 @@
 - [第二十四章　权力与相互依赖：谁能改变他人的行动条件](24-power-and-interdependence.md)
 - [第二十五章　权威、规则与强制：共同决定如何生效](25-authority-rules-and-coercion.md)
 - [第二十六章　国家与公共组织：共同能力怎样持续存在](26-state-and-public-organization.md)
-- [第二十七章　代表与合法性：谁的处境进入共同判断](27-representation-and-legitimacy.md)
+- [第二十七章　代表与正当性：谁的处境进入共同判断](27-representation-and-legitimacy.md)
 - [第二十八章　冲突与制度变迁：秩序为何延续，又怎样改变](28-conflict-and-institutional-change.md)
 
 [本部文献调研](../research/05-politics.md)
@@ -92,5 +92,6 @@
 - [近年研究对话与 2.1 版修订](../research/11-recent-dialogues.md)
 - [思想传统、现代资本主义与2.2版修订](../research/12-traditions-and-capitalism.md)
 - [2.3 版修订记录：让论点下判断](../research/13-v2-3-sharpening.md)
+- [2.4 版修订记录：收回说过头的判断，压缩篇幅](../research/14-v2-4-revision.md)
 
 [返回书稿首页](../README.md)
