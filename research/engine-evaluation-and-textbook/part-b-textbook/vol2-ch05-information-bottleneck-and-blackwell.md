@@ -417,13 +417,13 @@ $$\text{net}=\text{upper}-\text{viol}-\lambda\max_cP_c-\mu\,u_t,$$
 
 ### 3.9　命题 C：干扰惩罚何时变成误杀
 
-> **命题 C**（[报告 01](../part-a-research-and-evaluation/01-academic-genealogy-and-frontier-2026.md) 第 3 节 E 线生成模型表的末行；高斯判别分析下的“抑制变量”读法）。设目标读数 $x_T$ 与干扰读数 $x_C$ 在每一类内的协方差为 $\begin{psmallmatrix}1&r\\r&1\end{psmallmatrix}$（$|r|<1$），类间均值差为 $(\Delta_T,\Delta_C)$，且 $\Delta_T>0$、$\Delta_T>r\Delta_C$（目标题仍是主证据）。Fisher 线性判别 $w=\Sigma^{-1}\Delta$ 隐含的惩罚系数为
+> **命题 C**（[报告 01](../part-a-research-and-evaluation/01-academic-genealogy-and-frontier-2026.md) 第 3 节 E 线生成模型表的末行；高斯判别分析下的“抑制变量”读法）。设目标读数 $x_T$ 与干扰读数 $x_C$ 在每一类内的协方差为 $\left(\begin{smallmatrix}1&r\\r&1\end{smallmatrix}\right)$（$|r|<1$），类间均值差为 $(\Delta_T,\Delta_C)$，且 $\Delta_T>0$、$\Delta_T>r\Delta_C$（目标题仍是主证据）。Fisher 线性判别 $w=\Sigma^{-1}\Delta$ 隐含的惩罚系数为
 > $$\lambda^\ast=-\frac{w_C}{w_T}=\frac{r\Delta_T-\Delta_C}{\Delta_T-r\Delta_C}.$$
 > 于是 $\lambda^\ast>0$ 当且仅当 $\Delta_C<r\Delta_T$。干扰在正例上不更低（$\Delta_C\ge0$）时，这要求 $r>0$——干扰读数与目标读数在类内正相关，即共享同一种误报机制——并且干扰自身的类别信号弱于 $r\Delta_T$。$\Delta_C=0$ 时 $\lambda^\ast=r$；$\Delta_C>r\Delta_T$ 时 $\lambda^\ast<0$，惩罚应当变成奖励。
 
 **机制。** 干扰题的作用是“认出目标题的误报”：它和目标题一起在负例上虚高时，减去它能去掉共同的噪声（$\Delta_C=0$、$r=0.6$ 时 $\lambda^\ast=0.6$，线性尺度上 AUC 从 0.760 升到 0.812）。但如果干扰在真阳性上也常答“是”，减去它就是在减去阳性证据。
 
-**证明。** 两类同协方差的正态模型下，似然比是 $w^\top x$ 的单调函数，$w=\Sigma^{-1}\Delta$。$\Sigma^{-1}=\frac{1}{1-r^2}\begin{psmallmatrix}1&-r\\-r&1\end{psmallmatrix}$，所以 $w\propto(\Delta_T-r\Delta_C,\ \Delta_C-r\Delta_T)$。前提 $\Delta_T>r\Delta_C$ 保证 $w_T>0$，判别量是 $x_T-\lambda^\ast x_C$ 的正倍数，$\lambda^\ast=-w_C/w_T=(r\Delta_T-\Delta_C)/(\Delta_T-r\Delta_C)$，正负号由分子决定。∎
+**证明。** 两类同协方差的正态模型下，似然比是 $w^\top x$ 的单调函数，$w=\Sigma^{-1}\Delta$。$\Sigma^{-1}=\frac{1}{1-r^2}\left(\begin{smallmatrix}1&-r\\-r&1\end{smallmatrix}\right)$，所以 $w\propto(\Delta_T-r\Delta_C,\ \Delta_C-r\Delta_T)$。前提 $\Delta_T>r\Delta_C$ 保证 $w_T>0$，判别量是 $x_T-\lambda^\ast x_C$ 的正倍数，$\lambda^\ast=-w_C/w_T=(r\Delta_T-\Delta_C)/(\Delta_T-r\Delta_C)$，正负号由分子决定。∎
 
 **去掉前提的反例：目标题不再是主证据。** 去掉“$\Delta_T>r\Delta_C$”。取 $\Delta_T=0.5$、$\Delta_C=1$、$r=0.6$：$w\propto(-0.10,\ 0.70)$，公式照算给出 $\lambda^\ast=+7$，是正的，而此时 $\Delta_C=1>r\Delta_T=0.3$，“$\lambda^\ast>0$ 当且仅当 $\Delta_C<r\Delta_T$”不成立。原因是 $w_T<0$：最优判别量是 $0.7x_C-0.1x_T$，所谓“干扰题”才是主证据，把它写成“目标减去 7 倍干扰”，方向正好反了（AUC 0.238，取反后 0.762；`ch05_misc.py` 第 10 段）。角色分配错了，惩罚系数怎么调都救不回来。
 

@@ -1,0 +1,26 @@
+[book]
+title = "决策引擎研究评估与前沿教材"
+language = "zh"
+src = "engine-evaluation-and-textbook"
+
+[build]
+create-missing = false
+# 不用默认的 index 预处理器：它把 README.md 改名为 index.html，正文里指向 README.md 的链接会断。
+use-default-preprocessors = false
+
+[preprocessor.links]
+
+# 网页版和 PDF 里，指向验算脚本、输出记录和目录的链接改成 GitHub 上的地址。
+[preprocessor.repo-links]
+command = "node ../scripts/mdbook-repo-links.js"
+repository = "https://github.com/Rajahn/notes"
+ref = "main"
+after = ["links"]
+before = ["katex"]
+
+[preprocessor.katex]
+after = ["links"]
+
+[output.html]
+mathjax-support = false
+no-section-label = true

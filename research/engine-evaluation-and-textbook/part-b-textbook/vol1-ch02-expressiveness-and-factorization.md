@@ -235,7 +235,7 @@ $$m_b=\bigwedge_{i:\,b_i=1}x_i\ \wedge\ \bigwedge_{i:\,b_i=0}\neg x_i .$$
 
 **定理 2.2（签名碰撞下界）**。固定一批带参考标签的案例和一份签名 $\mathrm{sig}$。设规则 $h$ 是确定性的，且只依赖签名：$\mathrm{sig}(x)=\mathrm{sig}(x')\Rightarrow h(x)=h(x')$。按引擎口径记账（未决或技术失败的正例按 $w_{FN}$、负例按 $w_{FP}$ 计费，见 `objective.py` 的 [`cost`](https://github.com/Rajahn/engine-cli-minimal/blob/b831a5fc14a13e68c0a8b82d17bb55c3c2373ee5/cli/iteration/objective.py) 第 107–125 行），则
 
-$$L(h)\ \ge\ \sum_{v}\min\{\,w_{FN}\,n^+_v,\ w_{FP}\,n^-_v\,\}，$$
+$$L(h)\ \ge\ \sum_{v}\min\{\,w_{FN}\,n^+_v,\ w_{FP}\,n^-_v\,\},$$
 
 求和遍历出现过的签名值 $v$。逐格取较小一边的查表规则达到等号。
 

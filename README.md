@@ -29,15 +29,17 @@
 
 | 内容 | 入口 | 说明 |
 |---|---|---|
-| 决策引擎研究评估与前沿教材 | [交付总览](research/engine-evaluation-and-textbook/README.md) | 对 `engine-cli-minimal` 提交 `b831a5f` 的整体研究：五份研究评估报告；一份教材蓝图加十二章教材，每章从引擎里一个真实的决定出发，经手算例子长出定理，再回到引擎；正文每个数字背后的验算脚本与输出 |
+| 决策引擎研究评估与前沿教材 | [交付总览](research/engine-evaluation-and-textbook/README.md) · [目录](research/engine-evaluation-and-textbook/SUMMARY.md) | 对 `engine-cli-minimal` 提交 `b831a5f` 的整体研究：五份研究评估报告；一份教材蓝图加十二章教材，每章从引擎里一个真实的决定出发，经手算例子长出定理，再回到引擎；正文每个数字背后的验算脚本与输出 |
+
+这部分也编成了电子书，和甲篇、乙篇一起发布在 GitHub Pages 站点上，有网页版和 PDF。网页版和 PDF 里，指向验算脚本和输出记录的链接打开的是 GitHub 上的文件。
 
 ## 阅读方式
 
 | 方式 | 说明 |
 |---|---|
-| 在线阅读 | GitHub Pages 站点，首页列出两本书的网页版和 PDF 下载链接（启用方法见下文） |
+| 在线阅读 | GitHub Pages 站点，首页列出甲篇、乙篇和研究评估与教材三本书的网页版和 PDF 下载链接（启用方法见下文） |
 | 离线 PDF | 每本书一个 PDF，A4 排版，带封面、页码和书签，练习答案全部展开 |
-| 直接看源文件 | 源文件是 Markdown，公式用 `$...$` 和 `$$...$$`，可以在 GitHub 上直接阅读：[甲篇目录](design/src/SUMMARY.md)、[乙篇目录](theory/src/SUMMARY.md) |
+| 直接看源文件 | 源文件是 Markdown，公式用 `$...$` 和 `$$...$$`，可以在 GitHub 上直接阅读：[甲篇目录](design/src/SUMMARY.md)、[乙篇目录](theory/src/SUMMARY.md)、[研究评估与教材目录](research/engine-evaluation-and-textbook/SUMMARY.md) |
 
 目录中暂不可点的条目是尚未撰写的章节。
 
@@ -65,8 +67,8 @@ scripts/build.sh
 | 路径 | 内容 |
 |---|---|
 | `build/site/index.html` | 首页 |
-| `build/site/design/`、`build/site/theory/` | 两本书的网页版 |
-| `build/site/pdf/design.pdf`、`build/site/pdf/theory.pdf` | 离线 PDF |
+| `build/site/design/`、`build/site/theory/`、`build/site/research/` | 三本书的网页版 |
+| `build/site/pdf/design.pdf`、`build/site/pdf/theory.pdf`、`build/site/pdf/research.pdf` | 离线 PDF |
 
 公式样式从 KaTeX 的 CDN 加载，所以构建 PDF 时需要联网。无法联网时，可以先下载 KaTeX 0.16.4 的发布包，把环境变量 `KATEX_DIST` 设为其中的 `dist` 目录再构建。
 
