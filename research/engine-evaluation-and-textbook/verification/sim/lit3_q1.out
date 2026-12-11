@@ -1,0 +1,71 @@
+Model A (2-class homogeneous CI): pi=0.2256  s(sensitivity)=0.9431  t(specificity)=0.9713
+    posterior P(Z=1|k): [0.0, 0.0001, 0.0594, 0.9726, 0.9999, 1.0]
+--- Model A: params=3, df=2
+    observed : [534, 25, 31, 14, 16, 140]
+    expected : [508.78, 75.19, 4.72, 4.79, 38.59, 127.93]
+    logL=-797.712  Pearson chi2=212.99 (p=5.62e-47)  G2=140.37 (p=3.3e-31)  AIC=1601.42 BIC=1615.32
+    Pearson residuals: [1.12, -5.79, 12.09, 4.21, -3.64, 1.07]
+
+Model B (3-class, free rates): weights(neg,pos,amb)= [0.6896 0.1999 0.1105]  rates= [0.     0.9833 0.3483]
+--- Model B (saturated: 5 params on 5 df): params=5, df=0
+    observed : [534, 25, 31, 14, 16, 140]
+    expected : [534.0, 26.38, 28.21, 15.47, 15.9, 140.04]
+    logL=-727.771  Pearson chi2=0.49 (p=nan)  G2=0.49 (p=nan)  AIC=1465.54 BIC=1488.71
+    posterior class | k (rows neg,pos,amb):
+      [0.9815, 0.0, 0.0, 0.0, 0.0, 0.0]
+      [0.0, 0.0, 0.0002, 0.0261, 0.7468, 0.9969]
+      [0.0185, 1.0, 0.9998, 0.9739, 0.2532, 0.0031]
+
+Model B1 (3-class, ambiguous rate fixed 0.5): weights= [0.7182 0.1875 0.0943]  rates= [0.0052 0.9933 0.5   ]
+--- Model B1: params=4, df=1
+    observed : [534, 25, 31, 14, 16, 140]
+    expected : [533.94, 25.2, 22.54, 22.45, 15.84, 140.02]
+    logL=-730.789  Pearson chi2=6.36 (p=0.0117)  G2=6.52 (p=0.0106)  AIC=1469.58 BIC=1488.11
+
+Model C (Beta-Binomial, item propensity p_i ~ Beta(a,b)): a=0.0428 b=0.1370 mean=0.2381 ICC(rho)=0.8476
+--- Model C: params=2, df=3
+    observed : [534, 25, 31, 14, 16, 140]
+    expected : [534.17, 27.64, 18.38, 17.57, 23.51, 138.75]
+    logL=-732.991  Pearson chi2=12.06 (p=0.00719)  G2=10.93 (p=0.0121)  AIC=1469.98 BIC=1479.25
+
+=== (iii) Ceilings when the single-annotator label is the reference ===
+Model A: perfect latent-truth classifier, scored against ONE annotator's label
+    precision ceiling = s = 0.9431;  recall ceiling = P(Z=1|Y1=1) = 0.9054
+Model B: P(single label = yes) = 0.2350
+    predict clear-pos only      : precision=0.9833 recall=0.8362
+    predict clear-pos + ambiguous: precision=0.7572 recall=1.0000
+    best max-min(P,R) on frontier: include fraction f=0.318 of ambiguous -> P=0.8883 R=0.8883
+    P(5-vote majority = yes | class) = [0.     1.     0.2325] ; P(maj=yes) = 0.2255
+    vs majority: clear-pos only P=1.0000 R=0.8861; clear-pos+amb P=0.7267 R=1.0000
+Model B1: P(single label = yes) = 0.2371
+    predict clear-pos only      : precision=0.9933 recall=0.7853
+    predict clear-pos + ambiguous: precision=0.8282 recall=0.9841
+    best max-min(P,R) on frontier: include fraction f=0.527 of ambiguous -> P=0.8900 R=0.8900
+    P(5-vote majority = yes | class) = [0.  1.  0.5] ; P(maj=yes) = 0.2346
+    vs majority: clear-pos only P=1.0000 R=0.7991; clear-pos+amb P=0.8327 R=1.0000
+
+Model-free: a RANDOM member of the five vs 5-vote majority: precision = 161.2/178.6 = 0.9026, recall = 161.2/170 = 0.9482
+Repo measurement: lane01 vs gold5 majority on check(250): precision 49/62 = 0.7903
+Derived on the 26 disputed check items: lane01 says yes on 18, of which majority-yes 5, majority-no 13
+  exchangeable-member model: P(yes & maj-no | disputed) = 0.2023, P(yes | disputed) = 0.4488
+  expected yes&maj-no in 26 = 5.26; P(X >= 13) = 6.78e-04
+  expected yes in 26 = 11.67; P(X >= 18) = 1.07e-02
+  => lane01 behaves as a markedly LIBERAL rater on ambiguous items (or is not one of the five):
+     13 of its 18 disputed 'yes' are majority-no. Homogeneous-annotator (one-coin) assumption fails for lane01.
+
+=== (iv) 674/674 agreement ===
+Case 1: lane01 is one of the five -> agreement on unanimous items is TRUE BY DEFINITION (probability 1, zero information).
+  Model A, k=0: P(6th agrees) = 0.97130; P(all 534 agree) = 1.760e-07
+  Model A, k=5: P(6th agrees) = 0.94311; P(all 140 agree) = 2.747e-04
+  Model A: P(674/674 agree) = 4.836e-11
+  Model B, k=0: P(6th agrees) = 0.99356
+  Model B, k=5: P(6th agrees) = 0.98132
+  Model B: P(674/674 agree) = 2.266e-03
+  Model B1, k=0: P(6th agrees) = 0.99269
+  Model B1, k=5: P(6th agrees) = 0.98541
+  Model B1: P(674/674 agree) = 2.536e-03
+  Model C: P(agree|k=0)=0.99173, P(agree|k=5)=0.97355, P(674/674) = 2.790e-04
+
+=== lane01 consistency check under Model B ===
+  precision vs majority = 49/62 requires yes on f = 0.680 of ambiguous items
+  check-set derivation: lane01 says yes on 18 of 26 disputed = 0.692

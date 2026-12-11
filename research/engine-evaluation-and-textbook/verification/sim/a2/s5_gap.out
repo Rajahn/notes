@@ -1,0 +1,35 @@
+iid sampling, no overfitting:
+P0-level        R=0.400 P=0.836 f=0.0206 | P(prec gap>0.1)=0.1781 P(|prec gap|>0.1)=0.2931 | P(rec gap>0.1)=0.1314 P(|rec gap|>0.1)=0.2654 | P(gate rejects)=0.2611 | sd(gap_p)=0.0947 sd(gap_r)=0.0892
+V8-level        R=0.450 P=0.829 f=0.0243 | P(prec gap>0.1)=0.1663 P(|prec gap|>0.1)=0.2676 | P(rec gap>0.1)=0.1354 P(|rec gap|>0.1)=0.2704 | P(gate rejects)=0.2543 | sd(gap_p)=0.0896 sd(gap_r)=0.0906
+V6-level        R=0.536 P=0.857 f=0.0234 | P(prec gap>0.1)=0.1274 P(|prec gap|>0.1)=0.1994 | P(rec gap>0.1)=0.1346 P(|rec gap|>0.1)=0.2705 | P(gate rejects)=0.2278 | sd(gap_p)=0.0774 sd(gap_r)=0.0908
+target 0.8/0.8  R=0.800 P=0.800 f=0.0524 | P(prec gap>0.1)=0.0972 P(|prec gap|>0.1)=0.1363 | P(rec gap>0.1)=0.0864 P(|rec gap|>0.1)=0.1699 | P(gate rejects)=0.1662 | sd(gap_p)=0.0654 sd(gap_r)=0.0729
+
+stratified split (P0 gap fixed at +0.0263 / -0.0133), OR-increment random, exact:
+increment q=0.83 dr=0.05 : P(gate rejects on gap) = 0.0144
+increment q=0.83 dr=0.09 : P(gate rejects on gap) = 0.0355
+increment q=0.75 dr=0.15 : P(gate rejects on gap) = 0.0941
+increment q=0.90 dr=0.25 : P(gate rejects on gap) = 0.0756
+
+What the threshold catches (P0 parent; pure visible-only overfitting, nothing reproduced on check):
+  + 0 visible-only TP: recall gap=-0.0133 within=True
+  + 1 visible-only TP: recall gap=-0.0028 within=True
+  + 2 visible-only TP: recall gap=+0.0076 within=True
+  + 3 visible-only TP: recall gap=+0.0180 within=True
+  + 4 visible-only TP: recall gap=+0.0284 within=True
+  + 5 visible-only TP: recall gap=+0.0388 within=True
+  + 6 visible-only TP: recall gap=+0.0492 within=True
+  + 7 visible-only TP: recall gap=+0.0597 within=True
+  + 8 visible-only TP: recall gap=+0.0701 within=True
+  + 9 visible-only TP: recall gap=+0.0805 within=True
+  +10 visible-only TP: recall gap=+0.0909 within=True
+  +11 visible-only TP: recall gap=+0.1013 within=False
+  +12 visible-only TP: recall gap=+0.1117 within=False
+  +13 visible-only TP: recall gap=+0.1222 within=False
+  -0 visible-only FP: precision gap=+0.0263 within=True
+  -1 visible-only FP: precision gap=+0.0455 within=True
+  -2 visible-only FP: precision gap=+0.0655 within=True
+  -3 visible-only FP: precision gap=+0.0866 within=True
+  -4 visible-only FP: precision gap=+0.1086 within=False
+  -5 visible-only FP: precision gap=+0.1318 within=False
+  -6 visible-only FP: precision gap=+0.1562 within=False
+  -7 visible-only FP: precision gap=+0.1818 within=False

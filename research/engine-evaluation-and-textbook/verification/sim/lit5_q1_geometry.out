@@ -1,0 +1,67 @@
+== Q1(i) candidate table (N_pos=96, N_neg=354)
+name      TP   FP   FN     prec   recall     F1     L2     K    feas pareto
+P0        38    7   58   0.8444   0.3958 0.5390     72   900   False  False
+A         60    0   36   1.0000   0.6250 0.7692     36  1000   False   True
+E         74   12   22   0.8605   0.7708 0.8132     46  1150   False   True
+X         78   19   18   0.8041   0.8125 0.8083     56  1400    True   True
+B         96   25    0   0.7934   1.0000 0.8848     50  1200   False   True
+D         88   50    8   0.6377   0.9167 0.7521    108  1300   False  False
+ALLPOS    96  354    0   0.2133   1.0000 0.3516    708   100   False  False
+feasible set: ['X']
+ROC upper hull vertices (FP,TP): [((0, 0), 'trivial'), ((0, 60), 'A'), ((25, 96), 'B'), ((354, 96), 'ALLPOS')]
+hull TP at FP=19 is 2184/25 = 87.360 ; X has TP=78 -> X strictly below hull by 9.360 TP
+mixture: X_FP = (1-t)*FP_A + t*FP_B with t=19/25; the mixture has TP 87.360 > 78
+
+== sweep: argmin w_FP*FP + w_FN*FN over angle grid (w_FP=cos, w_FN=sin), 20001 points + exact breakpoints
+  A      wins for w_FP/w_FN in [1.4401, inf]
+  B      wins for w_FP/w_FN in [0.0000, 1.4399]
+  X ever optimal for a weighted sum? False
+  L2 + lambda*K with lambda=0     -> A
+  L2 + lambda*K with lambda=0.001 -> A
+  L2 + lambda*K with lambda=0.01  -> A
+  L2 + lambda*K with lambda=0.1   -> A
+  L2 + lambda*K with lambda=1     -> ALLPOS
+  L2 + lambda*K with lambda=10    -> ALLPOS
+  K_X=1400 >= max(K_A,K_B)=1200 -> X never minimises L+lambda*K for any weights and lambda>=0
+
+== Q1(iii) F1: argmax = B F1=0.8848 ; F1(X)=0.8083 ; precision of B = 0.7934 (infeasible)
+   F1 level set F1=f  <=>  TP*(2-f) = f*(FP+N_pos): lines through the pivot (FP,TP)=(-N_pos,0)=(-96,0)
+
+== Q1(ii) epsilon-constraint: for c = 0..96, min FP s.t. TP >= c (ties -> larger TP)
+  A      for c in [0, 60]
+  E      for c in [61, 74]
+  X      for c in [75, 78]
+  B      for c in [79, 96]
+  Pareto set: ['A', 'E', 'X', 'B']  found by eps-constraint: ['A', 'B', 'E', 'X']  equal: True
+  choose(): pool = ['X'] -> GOAL_MET, chosen X (the only pool member)
+
+ASCII: x=FP (0..60), y=TP (30..100); '.' = double-80%% feasible region; '-' = ROC hull; 0=P0
+100.0 |                                                                       
+ 97.3 |                             B - - - - - - - - -- - - - - - - - - - - -
+ 94.6 |...........................---                                         
+ 91.9 |.........................---                                           
+ 89.2 |.......................---.                               D            
+ 86.5 |.....................---..                                             
+ 83.8 |..................---....                                              
+ 81.2 |................---.....                                               
+ 78.5 |..............---.....X                                                
+ 75.8 |            ---                                                        
+ 73.1 |          --- E                                                        
+ 70.4 |       ---                                                             
+ 67.7 |     ---                                                               
+ 65.0 |   ---                                                                 
+ 62.3 | ---                                                                   
+ 59.6 |A-                                                                     
+ 56.9 |-                                                                      
+ 54.2 |-                                                                      
+ 51.5 |-                                                                      
+ 48.8 |-                                                                      
+ 46.2 |-                                                                      
+ 43.5 |-                                                                      
+ 40.8 |-                                                                      
+ 38.1 |-       0                                                              
+ 35.4 |-                                                                      
+ 32.7 |-                                                                      
+ 30.0 |-                                                                      
+      +-----------------------------------------------------------------------
+SVG written: lit5_q1_geometry.svg

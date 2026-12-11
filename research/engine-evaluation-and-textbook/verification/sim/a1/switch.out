@@ -1,0 +1,3 @@
+switch with unknown selector/guard: out resolved value=true reasons=[]  dispatched=3 [https://one.example.invalid/x, https://two.example.invalid/y, https://three.example.invalid/z]
+if with unknown selector/guard: out unresolved value=null reasons=[undecided]  dispatched=0 []
+first with unknown selector/guard: out unresolved value=null reasons=[undecided]  dispatched=0 []

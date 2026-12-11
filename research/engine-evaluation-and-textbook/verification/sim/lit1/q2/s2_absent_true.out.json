@@ -1,0 +1,86 @@
+{
+  "schema" : "run-result/3",
+  "identity_scheme" : "1",
+  "identity" : {
+    "program_id" : "caccdf83a49853692f91d60b5d5d6f1141a1e4688524408811a6b3a9cc978da0",
+    "environment_id" : "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "input_id" : "3a0e61f8ec1e5991573d5253755894095dd3c4c949f322990d6037a22a31bd89",
+    "targets" : [ {
+      "kind" : "output",
+      "name" : "v"
+    }, {
+      "kind" : "output",
+      "name" : "conj"
+    } ],
+    "options" : {
+      "sample" : "default",
+      "limits" : {
+        "timeout_nanos" : 60000000000,
+        "steps" : 2000000,
+        "reads" : 1000,
+        "attempts" : 2000,
+        "cells" : 200000,
+        "collection" : 10000,
+        "digits" : 10000,
+        "text" : 5000000,
+        "concurrency" : 16,
+        "rounds" : 256
+      },
+      "allow_dispatch" : true,
+      "receipt_match" : "STRICT",
+      "observations" : [ ],
+      "recording_limits" : {
+        "observation_nodes" : 20000,
+        "observation_chars" : 4000000,
+        "events" : 1000
+      }
+    }
+  },
+  "outputs" : {
+    "output:v" : {
+      "status" : "resolved",
+      "type" : {
+        "enum" : [ "SELLER", "BUYER", "MANUAL" ]
+      },
+      "reasons" : [ ],
+      "value" : "BUYER",
+      "reason_details" : [ ],
+      "dependencies" : [ "input:a" ],
+      "blocking_reads" : [ ]
+    },
+    "output:conj" : {
+      "status" : "unresolved",
+      "type" : "Bool",
+      "reasons" : [ "missing:inputs/a" ],
+      "partial" : {
+        "type" : "Bool",
+        "state" : "absent",
+        "reasons" : [ "missing:inputs/a" ]
+      },
+      "reason_details" : [ {
+        "reason" : "missing:inputs/a",
+        "source" : "engine",
+        "code" : "missing"
+      } ],
+      "dependencies" : [ "input:a" ],
+      "blocking_reads" : [ ]
+    }
+  },
+  "reads" : { },
+  "observations" : { },
+  "termination" : {
+    "rounds" : 1,
+    "reasons" : [ ],
+    "records_complete" : true,
+    "events_truncated" : false
+  },
+  "events" : [ ],
+  "metrics" : {
+    "waves" : 0,
+    "logical_submissions" : 0,
+    "physical_attempts" : 0,
+    "cells" : 18,
+    "evaluation_steps" : 21,
+    "elapsed_nanos" : 20684597
+  }
+}

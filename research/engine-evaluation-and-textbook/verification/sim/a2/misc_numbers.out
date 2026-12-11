@@ -1,0 +1,10 @@
+P(at least one check negative left without material) = 1-(1-e)^n
+  e=0.005 n=20: 0.095  n=50: 0.222  n=176: 0.586
+  e=0.010 n=20: 0.182  n=50: 0.395  n=176: 0.829
+  e=0.020 n=20: 0.332  n=50: 0.636  n=176: 0.971
+incidence 1.5%, random batch of 24: P(0 hits)=0.696
+incidence 1.5%, random batch of 48: P(0 hits)=0.484
+incidence 1.5%, random batch of 96: P(0 hits)=0.234
+upper bound bits per paid question: log2(5)+1+1 = 4.32 ; 12 questions: 51.9 ; default 20: 86.4
+alpha=0.20: min unopposed fixes=3
+alpha=0.05: min unopposed fixes=5

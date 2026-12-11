@@ -1,0 +1,70 @@
+== S3: five-vote histogram ==
+N 760 disputed 86
+exchangeable precision vs majority 0.9026 (161.2/178.6)
+exchangeable recall vs majority 0.9482
+p(pos & maj neg | disputed) 0.2023 expected of 26: 5.26
+P(>=13 of 26) 6.78e-04
+2-class: pi 0.2256 s 0.9431 t 0.9713
+ expected [508.78, 75.19, 4.72, 4.79, 38.59, 127.93]
+ G2 140.37 X2 212.99
+ p(df=2) 3.30e-31
+3-class: w [0.6896, 0.1999, 0.1105] a [0.0, 0.9833, 0.3483]
+ expected [534.0, 26.4, 28.2, 15.5, 15.9, 140.0]  G2 0.49
+ P(majority positive | ambiguous) 0.2325  ambiguous count 84.0
+== S3: n_eff and AUC of averaged correlated readings ==
+n_eff(2) 1.188  limit 1.464
+d' for AUC .606: 0.380
+ rho 0.000 AUC_avg 0.648 gain +0.042
+ rho 0.200 AUC_avg 0.636 gain +0.030
+ rho 0.400 AUC_avg 0.626 gain +0.020
+ rho 0.600 AUC_avg 0.618 gain +0.012
+ rho 0.683 AUC_avg 0.615 gain +0.009
+ rho 0.800 AUC_avg 0.612 gain +0.006
+ rho 0.900 AUC_avg 0.609 gain +0.003
+ rho 1.000 AUC_avg 0.606 gain +0.000
+ SE(AUC=.606) npos=60: 0.041 npos=140: 0.029 (nneg=390)
+ d2/d1 threshold 0.835
+== S3: one-bit quantization keeps 2/pi of Fisher information ==
+ |c-theta| 0.0 ratio 0.6366
+ |c-theta| 0.5 ratio 0.5810
+ |c-theta| 1.0 ratio 0.4386
+ |c-theta| 2.0 ratio 0.1311
+ 2/pi 0.6366  dB 1.96
+== S3: correlated majority vote (Beta-Binomial) ==
+ n=5 independent 0.837 correlated 0.706
+ n=25 independent 0.983 correlated 0.709
+== S4: small-sample intervals and certificates ==
+ CP 22/44 [0.346, 0.654] halfwidth 0.154
+ CP 22/27 [0.619, 0.937] halfwidth 0.159
+ CP 26/44 [0.432, 0.737] halfwidth 0.152
+ CP 18/44 [0.263, 0.568] halfwidth 0.152
+ certify >=0.80 one-sided 95% with n=44 needs k>=40 (tail 0.0440; k-1 tail 0.1018)
+ certify >=0.80 one-sided 95% with n=27 needs k>=26 (tail 0.0187; k-1 tail 0.0718)
+ one positive = 2.27 pp recall; one of 27 = 3.70 pp precision
+== S4: Occam widths ==
+ K=4928 bytes width 5.511
+ K=4840 bytes width 5.461
+ K=88 bytes width 0.739
+ zero-bit floor 0.0577
+ max bits for width 0.10: 8.7
+ max bits for width 0.20: 47.6
+ n needed for width .10 at K=4928 bytes: 1366482
+ n needed for width .10 at K=88 bytes: 24549
+ n needed for width .10 at K=8 bytes: 2368
+ MDL exchange: one more error costs 2.54 bits; 1 byte = 3.1 errors; 88 bytes = 277 errors
+== S4: exact sign test minimal fixes ==
+ harms 0: one-sided .05 -> 5 fixes, .10 -> 4 fixes
+ harms 1: one-sided .05 -> 7 fixes, .10 -> 6 fixes
+ harms 2: one-sided .05 -> 9 fixes, .10 -> 7 fixes
+ harms 3: one-sided .05 -> 10 fixes, .10 -> 9 fixes
+ harms 4: one-sided .05 -> 12 fixes, .10 -> 10 fixes
+ +4/+1: one-sided p = 0.1875 ; 4/0: 0.0625
+== S4: Thresholdout Thm 25 sample sizes (m=12, beta=.05) ==
+ B=1 tau=0.0227 n>=2.04e+07
+ B=1 tau=0.0909 n>=1.28e+06
+ B=1 tau=0.2000 n>=2.64e+05
+ B=1 tau=1.0000 n>=1.05e+04
+ B=3 tau=0.0909 n>=3.83e+06
+== S4: winner's curse on visible recall (m iid null candidates, 96 positives, r=38/96) ==
+ m=10 bias +7.71 pp
+ m=50 bias +11.32 pp

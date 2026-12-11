@@ -1,0 +1,11 @@
+P0 38 7 58 L2= 72 {'reachable': True, 'total': 39, 'true_positives_to_add': 39, 'false_positives_to_remove': 0} 2
+A 60 0 36 L2= 36 {'reachable': True, 'total': 17, 'true_positives_to_add': 17, 'false_positives_to_remove': 0} 15
+E 74 12 22 L2= 46 {'reachable': True, 'total': 3, 'true_positives_to_add': 3, 'false_positives_to_remove': 0} 6
+X 78 19 18 L2= 56 {'reachable': True, 'total': 0, 'true_positives_to_add': 0, 'false_positives_to_remove': 0} 0
+B 96 25 0 L2= 50 {'reachable': True, 'total': 1, 'true_positives_to_add': 0, 'false_positives_to_remove': 1} -1
+D 88 50 8 L2= 108 {'reachable': True, 'total': 28, 'true_positives_to_add': 0, 'false_positives_to_remove': 28} -28
+V6 49 7 47 L2= 61 {'reachable': True, 'total': 28, 'true_positives_to_add': 28, 'false_positives_to_remove': 0} 5
+V8 41 8 55 L2= 71 {'reachable': True, 'total': 36, 'true_positives_to_add': 36, 'false_positives_to_remove': 0} 2
+P0check {'reachable': True, 'total': 18, 'true_positives_to_add': 18, 'false_positives_to_remove': 0}
+V6check {'reachable': True, 'total': 10, 'true_positives_to_add': 10, 'false_positives_to_remove': 0}
+V8check {'reachable': True, 'total': 14, 'true_positives_to_add': 14, 'false_positives_to_remove': 0}

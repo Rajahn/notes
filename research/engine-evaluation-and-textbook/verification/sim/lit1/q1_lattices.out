@@ -1,0 +1,7 @@
+引擎文档例子全部复现
+引擎 and/or 在“非 known 一律视作 U”的投影下 == Kleene 强三值: True
+K3 and 关于信息序单调: True
+若把 absent<unknown<error 也视作信息递增，引擎 and 的单调性反例数: 8 [('absent', 'unknown', 'absent', 'T'), ('absent', 'error', 'absent', 'T'), ('absent', 'error', 'unknown', 'T')]
+Belnap: N∧B = F  N∨B = T  ¬B = B  B∧F = F
+映射 error→B、absent/unknown→N 后与 Belnap ∧ 不一致的组合: [('absent', 'error', 'error', 'F'), ('unknown', 'error', 'error', 'F'), ('error', 'absent', 'error', 'F'), ('error', 'unknown', 'error', 'F')]
+映射全部非 known→N 后不一致组合数: 0 （即引擎 = FDE 限制在 {N,T,F} 上 = K3）

@@ -1,0 +1,64 @@
+== 0. 仓库单测向量（ChoiceDecoderTest.java 数据 214-233，五条解码断言 235-243）
+  other=.066666                                -> true    upper=0.70 violation=0.15 maxConf=0.066666 net=0.4250010
+  other=.10 (期望 unknown)                       -> unknown upper=0.70 violation=0.15 maxConf=0.10 net=0.3750
+  other=.65 (期望 false)                         -> false   upper=0.70 violation=0.15 maxConf=0.65 net=-0.4500
+  visible yes .20 no .30 (期望 unknown)          -> unknown 
+  visible yes .20 no .65 (期望 false)            -> false   
+== 1. 正文 3.6 完整算例：authoring.md 示例参数（penalty 1.5，open_seam 阈值 0.45）
+  t=.72/.18/.10 前提.90 阶梯.80 干扰.10              -> true    upper=0.72 violation=0 maxConf=0.10 net=0.5450
+  同上，干扰 yes=.20                                -> unknown upper=0.72 violation=0 maxConf=0.20 net=0.3950
+  同上，干扰 yes=.30                                -> unknown upper=0.72 violation=0 maxConf=0.30 net=0.2450
+  同上，干扰 yes=.40                                -> unknown upper=0.72 violation=0 maxConf=0.40 net=0.0950
+  同上，干扰 yes=.66                                -> false   upper=0.72 violation=0 maxConf=0.66 net=-0.2950
+  同上(干扰.10)，前提 yes=.45 no=.40                  -> unknown 
+  前提 yes=.45 no=.50                            -> unknown 
+  前提 yes=.30 no=.65                            -> false   
+  前提 yes=.49（地板 .50）                           -> unknown 
+  前提 yes=.50（地板 .50）                           -> true    upper=0.72 violation=0 maxConf=0.10 net=0.5450
+== 2. 帐篷（命题 B）：单级阶梯 P_e=.50, s=.10, 无干扰, 目标 unknown=0, 阈值 .45
+  P_t=.55                                      -> true    upper=0.55 violation=0 maxConf=0 net=0.55
+  P_t=.60                                      -> true    upper=0.60 violation=0.00 maxConf=0 net=0.60
+  P_t=.70                                      -> true    upper=0.60 violation=0.10 maxConf=0 net=0.50
+  P_t=.80                                      -> unknown upper=0.60 violation=0.20 maxConf=0 net=0.40
+  P_t=.90                                      -> unknown upper=0.60 violation=0.30 maxConf=0 net=0.30
+  P_t=.99                                      -> unknown upper=0.60 violation=0.39 maxConf=0 net=0.21
+  闭式 net = 2(P_e+s) - P_t（P_t > P_e+s 时）： ['0.50', '0.30']
+== 3. 命题 A：线索 K=H∨C，H 与 C 互斥，空阶梯、mu=0、lambda=1、单干扰
+  P_K=.85 P_C=.15 -> net=0.70 = P(H|x)；阈值 2/3 下 -> true
+  P_K=.85 P_C=.30 -> net=0.55 = P(H|x)；阈值 2/3 下 -> unknown
+  P_K=.70 P_C=.20 -> net=0.50 = P(H|x)；阈值 2/3 下 -> unknown
+  两个互斥干扰各 .25，P_K=.90：P(H|x)=.90-.50=.40；实现 net=0.65
+== 4. Fréchet 界读法：P_t=.80, P_c=.30
+  下界 max(0,P_t-P_c)=0.50 ; 独立时 P_t(1-P_c)=0.56 ; 互斥时 P_t=0.80
+  P(T∧E) 上界 min(P_t,P_e)=0.60 ; 独立时 P_t·P_e=0.48
+== 5. 解释消除（命题 A 的反面）：H 与 C 独立、目标读数器对 H 校准时后验恒为 P_t
+  P_t=.95 干扰=.30 (penalty 1.5, 阈值 .45)         -> true    upper=0.95 violation=0 maxConf=0.30 net=0.500
+  P_t=.95 干扰=.50 (penalty 1.5, 阈值 .45)         -> unknown upper=0.95 violation=0 maxConf=0.50 net=0.200
+  P_t=.95 干扰=.66 (penalty 1.5, 阈值 .45)         -> false   upper=0.95 violation=0 maxConf=0.66 net=-0.040
+== 6. 练习 L2
+  (a) 目标 .78/.12/.10                           -> unknown upper=0.70 violation=0.08 maxConf=0.30 net=0.2950
+  (b) 目标 .92/.03/.05                           -> unknown upper=0.70 violation=0.22 maxConf=0.30 net=0.1675
+  (a) 互斥时应扣 lambda·ΣP_c=0.52，实现扣 lambda·max=0.30，少扣 0.22；按和计 net=0.0750
+  (b) 互斥时应扣 lambda·ΣP_c=0.52，实现扣 lambda·max=0.30，少扣 0.22；按和计 net=-0.0525
+  (c) 去掉阶梯，目标 .78/.12/.10                      -> true    upper=0.78 violation=0 maxConf=0.30 net=0.4550
+  (c) 去掉阶梯，目标 .92/.03/.05                      -> true    upper=0.92 violation=0 maxConf=0.30 net=0.6075
+  (d) 目标 .92，阶梯 yes=.68                        -> unknown upper=0.78 violation=0.14 maxConf=0.30 net=0.3275
+  (d) 目标 .92，阶梯 yes=.70                        -> unknown upper=0.80 violation=0.12 maxConf=0.30 net=0.3675
+  (d) 目标 .92，阶梯 yes=.82                        -> true    upper=0.92 violation=0.00 maxConf=0.30 net=0.6075
+  (e) 前提降到 .48/.45                             -> unknown 
+  (e) 前提降到 .48/.30                             -> unknown 
+== 7. 审稿补充：命题 A 反例一（只把“恰有一个干扰”换成多个互斥干扰；空阶梯、u_t=0、lambda=1、阈值 2/3）
+  P_t=.90，2 个互斥干扰各 .25：互斥后验=0.40 实现 net=0.65 -> unknown
+  P_t=.90，3 个互斥干扰各 .25：互斥后验=0.15 实现 net=0.65 -> unknown
+  P_t=.95，2 个互斥干扰各 .25：互斥后验=0.45 实现 net=0.70 -> true
+  P_t=.95，3 个互斥干扰各 .25：互斥后验=0.20 实现 net=0.70 -> true
+== 8. 审稿补充：命题 A 反例二（只把“互斥”换成“独立、可并存”；lambda=1、阈值 2/3、u_t=0；后验恒为 P_t=.95）
+  P_t=.95 干扰=.20                               -> true    upper=0.95 violation=0 maxConf=0.20 net=0.75
+  P_t=.95 干扰=.28                               -> true    upper=0.95 violation=0 maxConf=0.28 net=0.67
+  P_t=.95 干扰=.30                               -> unknown upper=0.95 violation=0 maxConf=0.30 net=0.65
+  P_t=.95 干扰=.50                               -> unknown upper=0.95 violation=0 maxConf=0.50 net=0.45
+  P_t=.95 干扰=.66                               -> false   upper=0.95 violation=0 maxConf=0.66 net=0.29
+== 9. 审稿补充：命题 B 反例（只去掉 u_t=0：n_t 固定 .05，u_t=.95-P_t；P_e=.50, s=.10，阈值 .45）
+  mu=1: P_t=.70 net=0.25 unknown ; P_t=.80 net=0.25 unknown ; P_t=.90 net=0.25 unknown
+  mu=0.25: P_t=.70 net=0.4375 unknown ; P_t=.80 net=0.3625 unknown ; P_t=.90 net=0.2875 unknown
+  逆序区内 net = 2(P_e+s) - P_t - mu(0.95 - P_t)，对 P_t 的斜率 = -1 + mu

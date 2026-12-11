@@ -1,0 +1,467 @@
+{
+  "schema" : "run-result/3",
+  "identity_scheme" : "1",
+  "identity" : {
+    "program_id" : "2f56b352445c0a047cf49f6d284cc9bd44b1dcc276be649a44900b3eb0163a26",
+    "environment_id" : "5aaa87d4b3d28827d62c32aef88c69627c4516bc7495ab9e5564f6b76edcf66d",
+    "input_id" : "b0fafcf8aa13b0c3f2d5fe68215efff8ec6c39bb55c4da3a85332d9a3a9b10ae",
+    "targets" : [ {
+      "kind" : "output",
+      "name" : "v"
+    } ],
+    "options" : {
+      "sample" : "default",
+      "limits" : {
+        "timeout_nanos" : 60000000000,
+        "steps" : 2000000,
+        "reads" : 1000,
+        "attempts" : 2000,
+        "cells" : 200000,
+        "collection" : 10000,
+        "digits" : 10000,
+        "text" : 5000000,
+        "concurrency" : 16,
+        "rounds" : 256
+      },
+      "allow_dispatch" : false,
+      "receipt_match" : "STRICT",
+      "observations" : [ ],
+      "recording_limits" : {
+        "observation_nodes" : 20000,
+        "observation_chars" : 4000000,
+        "events" : 1000
+      }
+    }
+  },
+  "outputs" : {
+    "output:v" : {
+      "status" : "resolved",
+      "type" : "Bool",
+      "reasons" : [ ],
+      "value" : true,
+      "reason_details" : [ ],
+      "dependencies" : [ "input:d", "read:e5df57b80af8caf8699d26377d1930909c55f4067c2834a0486778593b66f545", "read:58c96ad454724ccf7f21a92d21a4b92db7be420b878d91c1579ca9e0750a369b" ],
+      "blocking_reads" : [ ]
+    }
+  },
+  "reads" : {
+    "e5df57b80af8caf8699d26377d1930909c55f4067c2834a0486778593b66f545" : {
+      "request" : {
+        "key" : "e5df57b80af8caf8699d26377d1930909c55f4067c2834a0486778593b66f545",
+        "measurement_id" : "5a7a423d5cc747934c63337678ea7fb16ebca64ce5af575ad95962b44a5055c8",
+        "port" : "inline:/effects/y/expr",
+        "question" : "",
+        "required" : {
+          "arg_a77816e860a53368" : {
+            "type" : "Text",
+            "state" : "known",
+            "value" : "案例"
+          }
+        },
+        "context" : { },
+        "returns" : "Bool",
+        "measurement" : {
+          "schema" : "provider-measurement/1",
+          "provider" : "jev@1",
+          "implementation" : "jev-inline-choice@1",
+          "request" : {
+            "model" : "example-model@1",
+            "questions" : [ {
+              "name" : "y",
+              "type" : "choice",
+              "instructions" : "判断 y",
+              "criteria" : [ [ "yes", "是" ], [ "no", "否" ], [ "unknown", "无法判断" ] ]
+            } ],
+            "state" : {
+              "d" : {
+                "$argument" : "arg_a77816e860a53368"
+              }
+            }
+          }
+        },
+        "decoder" : {
+          "implementation" : "jev-inline-choice@1",
+          "config" : {
+            "mode" : "yes_no_at_least@1",
+            "thresholds" : {
+              "tau_yes" : 0.8,
+              "tau_no" : 0.8
+            }
+          }
+        },
+        "sample" : "default"
+      },
+      "sites" : [ {
+        "node_id" : "node:/effects/y/expr",
+        "definition" : "effects.y",
+        "frame" : "",
+        "bindings" : { },
+        "positions" : [ ],
+        "sizes" : [ ]
+      } ],
+      "first_round" : 1,
+      "acquisition" : "RECEIPT",
+      "match" : "STRICT",
+      "value" : {
+        "type" : "Bool",
+        "state" : "known",
+        "value" : true
+      },
+      "replacements" : { },
+      "original_receipt" : {
+        "schema" : "receipt/2",
+        "identity_scheme" : "1",
+        "key" : "e5df57b80af8caf8699d26377d1930909c55f4067c2834a0486778593b66f545",
+        "measurement_id" : "5a7a423d5cc747934c63337678ea7fb16ebca64ce5af575ad95962b44a5055c8",
+        "value" : {
+          "type" : "Bool",
+          "state" : "known",
+          "value" : true
+        },
+        "raw" : {
+          "y" : {
+            "probabilities" : {
+              "yes" : 0.9,
+              "no" : 0.05,
+              "unknown" : 0.05
+            }
+          }
+        },
+        "attempts" : 0
+      },
+      "original_request" : {
+        "key" : "e5df57b80af8caf8699d26377d1930909c55f4067c2834a0486778593b66f545",
+        "measurement_id" : "5a7a423d5cc747934c63337678ea7fb16ebca64ce5af575ad95962b44a5055c8",
+        "port" : "inline:/effects/y/expr",
+        "question" : "",
+        "required" : {
+          "arg_a77816e860a53368" : {
+            "type" : "Text",
+            "state" : "known",
+            "value" : "案例"
+          }
+        },
+        "context" : { },
+        "returns" : "Bool",
+        "measurement" : {
+          "schema" : "provider-measurement/1",
+          "provider" : "jev@1",
+          "implementation" : "jev-inline-choice@1",
+          "request" : {
+            "model" : "example-model@1",
+            "questions" : [ {
+              "name" : "y",
+              "type" : "choice",
+              "instructions" : "判断 y",
+              "criteria" : [ [ "yes", "是" ], [ "no", "否" ], [ "unknown", "无法判断" ] ]
+            } ],
+            "state" : {
+              "d" : {
+                "$argument" : "arg_a77816e860a53368"
+              }
+            }
+          }
+        },
+        "decoder" : {
+          "implementation" : "jev-inline-choice@1",
+          "config" : {
+            "mode" : "yes_no_at_least@1",
+            "thresholds" : {
+              "tau_yes" : 0.8,
+              "tau_no" : 0.8
+            }
+          }
+        },
+        "sample" : "default"
+      },
+      "dispatched_receipt" : null,
+      "dispatched" : false,
+      "attempts" : 0,
+      "failure" : null
+    },
+    "58c96ad454724ccf7f21a92d21a4b92db7be420b878d91c1579ca9e0750a369b" : {
+      "request" : {
+        "key" : "58c96ad454724ccf7f21a92d21a4b92db7be420b878d91c1579ca9e0750a369b",
+        "measurement_id" : "a9353e13756e0454f598dc33ba55400e18298377e19e5d9d690bfaed268c8d53",
+        "port" : "inline:/effects/n/expr",
+        "question" : "",
+        "required" : {
+          "arg_a77816e860a53368" : {
+            "type" : "Text",
+            "state" : "known",
+            "value" : "案例"
+          }
+        },
+        "context" : { },
+        "returns" : "Bool",
+        "measurement" : {
+          "schema" : "provider-measurement/1",
+          "provider" : "jev@1",
+          "implementation" : "jev-inline-choice@1",
+          "request" : {
+            "model" : "example-model@1",
+            "questions" : [ {
+              "name" : "n",
+              "type" : "choice",
+              "instructions" : "判断 n",
+              "criteria" : [ [ "yes", "是" ], [ "no", "否" ], [ "unknown", "无法判断" ] ]
+            } ],
+            "state" : {
+              "d" : {
+                "$argument" : "arg_a77816e860a53368"
+              }
+            }
+          }
+        },
+        "decoder" : {
+          "implementation" : "jev-inline-choice@1",
+          "config" : {
+            "mode" : "yes_no_at_least@1",
+            "thresholds" : {
+              "tau_yes" : 0.8,
+              "tau_no" : 0.8
+            }
+          }
+        },
+        "sample" : "default"
+      },
+      "sites" : [ {
+        "node_id" : "node:/effects/n/expr",
+        "definition" : "effects.n",
+        "frame" : "",
+        "bindings" : { },
+        "positions" : [ ],
+        "sizes" : [ ]
+      } ],
+      "first_round" : 1,
+      "acquisition" : "RECEIPT",
+      "match" : "STRICT",
+      "value" : {
+        "type" : "Bool",
+        "state" : "known",
+        "value" : true
+      },
+      "replacements" : { },
+      "original_receipt" : {
+        "schema" : "receipt/2",
+        "identity_scheme" : "1",
+        "key" : "58c96ad454724ccf7f21a92d21a4b92db7be420b878d91c1579ca9e0750a369b",
+        "measurement_id" : "a9353e13756e0454f598dc33ba55400e18298377e19e5d9d690bfaed268c8d53",
+        "value" : {
+          "type" : "Bool",
+          "state" : "known",
+          "value" : true
+        },
+        "raw" : {
+          "n" : {
+            "probabilities" : {
+              "yes" : 0.9,
+              "no" : 0.05,
+              "unknown" : 0.05
+            }
+          }
+        },
+        "attempts" : 0
+      },
+      "original_request" : {
+        "key" : "58c96ad454724ccf7f21a92d21a4b92db7be420b878d91c1579ca9e0750a369b",
+        "measurement_id" : "a9353e13756e0454f598dc33ba55400e18298377e19e5d9d690bfaed268c8d53",
+        "port" : "inline:/effects/n/expr",
+        "question" : "",
+        "required" : {
+          "arg_a77816e860a53368" : {
+            "type" : "Text",
+            "state" : "known",
+            "value" : "案例"
+          }
+        },
+        "context" : { },
+        "returns" : "Bool",
+        "measurement" : {
+          "schema" : "provider-measurement/1",
+          "provider" : "jev@1",
+          "implementation" : "jev-inline-choice@1",
+          "request" : {
+            "model" : "example-model@1",
+            "questions" : [ {
+              "name" : "n",
+              "type" : "choice",
+              "instructions" : "判断 n",
+              "criteria" : [ [ "yes", "是" ], [ "no", "否" ], [ "unknown", "无法判断" ] ]
+            } ],
+            "state" : {
+              "d" : {
+                "$argument" : "arg_a77816e860a53368"
+              }
+            }
+          }
+        },
+        "decoder" : {
+          "implementation" : "jev-inline-choice@1",
+          "config" : {
+            "mode" : "yes_no_at_least@1",
+            "thresholds" : {
+              "tau_yes" : 0.8,
+              "tau_no" : 0.8
+            }
+          }
+        },
+        "sample" : "default"
+      },
+      "dispatched_receipt" : null,
+      "dispatched" : false,
+      "attempts" : 0,
+      "failure" : null
+    },
+    "333a9c4e062d6c8e655643b61eef95699f940f781b00e4397388c35b3ff1f3b2" : {
+      "request" : {
+        "key" : "333a9c4e062d6c8e655643b61eef95699f940f781b00e4397388c35b3ff1f3b2",
+        "measurement_id" : "d43ab769afa18550484fe560add1b7723e6402faece63e81b0e9b2e76836db96",
+        "port" : "inline:/effects/c/expr",
+        "question" : "",
+        "required" : {
+          "arg_a77816e860a53368" : {
+            "type" : "Text",
+            "state" : "known",
+            "value" : "案例"
+          }
+        },
+        "context" : { },
+        "returns" : "Bool",
+        "measurement" : {
+          "schema" : "provider-measurement/1",
+          "provider" : "jev@1",
+          "implementation" : "jev-inline-choice@1",
+          "request" : {
+            "model" : "example-model@1",
+            "questions" : [ {
+              "name" : "c",
+              "type" : "choice",
+              "instructions" : "判断 c",
+              "criteria" : [ [ "yes", "是" ], [ "no", "否" ], [ "unknown", "无法判断" ] ]
+            } ],
+            "state" : {
+              "d" : {
+                "$argument" : "arg_a77816e860a53368"
+              }
+            }
+          }
+        },
+        "decoder" : {
+          "implementation" : "jev-inline-choice@1",
+          "config" : {
+            "mode" : "yes_no_at_least@1",
+            "thresholds" : {
+              "tau_yes" : 0.8,
+              "tau_no" : 0.8
+            }
+          }
+        },
+        "sample" : "default"
+      },
+      "sites" : [ {
+        "node_id" : "node:/effects/c/expr",
+        "definition" : "effects.c",
+        "frame" : "",
+        "bindings" : { },
+        "positions" : [ ],
+        "sizes" : [ ]
+      } ],
+      "first_round" : 1,
+      "acquisition" : "RECEIPT",
+      "match" : "STRICT",
+      "value" : {
+        "type" : "Bool",
+        "state" : "unknown",
+        "reasons" : [ "choice_threshold:c" ]
+      },
+      "replacements" : { },
+      "original_receipt" : {
+        "schema" : "receipt/2",
+        "identity_scheme" : "1",
+        "key" : "333a9c4e062d6c8e655643b61eef95699f940f781b00e4397388c35b3ff1f3b2",
+        "measurement_id" : "d43ab769afa18550484fe560add1b7723e6402faece63e81b0e9b2e76836db96",
+        "value" : {
+          "type" : "Bool",
+          "state" : "unknown",
+          "reasons" : [ "choice_threshold:c" ]
+        },
+        "raw" : {
+          "c" : {
+            "probabilities" : {
+              "yes" : 0.4,
+              "no" : 0.4,
+              "unknown" : 0.2
+            }
+          }
+        },
+        "attempts" : 0
+      },
+      "original_request" : {
+        "key" : "333a9c4e062d6c8e655643b61eef95699f940f781b00e4397388c35b3ff1f3b2",
+        "measurement_id" : "d43ab769afa18550484fe560add1b7723e6402faece63e81b0e9b2e76836db96",
+        "port" : "inline:/effects/c/expr",
+        "question" : "",
+        "required" : {
+          "arg_a77816e860a53368" : {
+            "type" : "Text",
+            "state" : "known",
+            "value" : "案例"
+          }
+        },
+        "context" : { },
+        "returns" : "Bool",
+        "measurement" : {
+          "schema" : "provider-measurement/1",
+          "provider" : "jev@1",
+          "implementation" : "jev-inline-choice@1",
+          "request" : {
+            "model" : "example-model@1",
+            "questions" : [ {
+              "name" : "c",
+              "type" : "choice",
+              "instructions" : "判断 c",
+              "criteria" : [ [ "yes", "是" ], [ "no", "否" ], [ "unknown", "无法判断" ] ]
+            } ],
+            "state" : {
+              "d" : {
+                "$argument" : "arg_a77816e860a53368"
+              }
+            }
+          }
+        },
+        "decoder" : {
+          "implementation" : "jev-inline-choice@1",
+          "config" : {
+            "mode" : "yes_no_at_least@1",
+            "thresholds" : {
+              "tau_yes" : 0.8,
+              "tau_no" : 0.8
+            }
+          }
+        },
+        "sample" : "default"
+      },
+      "dispatched_receipt" : null,
+      "dispatched" : false,
+      "attempts" : 0,
+      "failure" : null
+    }
+  },
+  "observations" : { },
+  "termination" : {
+    "rounds" : 2,
+    "reasons" : [ ],
+    "records_complete" : true,
+    "events_truncated" : false
+  },
+  "events" : [ ],
+  "metrics" : {
+    "waves" : 0,
+    "logical_submissions" : 0,
+    "physical_attempts" : 0,
+    "cells" : 13,
+    "evaluation_steps" : 36,
+    "elapsed_nanos" : 43279774
+  }
+}

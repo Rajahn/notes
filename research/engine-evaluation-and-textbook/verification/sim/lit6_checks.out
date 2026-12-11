@@ -1,0 +1,62 @@
+======================================================================
+1. Reflector paper (arXiv:2609.32452) Table 2: Acr (%) by strategy x dataset
+  LiveBench-Math  min=  7.5 max= 27.5
+  OlympiadBench   min=  0.0 max=  9.7
+  GPQA            min=  0.0 max= 19.6
+  HotpotQA        min=  0.0 max=  7.3
+  IFBench         min= 11.5 max= 42.3
+  ALL 45 cells    min=0.0 max=42.3 zeros=9 median=11.3
+======================================================================
+2. GEPA SelectCandidate f[Phi] vs dossier gepa_leadership.instance_wins (binary scores)
+  random trials with differing (frontier set, weights): 0/3000
+  corner case S=[[0,0,0],[1,0,0]] gepa {1: 3} dossier {1: 3}
+======================================================================
+3. dossier STEPPING_STONE band vs 2:1 break-even (dossier.py:488-490, 354-363)
+  goal precision=None: default target_margin=0.7667
+  goal precision=4/5: default target_margin=0.8000
+  break-even marginal precision for gain=fn_w*TP-fp_w*FP>0 : >0.6667
+  => STEPPING_STONE band [0.40, 0.80): sub-band [0.40, 0.6667] is net cost-increasing, (0.6667, 0.80) is already net cost-decreasing
+   TP=5 FP=3 precision=0.625 gain(2:1)=-1
+   TP=2 FP=1 precision=0.667 gain(2:1)=0
+   TP=3 FP=1 precision=0.750 gain(2:1)=1
+   TP=4 FP=1 precision=0.800 gain(2:1)=2
+======================================================================
+4. Check-set resolution (numbers from the repository postmortem)
+  P0: recall 18/44=0.4091 95%Wilson[0.277,0.556]  precision 18/22=0.8182 [0.615,0.927]  L2=34
+  V8: recall 22/44=0.5000 95%Wilson[0.358,0.642]  precision 22/27=0.8148 [0.633,0.918]  L2=32
+  V6: recall 26/44=0.5909 95%Wilson[0.444,0.723]  precision 26/31=0.8387 [0.674,0.929]  L2=28
+  exact sign test, 4 discordant all in favour: two-sided p=0.1250
+  exact sign test, 8 discordant all in favour: two-sided p=0.0078
+======================================================================
+5. Occam bound (Blumer et al. 1987) with K bytes of description, consistent learner
+  K=  200B n=224: eps <= 4.96  (vacuous)
+  K=  200B n=450: eps <= 2.47  (vacuous)
+  K= 1000B n=224: eps <= 24.77  (vacuous)
+  K= 1000B n=450: eps <= 12.33  (vacuous)
+  K= 4000B n=224: eps <= 99.03  (vacuous)
+  K= 4000B n=450: eps <= 49.30  (vacuous)
+======================================================================
+6. Non-adaptive union bound for k holdout queries (lower bound on what adaptivity costs)
+  check all 224: k= 1 queries, delta=0.05 -> |err| <= 0.091
+  check all 224: k=12 queries, delta=0.05 -> |err| <= 0.117
+  check positives 44: k= 1 queries, delta=0.05 -> |err| <= 0.205
+  check positives 44: k=12 queries, delta=0.05 -> |err| <= 0.265
+======================================================================
+7. Four-state AND-guard counterexamples (semantics.md operator table)
+  out = $default(A or B, if_unknown:true); guard A := A and G
+  output changes on cases where A is NOT known-true (outside A hit set):
+   A=U B=F G=F : T -> F
+   A=U B=F G=E : T -> E
+   A=U B=U G=E : T -> E
+   A=U B=A G=F : T -> A
+   A=U B=A G=E : T -> E
+   A=A B=F G=F : A -> F
+   A=A B=F G=U : A -> T
+   A=A B=F G=E : A -> E
+   A=A B=U G=E : T -> E
+   A=A B=A G=U : A -> T
+   A=A B=A G=E : A -> E
+   A=E B=F G=F : E -> F
+   A=E B=U G=F : E -> T
+   A=E B=A G=F : E -> A
+  two-valued (known only) case, changes outside A hit set: []

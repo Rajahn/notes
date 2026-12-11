@@ -1,0 +1,23 @@
+P0: blind 18 TP / 4 FP / 26 FN; need +18 TP; FP cap at TP=36 is 9 (+5 new FP allowed)
+    with 5 new FP: need TP>=36 (+18), mean marginal precision of additions >= 18/23 = 0.783
+    with 5 new FP: need TP>=36 (+18), mean marginal precision of additions >= 18/23 = 0.783
+    if addressed mechanisms recover a fraction R=1.00 of the misses they cover, they must cover 69% of the 26 FN
+    if addressed mechanisms recover a fraction R=0.85 of the misses they cover, they must cover 81% of the 26 FN
+    if addressed mechanisms recover a fraction R=0.73 of the misses they cover, they must cover 95% of the 26 FN
+    if addressed mechanisms recover a fraction R=0.60 of the misses they cover, they must cover 115% of the 26 FN
+V8: blind 22 TP / 5 FP / 22 FN; need +14 TP; FP cap at TP=36 is 9 (+4 new FP allowed)
+    with 4 new FP: need TP>=36 (+14), mean marginal precision of additions >= 14/18 = 0.778
+    with 5 new FP: need TP>=40 (+18), mean marginal precision of additions >= 18/23 = 0.783
+    if addressed mechanisms recover a fraction R=1.00 of the misses they cover, they must cover 64% of the 22 FN
+    if addressed mechanisms recover a fraction R=0.85 of the misses they cover, they must cover 75% of the 22 FN
+    if addressed mechanisms recover a fraction R=0.73 of the misses they cover, they must cover 87% of the 22 FN
+    if addressed mechanisms recover a fraction R=0.60 of the misses they cover, they must cover 106% of the 22 FN
+V6: blind 26 TP / 5 FP / 18 FN; need +10 TP; FP cap at TP=36 is 9 (+4 new FP allowed)
+    with 4 new FP: need TP>=36 (+10), mean marginal precision of additions >= 10/14 = 0.714
+    with 5 new FP: need TP>=40 (+14), mean marginal precision of additions >= 14/19 = 0.737
+    if addressed mechanisms recover a fraction R=1.00 of the misses they cover, they must cover 56% of the 18 FN
+    if addressed mechanisms recover a fraction R=0.85 of the misses they cover, they must cover 65% of the 18 FN
+    if addressed mechanisms recover a fraction R=0.73 of the misses they cover, they must cover 76% of the 18 FN
+    if addressed mechanisms recover a fraction R=0.60 of the misses they cover, they must cover 93% of the 18 FN
+pure-image positives on blind: 20%-26% of 44 = 8.8-11.4 cases
+sparse carrier mechanism at 1.5% of all cases: visible 6.8, blind 3.4 positives; with routing recall 0.73 -> blind 2.5 TP

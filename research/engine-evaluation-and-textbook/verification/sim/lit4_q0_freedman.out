@@ -1,0 +1,5 @@
+reps=2000, n=100, p=50 noise predictors
+mean kept after screening (p<0.25): 12.6
+mean # coefficients with p<0.05 in refit: 5.7
+mean R^2 in refit: 0.315
+share of runs with overall F-test p<0.05: 0.950

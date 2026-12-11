@@ -1,0 +1,3 @@
+visible: need +39 TP, may add at most 12 FP -> aggregate marginal precision >= 0.7647 ; cost weight that makes this the break-even: w >= 3.25
+check: need +18 TP, may add at most 5 FP -> aggregate marginal precision >= 0.7826 ; cost weight that makes this the break-even: w >= 3.60
+2:1 break-even = 0.6667, so branches with marginal precision in (0.667, ~0.77) lower L yet move away from 80/80

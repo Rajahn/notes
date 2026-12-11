@@ -1,0 +1,8 @@
+k=2: unrestricted closed-form=27 (enumerated=27) | disentangled=1 | disent.+audit concept1 on single-cause cases=1 | disent.+audit all concepts on single-cause cases=1
+k=3: unrestricted closed-form=823543 | disentangled=1 | disent.+audit concept1 on single-cause cases=1 | disent.+audit all concepts on single-cause cases=1
+
+-- entangled single-extractor model (localSoil analogue) --
+Y-only optimal h: 4 [(0, 0, 1, 0), (0, 0, 1, 1), (0, 1, 1, 0), (0, 1, 1, 1)] (intended h=g1 is (0,0,1,1))
++ label-blind audit on pure-pilling cases: 2 [(0, 0, 1, 0), (0, 0, 1, 1)]
+effective c1 under competing-negative-concept: [(0, 0, 1, 0)] -> semantics pinned to g1 AND NOT g2
+if no pilling branch exists, Y-only forces c1 = g1 v g2 (polysemantic by construction): [(0, 1, 1, 1)]

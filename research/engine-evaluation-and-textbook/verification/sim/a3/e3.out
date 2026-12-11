@@ -1,0 +1,11 @@
+standalone-precision greedy  ['M1', 'M2', 'M3']   TP+15 FP+4 (union precision of additions 0.789)
+incremental greedy           ['M1', 'M3', 'M4', 'M5'] TP+23 FP+4 (union precision of additions 0.852)
+exact enumeration            ['M1', 'M3', 'M4', 'M5'] TP+23 FP+4 (union precision of additions 0.852)
+
+ratio-greedy failure: A=3TP/1FP (75%), B=10TP/4FP (71.4%), budget 4 FP
+  incremental greedy   ['A'] TP+3 FP+1
+  exact                ['B'] TP+10 FP+4
+
+M3+M4: standalone FP sum = 4, union FP = 2
+combine.best_union floor=0.50 -> ['base', 'M1', 'M3', 'M4'] : TP 30 FP 5 precision 0.857 recall 0.682 (positives 44)
+combine.best_union floor=0.70 -> ['base', 'M1', 'M3', 'M4', 'M5'] : TP 33 FP 6 precision 0.846 recall 0.750 (positives 44)

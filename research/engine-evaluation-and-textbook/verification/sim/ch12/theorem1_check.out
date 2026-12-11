@@ -1,0 +1,13 @@
+== 1. absorbed by and, inspected by $if; sibling receipt for k
+sibling live: calls=[k] receipts=1 s: RESOLVED value=BOOL:KNOWN:false reasons=[]
+h' live alone: calls=[] e: UNRESOLVED value=BOOL:UNKNOWN:[missing evidence] reasons=[missing evidence] receipts=0 termination={rounds=2, reasons=[], records_complete=true, events_truncated=false}
+h' frozen on library: e: RESOLVED value=BOOL:KNOWN:false reasons=[] termination={rounds=2, reasons=[], records_complete=true, events_truncated=false}
+== 2. wave budget (maxRounds = 2)
+recording, default limits: calls=[g1, g2, r3] o: RESOLVED value=BOOL:KNOWN:true reasons=[]
+h' live, maxRounds=2: calls=[g1, g2] o: INCOMPLETE value=null reasons=[wave_budget] termination={rounds=3, reasons=[wave_budget], records_complete=true, events_truncated=false}
+h' frozen, maxRounds=2: o: RESOLVED value=BOOL:KNOWN:true reasons=[] termination={rounds=2, reasons=[], records_complete=true, events_truncated=false}
+== 3. decision list, c1=T c2=T G=F (all known)
+before: RESOLVED value=BOOL:KNOWN:false reasons=[] | after: RESOLVED value=BOOL:KNOWN:true reasons=[]
+== 4. or-term ablation
+h live: calls=[bv, g2] e: RESOLVED value=BOOL:KNOWN:true reasons=[]
+ablated frozen on h's receipts: e: INCOMPLETE value=null reasons=[read_missing]

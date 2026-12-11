@@ -1,0 +1,44 @@
+A. coded net score (probability scale). P_T=0.90, P_easy varies, no confounders, P_T(unknown)=0
+   P_easy=0.95: excess v=0.00  net=0.90  (= P_T - 2v = 0.90)
+   P_easy=0.80: excess v=0.00  net=0.90  (= P_T - 2v = 0.90)
+   P_easy=0.70: excess v=0.10  net=0.70  (= P_T - 2v = 0.70)
+   P_easy=0.50: excess v=0.30  net=0.30  (= P_T - 2v = 0.30)
+   documented log-odds form log((P+eps)/(Pno+eps)) is NOT what the code computes; code uses P(yes) directly vs a probability cutoff
+
+B. Two readings x_T (target probe) and x_C (confounder probe), within-class covariance [[sT^2, r sT sC],[r sT sC, sC^2]],
+   class-mean gaps (D_T, D_C). Fisher/LDA weights w = S^-1 D; implied penalty lambda* = -w_C / w_T
+   D_T=1.0 D_C=+0.0 r=0.6: lambda*=+0.600  AUC target alone=0.7602  AUC optimal=0.8116
+   D_T=1.0 D_C=-0.3 r=0.6: lambda*=+0.763  AUC target alone=0.7602  AUC optimal=0.8564
+   D_T=1.0 D_C=+0.0 r=0.0: lambda*=-0.000  AUC target alone=0.7602  AUC optimal=0.7602
+   D_T=1.0 D_C=+0.6 r=0.6: lambda*=-0.000  AUC target alone=0.7602  AUC optimal=0.7602
+   D_T=1.0 D_C=+0.8 r=0.6: lambda*=-0.385  AUC target alone=0.7602  AUC optimal=0.7670
+   closed form (sT=sC=1): lambda* = (r*D_T - D_C)/(D_T - r*D_C); with D_C=0: lambda* = r (suppressor = regression slope of x_T on x_C)
+
+C. Noisy-OR explaining away. Target reading high (event H). P(H|T=1)=a1, P(H|T=0, no confounder)=b0,
+   each active confounder c independently triggers H with prob w_c (leak). q_c = P(C_c active | its own reading).
+   LLR without confounders = log(a1/b0) = 2.890
+   single confounder, w=0.8: exact correction vs linear approx (slope at q=0 = w(1-b0)/b0 = 15.20)
+     q=0.02: exact penalty=0.265  linear(q*15.2)=0.304  log(1+lam q)=0.265
+     q=0.05: exact penalty=0.565  linear(q*15.2)=0.760  log(1+lam q)=0.565
+     q=0.10: exact penalty=0.924  linear(q*15.2)=1.520  log(1+lam q)=0.924
+     q=0.30: exact penalty=1.716  linear(q*15.2)=4.560  log(1+lam q)=1.716
+     q=0.60: exact penalty=2.315  linear(q*15.2)=9.120  log(1+lam q)=2.315
+     q=0.90: exact penalty=2.686  linear(q*15.2)=13.680  log(1+lam q)=2.686
+   two confounders both plausible (q1=q2=0.5, w=0.5): exact vs max-only
+     exact penalty with both=2.231; using only max confounder=1.749; under-penalisation=0.482 nats
+
+D. Monte Carlo: target probe x_T, confounder probe x_C (probabilities via logistic); penalty lambda in {0, .5, 1}
+   confounder mean shift on positives D_C=0.0 (r=0.6): AUC lam=0 0.7591  lam=0.5 0.8043  lam=1 0.7929
+   confounder mean shift on positives D_C=0.3 (r=0.6): AUC lam=0 0.7609  lam=0.5 0.7721  lam=1 0.7181
+   confounder mean shift on positives D_C=0.6 (r=0.6): AUC lam=0 0.7609  lam=0.5 0.7338  lam=1 0.6300
+   confounder mean shift on positives D_C=1.0 (r=0.6): AUC lam=0 0.7574  lam=0.5 0.6706  lam=1 0.4962
+
+E. ConCoRD-style MAP (unary factor = odds p/(1-p) when z=1; relation factor = 1 if satisfied else 1-p_rel).
+   Relation 'C -> not T' (mutual exclusion). Brute-force MAP margin for T vs derived clipped-logit penalty.
+   pT=0.85, pC=0.20, p_rel=0.9: MAP margin=+1.735; logit(pT) - clip(logit pC, 0, -log(1-p_rel)) = +1.735
+   pT=0.85, pC=0.50, p_rel=0.9: MAP margin=+1.735; logit(pT) - clip(logit pC, 0, -log(1-p_rel)) = +1.735
+   pT=0.85, pC=0.70, p_rel=0.9: MAP margin=+0.887; logit(pT) - clip(logit pC, 0, -log(1-p_rel)) = +0.887
+   pT=0.85, pC=0.90, p_rel=0.9: MAP margin=-0.463; logit(pT) - clip(logit pC, 0, -log(1-p_rel)) = -0.463
+   pT=0.85, pC=0.99, p_rel=0.9: MAP margin=-0.568; logit(pT) - clip(logit pC, 0, -log(1-p_rel)) = -0.568
+   two confounders pC=0.8 each: MAP margin=-1.038 (= logit pT - 2*clip = -1.038); penalties ADD, not max
+   PSL/Lukasiewicz exclusion C -> not T: distance to satisfaction = max(0, I(C) + I(T) - 1) (active only when both high)

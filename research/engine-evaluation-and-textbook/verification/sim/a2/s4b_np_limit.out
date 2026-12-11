@@ -1,0 +1,11 @@
+max power at type-I alpha (likelihood-ratio test, randomised), good vs bad of the same dr
+good q=0.80 dr=0.05 vs bad q=0.50 | check only    | a=0.05: 0.297  a=0.10: 0.564  a=0.20: 0.711  a=0.26: 0.799
+good q=0.80 dr=0.05 vs bad q=0.50 | check+visible | a=0.05: 0.808  a=0.10: 0.914  a=0.20: 0.973  a=0.26: 0.984
+good q=0.80 dr=0.05 vs bad q=0.60 | check only    | a=0.05: 0.134  a=0.10: 0.268  a=0.20: 0.537  a=0.26: 0.608
+good q=0.80 dr=0.05 vs bad q=0.60 | check+visible | a=0.05: 0.459  a=0.10: 0.602  a=0.20: 0.789  a=0.26: 0.847
+good q=0.90 dr=0.02 vs bad q=0.50 | check only    | a=0.05: 0.116  a=0.10: 0.232  a=0.20: 0.463  a=0.26: 0.602
+good q=0.90 dr=0.02 vs bad q=0.50 | check+visible | a=0.05: 0.607  a=0.10: 0.786  a=0.20: 0.920  a=0.26: 0.965
+good q=0.75 dr=0.09 vs bad q=0.60 | check only    | a=0.05: 0.209  a=0.10: 0.329  a=0.20: 0.537  a=0.26: 0.624
+good q=0.75 dr=0.09 vs bad q=0.60 | check+visible | a=0.05: 0.474  a=0.10: 0.638  a=0.20: 0.801  a=0.26: 0.863
+good q=1.00 dr=0.05 vs bad q=0.50 | check only    | a=0.05: 0.536  a=0.10: 1.000  a=0.20: 1.000  a=0.26: 1.000
+good q=1.00 dr=0.05 vs bad q=0.50 | check+visible | a=0.05: 1.000  a=0.10: 1.000  a=0.20: 1.000  a=0.26: 1.000

@@ -1,0 +1,5 @@
+parent TP=18 FP=4 precision=0.818 : counterexamples=0 []
+parent TP=22 FP=5 precision=0.815 : counterexamples=0 []
+parent TP=10 FP=5 precision=0.667 : counterexamples=4 [(2, 1, 0), (4, 2, 0), (6, 3, 0)]
+parent TP=10 FP=6 precision=0.625 : counterexamples=8 [(0, 1, 0), (1, 1, -1), (2, 2, 0)]
+parent TP=6 FP=4 precision=0.600 : counterexamples=5 [(0, 1, 0), (1, 1, -1), (2, 2, 0)]

@@ -1,0 +1,36 @@
+== Q1(i)  K as a prefix code, n=450, delta=0.05
+empirical 0-1 error on visible: P0 0.1444, V6 0.1200
+K= 4928 B =  39424 bits =  27326.6 nats | Hoeffding-Occam gap = 5.511 | kl-Occam upper(err) at emp=P0: 1.0000, at emp=V6: 1.0000 | Maurer PAC-Bayes (point posterior) at P0: 1.0000
+K= 4840 B =  38720 bits =  26838.7 nats | Hoeffding-Occam gap = 5.461 | kl-Occam upper(err) at emp=P0: 1.0000, at emp=V6: 1.0000 | Maurer PAC-Bayes (point posterior) at P0: 1.0000
+K=   88 B =    704 bits =    488.0 nats | Hoeffding-Occam gap = 0.739 | kl-Occam upper(err) at emp=P0: 0.8218, at emp=V6: 0.8035 | Maurer PAC-Bayes (point posterior) at P0: 0.8236
+  cost L2=2FP+FN per case lies in [0,2]: the Hoeffding gap for L2/n doubles (range 2).
+  e.g. K=4928B, L2 per case gap = 11.02
+
+== Largest description (bits) for which the Hoeffding-Occam gap <= g at n=450
+  g=0.0577 -> max bits 0.0 (= 0.00 bytes)
+  g=0.0800 -> max bits 4.0 (= 0.50 bytes)
+  g=0.1000 -> max bits 8.7 (= 1.08 bytes)
+  g=0.1500 -> max bits 24.9 (= 3.11 bytes)
+  g=0.2000 -> max bits 47.6 (= 5.95 bytes)
+  g=0.3000 -> max bits 112.5 (= 14.07 bytes)
+  zero-bit floor: sqrt(ln(1/delta)/(2n)) = 0.0577
+
+== Sample size needed for the Hoeffding-Occam gap <= 0.10
+  K=4928 B -> n >= 1366482
+  K=  88 B -> n >= 24549
+  K=   8 B -> n >= 2368
+  K=   1 B -> n >= 427
+
+== Q1(ii) relative description DeltaK vs whole K: bits per example (nats/n)
+  4928 B: 60.726 nats per visible example
+    88 B: 1.084 nats per visible example
+
+== Q1(iii) Gibbs posterior over an epsilon-window: KL(Q||P) = -ln sum_{h in W} P(h) <= min_h K_h ln2
+  w= 1 equal-K programs: KL reduction ln(w) = 0.00 nats = 0.00 bits (vs 8*4840=38720 bits)
+  w= 2 equal-K programs: KL reduction ln(w) = 0.69 nats = 1.00 bits (vs 8*4840=38720 bits)
+  w= 5 equal-K programs: KL reduction ln(w) = 1.61 nats = 2.32 bits (vs 8*4840=38720 bits)
+  w=20 equal-K programs: KL reduction ln(w) = 3.00 nats = 4.32 bits (vs 8*4840=38720 bits)
+
+== Two-part MDL exchange rate: bits of an error code log2 C(n,k) per extra error at n=450
+  k=54 errors: one more error costs 2.85 bits; 1 byte of K = 2.8 errors; 88 B = 247 errors
+  k=65 errors: one more error costs 2.54 bits; 1 byte of K = 3.1 errors; 88 B = 277 errors

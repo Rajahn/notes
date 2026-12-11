@@ -1,0 +1,1417 @@
+[
+ {
+  "file": "00-1-probability.md",
+  "bytes": 45332,
+  "lines": 741,
+  "words": 8418,
+  "blocks": {
+   "定义": 9,
+   "定理": 5,
+   "命题": 5,
+   "引理": 0,
+   "推论": 0
+  },
+  "n_blocks": 19,
+  "proofs": 9,
+  "blocks_per_kword": 2.26,
+  "display_formulas": 29,
+  "disp_per_kword": 3.44,
+  "first_formal_line": 51,
+  "first_formal_pct": 9.4,
+  "body_start_line": 45,
+  "first_display_line": 94,
+  "motivation_words_to_first_display": 702,
+  "motivation_words_to_first_formal": 122,
+  "first_inline_body_line": 49,
+  "motivation_words_to_first_inline": 71,
+  "exercises": 7,
+  "answers": 7,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 2,
+   "B_玩具例计算": 1,
+   "C_纯数学": 4
+  },
+  "exercise_detail": [
+   {
+    "line": 631,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.1.1** ★ 在一批有争议、腐烂比例为 50% 的案例上使用 0.1.2 节的模型（敏感度 0.9、特异度 0.95）。模型说\"腐烂\"时，真腐烂"
+   },
+   {
+    "line": 633,
+    "class": "C_纯数学",
+    "text": "**练习 0.1.2** ★ 设 $X,Y$ 是两次独立的均匀抛币（取 0 或 1），$Z=\\mathbf{1}[X\\ne Y]$。证明 $X,Y,Z$ 两两独"
+   },
+   {
+    "line": 635,
+    "class": "C_纯数学",
+    "text": "**练习 0.1.3** ★★ 设 $(N_1,\\dots,N_K)\\sim\\mathrm{Mult}(n,\\pi)$。把 $N_j$ 写成 $n$ 次抽取的指"
+   },
+   {
+    "line": 637,
+    "class": "C_纯数学",
+    "text": "**练习 0.1.4** ★★ 设 $p\\sim\\mathrm{Beta}(1,1)$，给定 $p$ 时 $K\\sim\\mathrm{Bin}(n,p)$。用全"
+   },
+   {
+    "line": 639,
+    "class": "A_系统决策",
+    "text": "**练习 0.1.5** ★★ 一个团队事先认为某提示词的错误率大约是 20%，把先验取为 $\\mathrm{Beta}(2,8)$。在 400 个测试案例上错"
+   },
+   {
+    "line": 641,
+    "class": "C_纯数学",
+    "text": "**练习 0.1.6** ★★ 用琴生不等式证明算术–几何平均不等式：对正数 $x_1,\\dots,x_m$，$\\sqrt[m]{x_1\\cdots x_m}\\"
+   },
+   {
+    "line": 643,
+    "class": "A_系统决策",
+    "text": "**练习 0.1.7** ★★★ 0.1.3 节假设两次读数在给定真实状态时条件独立。设计一个实验，检验同一个语言模型对同一段描述的两次读数是否满足这个假设。如"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 4,
+   "提示词": 1,
+   "系统": 4,
+   "团队": 1
+  },
+  "L2_total": 10,
+  "L3_toy_terms": {
+   "售后": 3,
+   "腐烂": 39,
+   "卖家责任": 5,
+   "碰撞": 3
+  },
+  "L3_total": 50,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 1.19
+ },
+ {
+  "file": "00-2-concentration.md",
+  "bytes": 41058,
+  "lines": 638,
+  "words": 7196,
+  "blocks": {
+   "定义": 4,
+   "定理": 5,
+   "命题": 4,
+   "引理": 1,
+   "推论": 0
+  },
+  "n_blocks": 14,
+  "proofs": 10,
+  "blocks_per_kword": 1.95,
+  "display_formulas": 25,
+  "disp_per_kword": 3.47,
+  "first_formal_line": 47,
+  "first_formal_pct": 11.4,
+  "body_start_line": 39,
+  "first_display_line": 69,
+  "motivation_words_to_first_display": 424,
+  "motivation_words_to_first_formal": 183,
+  "first_inline_body_line": 41,
+  "motivation_words_to_first_inline": 10,
+  "exercises": 7,
+  "answers": 7,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 1,
+   "B_玩具例计算": 4,
+   "C_纯数学": 2
+  },
+  "exercise_detail": [
+   {
+    "line": 515,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.2.1** ★ 一条规则的真实错误率为 2%，测试集 $n=500$。分别用霍夫丁不等式和乘法切尔诺夫界（$e^{-\\mu t^2/3}$ 形式）"
+   },
+   {
+    "line": 517,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.2.2** ★ 下列函数的有界差分常数 $c_i$ 是多少？McDiarmid 不等式对它们有用吗？（a）$n$ 个 $[0,C]$ 中的数的平均"
+   },
+   {
+    "line": 519,
+    "class": "C_纯数学",
+    "text": "**练习 0.2.3** ★★ 证明乘法切尔诺夫界的下尾：$0<t<1$ 时，$\\Pr(X\\le(1-t)\\mu)\\le e^{-\\mu t^2/2}$。（提示"
+   },
+   {
+    "line": 521,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.2.4** ★★ 第 1 章命题 1.9 的碰撞下界 $L_\\phi(S)=\\frac1n\\sum_j\\min_\\ell\\sum_{i\\in G_"
+   },
+   {
+    "line": 523,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.2.5** ★★ 一条规则的真实错误率约为 2%。要以 95% 的把握保证测得的错误率与真实值相差不超过 0.01（单侧），霍夫丁不等式和伯恩斯坦"
+   },
+   {
+    "line": 525,
+    "class": "C_纯数学",
+    "text": "**练习 0.2.6** ★★ 在 McDiarmid 不等式的证明中，说明 $\\lvert D_k\\rvert\\le c_k$ 也成立。如果只用这个事实，配合"
+   },
+   {
+    "line": 527,
+    "class": "A_系统决策",
+    "text": "**练习 0.2.7** ★★★ 一个团队在同一个测试集（$n=2000$）上比较 30 个提示词，最好的那个错了 18 个。他们想报告一个可信的错误率上界。比"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 1,
+   "提示词": 2,
+   "系统": 3,
+   "团队": 1
+  },
+  "L2_total": 7,
+  "L3_toy_terms": {
+   "售后": 1,
+   "碰撞": 3
+  },
+  "L3_total": 4,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 0.97
+ },
+ {
+  "file": "00-3-inference.md",
+  "bytes": 29983,
+  "lines": 502,
+  "words": 5848,
+  "blocks": {
+   "定义": 5,
+   "定理": 0,
+   "命题": 6,
+   "引理": 1,
+   "推论": 0
+  },
+  "n_blocks": 12,
+  "proofs": 7,
+  "blocks_per_kword": 2.05,
+  "display_formulas": 10,
+  "disp_per_kword": 1.71,
+  "first_formal_line": 42,
+  "first_formal_pct": 8.8,
+  "body_start_line": 36,
+  "first_display_line": 44,
+  "motivation_words_to_first_display": 88,
+  "motivation_words_to_first_formal": 60,
+  "first_inline_body_line": 40,
+  "motivation_words_to_first_inline": 10,
+  "exercises": 5,
+  "answers": 5,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 1,
+   "B_玩具例计算": 3,
+   "C_纯数学": 1
+  },
+  "exercise_detail": [
+   {
+    "line": 422,
+    "class": "C_纯数学",
+    "text": "**练习 0.3.1** ★ 有人说：\"Clopper–Pearson 区间是 $[0.031,0.076]$，所以错误率有 95% 的概率在这个范围内。\"指出"
+   },
+   {
+    "line": 424,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.3.2** ★ 新规则只改变了 3 个测试案例的结论。符号检验的双侧 p 值最小可能是多少？这说明了什么？"
+   },
+   {
+    "line": 426,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.3.3** ★★ 仿照命题 0.3.4，推导 $k=0$ 时单侧 99% 上界的近似公式。要让上界不超过 1%，大约需要多少个全对的案例？"
+   },
+   {
+    "line": 428,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.3.4** ★★ 新旧规则在 100 个案例上比较：改进 15 个，变差 5 个，平局 80 个。计算精确双侧 p 值，以及 McNemar 卡方"
+   },
+   {
+    "line": 430,
+    "class": "A_系统决策",
+    "text": "**练习 0.3.5** ★★★ 团队每周尝试十几种提示词改动，每种都在同一个 200 案例的测试集上与当前版本做 McNemar 检验，p 值小于 0.05 "
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 1,
+   "提示词": 1,
+   "上线": 2,
+   "系统": 1,
+   "团队": 1
+  },
+  "L2_total": 6,
+  "L3_toy_terms": {
+   "售后": 1,
+   "碰撞": 2
+  },
+  "L3_total": 3,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 1.03
+ },
+ {
+  "file": "00-4-information.md",
+  "bytes": 29977,
+  "lines": 550,
+  "words": 5086,
+  "blocks": {
+   "定义": 7,
+   "定理": 4,
+   "命题": 5,
+   "引理": 4,
+   "推论": 0
+  },
+  "n_blocks": 20,
+  "proofs": 11,
+  "blocks_per_kword": 3.93,
+  "display_formulas": 17,
+  "disp_per_kword": 3.34,
+  "first_formal_line": 41,
+  "first_formal_pct": 10.5,
+  "body_start_line": 35,
+  "first_display_line": 43,
+  "motivation_words_to_first_display": 119,
+  "motivation_words_to_first_formal": 92,
+  "first_inline_body_line": 39,
+  "motivation_words_to_first_inline": 8,
+  "exercises": 6,
+  "answers": 6,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 1,
+   "B_玩具例计算": 2,
+   "C_纯数学": 3
+  },
+  "exercise_detail": [
+   {
+    "line": 467,
+    "class": "C_纯数学",
+    "text": "**练习 0.4.1** ★ 计算分布 $(\\frac12,\\frac14,\\frac14)$ 的熵，并给出平均码长恰好等于熵的前缀码。"
+   },
+   {
+    "line": 469,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.4.2** ★ 为什么用最大似然得到的概率模型预测新案例，可能付出无穷大的对数损失？平滑怎样避免它？"
+   },
+   {
+    "line": 471,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.4.3** ★★ 证明 $I(X;Y)\\le\\min\\{H(X),H(Y)\\}$，并说明在 8 个案例上为什么 $I(a;Y)=H(a)$。"
+   },
+   {
+    "line": 473,
+    "class": "C_纯数学",
+    "text": "**练习 0.4.4** ★★ 对 $n=40$、$k=2$ 验证命题 0.4.10 的上下界，并与斯特林近似比较。"
+   },
+   {
+    "line": 475,
+    "class": "C_纯数学",
+    "text": "**练习 0.4.5** ★★ 训练错误率为 0 时，证明 $\\mathrm{kl}(0\\Vert p)\\le B$ 推出 $p\\le1-e^{-B}\\le B"
+   },
+   {
+    "line": 477,
+    "class": "A_系统决策",
+    "text": "**练习 0.4.6** ★★★ 系统让语言模型提出候选事实，再按信息增益决定是否采用。请设计一个不偏爱\"只切出少数案例\"的采用准则，说明它怎样利用留出数据、置"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 2,
+   "选择集": 1,
+   "系统": 2
+  },
+  "L2_total": 5,
+  "L3_toy_terms": {
+   "碰撞": 2
+  },
+  "L3_total": 2,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 0.98
+ },
+ {
+  "file": "00-5-optimization.md",
+  "bytes": 44094,
+  "lines": 638,
+  "words": 9585,
+  "blocks": {
+   "定义": 8,
+   "定理": 1,
+   "命题": 5,
+   "引理": 0,
+   "推论": 0
+  },
+  "n_blocks": 14,
+  "proofs": 6,
+  "blocks_per_kword": 1.46,
+  "display_formulas": 9,
+  "disp_per_kword": 0.94,
+  "first_formal_line": 75,
+  "first_formal_pct": 11.9,
+  "body_start_line": 59,
+  "first_display_line": 77,
+  "motivation_words_to_first_display": 213,
+  "motivation_words_to_first_formal": 199,
+  "first_inline_body_line": 63,
+  "motivation_words_to_first_inline": 16,
+  "exercises": 7,
+  "answers": 7,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 1,
+   "B_玩具例计算": 6,
+   "C_纯数学": 0
+  },
+  "exercise_detail": [
+   {
+    "line": 536,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.5.1** ★ 对\"在 8 个案例上选一个常量规则、使代价之和最小\"这个问题，写出变量、目标、可行集、最优值和最优解（用第 1 章的代价矩阵）。"
+   },
+   {
+    "line": 538,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.5.2** ★ 判断下列集合或函数是否为凸的：(1) $\\{(\\theta_1,\\theta_2)\\in[0,1]^2:\\theta_1+\\the"
+   },
+   {
+    "line": 540,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.5.3** ★★ 对 0.5.3 节的 $f$，步长分别取 $\\eta=0.5$、$1$、$1.25$，从 $w_0=0$ 出发会发生什么？写出\""
+   },
+   {
+    "line": 542,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.5.4** ★★ 四对案例 A、B、C、D 需要拆开，候选问题 $q_1$ 拆 A、B，$q_2$ 拆 B、C，$q_3$ 拆 C、D，$q_4$"
+   },
+   {
+    "line": 544,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.5.5** ★★ 把 0.5.6 节的观察成本改为 $\\lambda=0.5$，其余不变，按同样的顺序做分支定界。最优解是什么？哪些结点被剪掉？"
+   },
+   {
+    "line": 546,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.5.6** ★★ 在 0.5.7 节的决策树问题中，让 $\\lambda$ 从 0 增大。最优树的叶子数在哪些 $\\lambda$ 处改变？有没有"
+   },
+   {
+    "line": 548,
+    "class": "A_系统决策",
+    "text": "**练习 0.5.7** ★★★ 一个系统用黑盒搜索优化提示词：每轮生成 20 个候选，在同一批 200 个案例上评分，保留最好的 5 个继续变异，共 30 轮"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 3,
+   "提示词": 5,
+   "调用": 3,
+   "选择集": 1,
+   "预算": 10,
+   "系统": 3,
+   "LLM": 1
+  },
+  "L2_total": 26,
+  "L3_toy_terms": {
+   "腐烂": 2,
+   "碰撞": 16
+  },
+  "L3_total": 18,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 2.71
+ },
+ {
+  "file": "00-6-complexity.md",
+  "bytes": 40677,
+  "lines": 530,
+  "words": 9269,
+  "blocks": {
+   "定义": 8,
+   "定理": 4,
+   "命题": 3,
+   "引理": 1,
+   "推论": 0
+  },
+  "n_blocks": 16,
+  "proofs": 5,
+  "blocks_per_kword": 1.73,
+  "display_formulas": 3,
+  "disp_per_kword": 0.32,
+  "first_formal_line": 67,
+  "first_formal_pct": 11.7,
+  "body_start_line": 51,
+  "first_display_line": 205,
+  "motivation_words_to_first_display": 2469,
+  "motivation_words_to_first_formal": 219,
+  "first_inline_body_line": 55,
+  "motivation_words_to_first_inline": 9,
+  "exercises": 7,
+  "answers": 7,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 1,
+   "B_玩具例计算": 1,
+   "C_纯数学": 5
+  },
+  "exercise_detail": [
+   {
+    "line": 424,
+    "class": "C_纯数学",
+    "text": "**练习 0.6.1** ★ 判断对错：(1) $n^3=O(2^n)$；(2) $2^n=O(n^3)$；(3) $2^{n+1}=O(2^n)$；(4) $"
+   },
+   {
+    "line": 426,
+    "class": "C_纯数学",
+    "text": "**练习 0.6.2** ★ 机器快了 1000 倍。在同样的时间里，$n^3$ 算法和 $2^n$ 算法能处理的最大规模各变成多少？"
+   },
+   {
+    "line": 428,
+    "class": "C_纯数学",
+    "text": "**练习 0.6.3** ★ 说明\"最少事实\"判定问题属于 NP：证书是什么？核实要多少步？如果答案是\"否\"，你能想到一个短证据吗？"
+   },
+   {
+    "line": 430,
+    "class": "C_纯数学",
+    "text": "**练习 0.6.4** ★★ 构造一族集合覆盖实例：全集分成两行，每行依次分成大小为 $1,2,4,\\dots,2^{k-1}$ 的块；子集是两整行 $R_1"
+   },
+   {
+    "line": 432,
+    "class": "C_纯数学",
+    "text": "**练习 0.6.5** ★★ 把子句 $(\\ell_1\\vee\\ell_2\\vee\\ell_3\\vee\\ell_4\\vee\\ell_5)$ 改写成若干个恰有 "
+   },
+   {
+    "line": 434,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.6.6** ★★ 在第 1 章的 8 个案例上（谓词 $a,b,p$，0-1 代价），按 0.6.7 节\"不限大小\"的方法建一棵树。它有几个叶子？"
+   },
+   {
+    "line": 436,
+    "class": "A_系统决策",
+    "text": "**练习 0.6.7** ★★★ 一个团队说：\"最优规则搜索是 NP 难的，所以我们直接用贪心，也不需要报告什么间隙。\"从 0.6.9 节和 0.6.12 节的"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 1,
+   "调用": 2,
+   "预算": 15,
+   "系统": 6,
+   "团队": 1
+  },
+  "L2_total": 25,
+  "L3_toy_terms": {
+   "碰撞": 22
+  },
+  "L3_total": 22,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 2.7
+ },
+ {
+  "file": "00-7-logic.md",
+  "bytes": 47258,
+  "lines": 625,
+  "words": 10735,
+  "blocks": {
+   "定义": 10,
+   "定理": 1,
+   "命题": 7,
+   "引理": 0,
+   "推论": 0
+  },
+  "n_blocks": 18,
+  "proofs": 7,
+  "blocks_per_kword": 1.68,
+  "display_formulas": 6,
+  "disp_per_kword": 0.56,
+  "first_formal_line": 51,
+  "first_formal_pct": 7.7,
+  "body_start_line": 43,
+  "first_display_line": 122,
+  "motivation_words_to_first_display": 940,
+  "motivation_words_to_first_formal": 93,
+  "first_inline_body_line": 47,
+  "motivation_words_to_first_inline": 15,
+  "exercises": 7,
+  "answers": 7,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 1,
+   "B_玩具例计算": 2,
+   "C_纯数学": 4
+  },
+  "exercise_detail": [
+   {
+    "line": 510,
+    "class": "A_系统决策",
+    "text": "**练习 0.7.1** ★ 一份审计报告说：\"规则'若超出时限则判 O'在全部 500 个案例上都成立。\"已知其中只有 3 个案例超出时限。这句话提供了多少信"
+   },
+   {
+    "line": 512,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.7.2** ★ 用强 Kleene 逻辑对规则甲求值：$(a,b)$ 分别为 $(\\mathrm U,1)$、$(\\mathrm U,0)$、$("
+   },
+   {
+    "line": 514,
+    "class": "C_纯数学",
+    "text": "**练习 0.7.3** ★ 一张表有一列 `rotten`，取值 TRUE、FALSE 或 NULL。比较 `WHERE rotten = TRUE` 和 `"
+   },
+   {
+    "line": 516,
+    "class": "C_纯数学",
+    "text": "**练习 0.7.4** ★★ 对 0.7.3 节\"在 $b=0$ 分支下再问 $p$\"的那棵树，写出\"判 B\"的析取范式和合取范式，并把整棵树写成决策列表。"
+   },
+   {
+    "line": 518,
+    "class": "C_纯数学",
+    "text": "**练习 0.7.5** ★★ 证明：在强 Kleene 逻辑里没有重言式，即任何由变元和 $\\neg,\\wedge,\\vee$ 构成的公式，都存在一个赋值使它"
+   },
+   {
+    "line": 520,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.7.6** ★★ 用归结证明 0.7.4 节的五个子句不可满足。"
+   },
+   {
+    "line": 522,
+    "class": "C_纯数学",
+    "text": "**练习 0.7.7** ★★★ 在四状态模型中，短路会让\"出错\"的输入不影响结果。请讨论：什么情况下应该允许这样做？什么情况下应该让出错强制传播到结论？给出一"
+   }
+  ],
+  "L1_engine_terms": {
+   "引擎": 1
+  },
+  "L1_total": 1,
+  "L2_llm_system_terms": {
+   "语言模型": 4,
+   "提示词": 1,
+   "调用": 3,
+   "审计": 1,
+   "系统": 11
+  },
+  "L2_total": 20,
+  "L3_toy_terms": {
+   "腐烂": 28,
+   "卖家责任": 9
+  },
+  "L3_total": 37,
+  "L1_per_kword": 0.09,
+  "L2_per_kword": 1.86
+ },
+ {
+  "file": "00-8-discrete.md",
+  "bytes": 45857,
+  "lines": 636,
+  "words": 9465,
+  "blocks": {
+   "定义": 9,
+   "定理": 2,
+   "命题": 13,
+   "引理": 0,
+   "推论": 0
+  },
+  "n_blocks": 24,
+  "proofs": 14,
+  "blocks_per_kword": 2.54,
+  "display_formulas": 9,
+  "disp_per_kword": 0.95,
+  "first_formal_line": 49,
+  "first_formal_pct": 7.9,
+  "body_start_line": 43,
+  "first_display_line": 227,
+  "motivation_words_to_first_display": 2713,
+  "motivation_words_to_first_formal": 46,
+  "first_inline_body_line": 47,
+  "motivation_words_to_first_inline": 15,
+  "exercises": 7,
+  "answers": 7,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 2,
+   "B_玩具例计算": 3,
+   "C_纯数学": 2
+  },
+  "exercise_detail": [
+   {
+    "line": 532,
+    "class": "C_纯数学",
+    "text": "**练习 0.8.1** ★ 从 $\\{0,1\\}^2$ 到 $\\{\\mathrm S,\\mathrm B,\\mathrm O\\}$ 的函数有多少个？其中有几个"
+   },
+   {
+    "line": 534,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.8.2** ★ 在有未知值的数据上，关系\"两个案例的 $b$ 都已知且相同\"是等价关系吗？逐条检查自反、对称、传递。"
+   },
+   {
+    "line": 536,
+    "class": "C_纯数学",
+    "text": "**练习 0.8.3** ★ 写出 4 个叶子的全部 5 种满二叉树的先序形状编码，并用命题 0.8.9 的计数器检查其中一个。"
+   },
+   {
+    "line": 538,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.8.4** ★★ 设有一个候选谓词 $q$，只对案例 3 和案例 6 为真。用 0.8.5 节的位集计算 $q$ 分开了 $(a,b)$ 分组中 "
+   },
+   {
+    "line": 540,
+    "class": "B_玩具例计算",
+    "text": "**练习 0.8.5** ★★ 在 0.8.6 节的例子里，如果案例 6 的 $p$ 也读不出来，并查集最后得到哪些块？"
+   },
+   {
+    "line": 542,
+    "class": "A_系统决策",
+    "text": "**练习 0.8.6** ★★ 一个系统对 $2^{20}$（约 105 万）段描述计算 40 位指纹。用命题 0.8.15 估计期望的碰撞对数。要让期望碰撞对"
+   },
+   {
+    "line": 544,
+    "class": "A_系统决策",
+    "text": "**练习 0.8.7** ★★★ 训练集和测试集里可能有内容几乎相同的案例（同一买家换个说法重复投诉）。设计一个流程，在不逐对比较全部文本的前提下，尽量保证测试"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 1,
+   "系统": 4
+  },
+  "L2_total": 5,
+  "L3_toy_terms": {
+   "腐烂": 1,
+   "碰撞": 50
+  },
+  "L3_total": 51,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 0.53
+ },
+ {
+  "file": "01-learning-problem.md",
+  "bytes": 93294,
+  "lines": 1512,
+  "words": 21344,
+  "blocks": {
+   "定义": 15,
+   "定理": 3,
+   "命题": 6,
+   "引理": 0,
+   "推论": 1
+  },
+  "n_blocks": 25,
+  "proofs": 10,
+  "blocks_per_kword": 1.17,
+  "display_formulas": 46,
+  "disp_per_kword": 2.16,
+  "first_formal_line": 235,
+  "first_formal_pct": 14.2,
+  "body_start_line": 60,
+  "first_display_line": 70,
+  "motivation_words_to_first_display": 160,
+  "motivation_words_to_first_formal": 1997,
+  "first_inline_body_line": 74,
+  "motivation_words_to_first_inline": 160,
+  "exercises": 10,
+  "answers": 10,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 2,
+   "B_玩具例计算": 5,
+   "C_纯数学": 3
+  },
+  "exercise_detail": [
+   {
+    "line": 1315,
+    "class": "A_系统决策",
+    "text": "**练习 1.1** ★ 一个团队把每个售后案例的描述用语言模型改写了 5 个版本以扩充数据，然后随机划分训练集和测试集。测试准确率比上线后的实际准确率高很多。"
+   },
+   {
+    "line": 1317,
+    "class": "B_玩具例计算",
+    "text": "**练习 1.2** ★ 在 1.1 节的例子中，用 0-1 代价，列出所有只依赖于 $(a,b)$、训练错误数为 2 的规则。它们有多少条？在新案例上表现一定"
+   },
+   {
+    "line": 1319,
+    "class": "B_玩具例计算",
+    "text": "**练习 1.3** ★ 判断对错并说明理由：增加一个新的谓词，训练集上的碰撞下界 $L_\\phi(S)$ 不会变大。"
+   },
+   {
+    "line": 1323,
+    "class": "C_纯数学",
+    "text": "**练习 1.4** ★★ 证明：取值于 $[0,C]$ 的随机变量 $Z$ 满足 $\\operatorname{Var}[Z]\\le C^2/4$。（提示：对"
+   },
+   {
+    "line": 1325,
+    "class": "B_玩具例计算",
+    "text": "**练习 1.5** ★★ 在 1.1 节的例子和 1.5.2 节的代价矩阵中，把 $c(\\mathrm S,\\mathrm B)$ 改为 $\\gamma$（读"
+   },
+   {
+    "line": 1327,
+    "class": "C_纯数学",
+    "text": "**练习 1.6** ★★ 证明命题 1.6 的逆命题不成立：给出一个例子，两个代价矩阵对所有 $\\eta$ 都给出相同的最优分类器，但它们不能通过\"整体乘正数"
+   },
+   {
+    "line": 1329,
+    "class": "C_纯数学",
+    "text": "**练习 1.7** ★★ 在 0-1 代价下，给出一个分布和假设空间，使命题 1.2 中两个不等式都严格成立。"
+   },
+   {
+    "line": 1331,
+    "class": "B_玩具例计算",
+    "text": "**练习 1.8** ★★ 把命题 1.9 推广到\"带弃权\"的情形：允许规则对每组输出 $\\bot$，代价为 $d$。写出新的下界并证明。"
+   },
+   {
+    "line": 1335,
+    "class": "B_玩具例计算",
+    "text": "**练习 1.9** ★★★ 历史结论来自 20 位审核员，他们对\"轻微变质\"的判断标准不同，但案例中没有记录审核员是谁。这时贝叶斯最优分类器学到的是什么？如果"
+   },
+   {
+    "line": 1337,
+    "class": "A_系统决策",
+    "text": "**练习 1.10** ★★★ 1.10.6 节警告说，可以为每个案例设计一个专门的问题，把碰撞下界降到 0。设想一个自动系统：它让语言模型看判错的案例，提出新"
+   }
+  ],
+  "L1_engine_terms": {
+   "候选程序": 2
+  },
+  "L1_total": 2,
+  "L2_llm_system_terms": {
+   "语言模型": 7,
+   "提示词": 1,
+   "调用": 1,
+   "预算": 1,
+   "审计": 1,
+   "上线": 1,
+   "系统": 20,
+   "LLM": 2,
+   "团队": 1
+  },
+  "L2_total": 35,
+  "L3_toy_terms": {
+   "售后": 7,
+   "腐烂": 12,
+   "卖家责任": 17,
+   "买家责任": 4,
+   "碰撞": 28
+  },
+  "L3_total": 68,
+  "L1_per_kword": 0.09,
+  "L2_per_kword": 1.64
+ },
+ {
+  "file": "02-pac-learning.md",
+  "bytes": 92912,
+  "lines": 1340,
+  "words": 18462,
+  "blocks": {
+   "定义": 8,
+   "定理": 11,
+   "命题": 4,
+   "引理": 6,
+   "推论": 0
+  },
+  "n_blocks": 29,
+  "proofs": 14,
+  "blocks_per_kword": 1.57,
+  "display_formulas": 68,
+  "disp_per_kword": 3.68,
+  "first_formal_line": 114,
+  "first_formal_pct": 11.6,
+  "body_start_line": 73,
+  "first_display_line": 116,
+  "motivation_words_to_first_display": 669,
+  "motivation_words_to_first_formal": 658,
+  "first_inline_body_line": 77,
+  "motivation_words_to_first_inline": 19,
+  "exercises": 11,
+  "answers": 11,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 3,
+   "B_玩具例计算": 2,
+   "C_纯数学": 6
+  },
+  "exercise_detail": [
+   {
+    "line": 1167,
+    "class": "A_系统决策",
+    "text": "**练习 2.1** ★ 一个团队在 1000 个测试案例上比较了 50 个候选提示词，选出测试错误率最低的那个，测试错误率为 8%。他们报告\"以 95% 的把"
+   },
+   {
+    "line": 1169,
+    "class": "C_纯数学",
+    "text": "**练习 2.2** ★ 判断对错并说明理由：VC 维为 3 的假设空间，能打散任意 3 个点。"
+   },
+   {
+    "line": 1171,
+    "class": "C_纯数学",
+    "text": "**练习 2.3** ★ 为什么可实现情形的样本复杂度与 $1/\\varepsilon$ 成正比，而不可知情形与 $1/\\varepsilon^2$ 成正比？用"
+   },
+   {
+    "line": 1175,
+    "class": "C_纯数学",
+    "text": "**练习 2.4** ★★ 用切比雪夫不等式证明\"弱大数定律\"：独立同分布、方差有限的随机量，其平均值偏离期望 $\\varepsilon$ 以上的概率，随 $n"
+   },
+   {
+    "line": 1177,
+    "class": "C_纯数学",
+    "text": "**练习 2.5** ★★ 证明：取值于 $\\{0,1\\}$ 的随机量（例如一次判对或判错），如果它为 1 的概率是 $p$，那么它的方差是 $p(1-p)$，"
+   },
+   {
+    "line": 1179,
+    "class": "C_纯数学",
+    "text": "**练习 2.6** ★★ 求下列假设空间的 VC 维，并证明：（a）双向阈值 $\\{\\mathbf{1}[x\\le\\theta]\\}\\cup\\{\\mathbf"
+   },
+   {
+    "line": 1181,
+    "class": "B_玩具例计算",
+    "text": "**练习 2.7** ★★ 在 2.6.4 节的编码下，计算一棵深度为 $D$ 的满二叉树（所有叶子都在第 $D$ 层）的描述长度，用 $m$、$K$、$D$ "
+   },
+   {
+    "line": 1183,
+    "class": "B_玩具例计算",
+    "text": "**练习 2.8** ★★ 设 $\\mathcal{H}$ 只有两条规则：常量 0 和常量 1。求它的经验 Rademacher 复杂度 $\\hat{\\math"
+   },
+   {
+    "line": 1185,
+    "class": "C_纯数学",
+    "text": "**练习 2.9** ★★ 把定理 2.17 的证明中的 $Q$ 的大小从 $2n$ 改为 $kn$（$k\\ge2$）。下界变成多少？$k\\to\\infty$ "
+   },
+   {
+    "line": 1189,
+    "class": "A_系统决策",
+    "text": "**练习 2.10** ★★★ 一个系统每轮让语言模型看 10 个判错的案例，提出 1 个新问题，然后在全部 300 个训练案例上测量并重学规则，共进行 20 "
+   },
+   {
+    "line": 1191,
+    "class": "A_系统决策",
+    "text": "**练习 2.11** ★★★ 2.6.5 节说 Occam 界偏爱的是\"事先承诺了短编码的规则\"，而不是某种客观的简单。设想你要为\"语言模型提出的事实问题\"设"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 5,
+   "提示词": 1,
+   "系统": 4,
+   "团队": 2
+  },
+  "L2_total": 12,
+  "L3_toy_terms": {
+   "售后": 1,
+   "腐烂": 1,
+   "碰撞": 3
+  },
+  "L3_total": 5,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 0.65
+ },
+ {
+  "file": "03-complexity-control.md",
+  "bytes": 64885,
+  "lines": 997,
+  "words": 13954,
+  "blocks": {
+   "定义": 6,
+   "定理": 4,
+   "命题": 1,
+   "引理": 1,
+   "推论": 0
+  },
+  "n_blocks": 12,
+  "proofs": 6,
+  "blocks_per_kword": 0.86,
+  "display_formulas": 30,
+  "disp_per_kword": 2.15,
+  "first_formal_line": 106,
+  "first_formal_pct": 11.6,
+  "body_start_line": 74,
+  "first_display_line": 15,
+  "motivation_words_to_first_display": 0,
+  "motivation_words_to_first_formal": 408,
+  "first_inline_body_line": 78,
+  "motivation_words_to_first_inline": 15,
+  "exercises": 11,
+  "answers": 11,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 3,
+   "B_玩具例计算": 5,
+   "C_纯数学": 3
+  },
+  "exercise_detail": [
+   {
+    "line": 824,
+    "class": "B_玩具例计算",
+    "text": "**练习 3.1** ★ 在 3.2.3 节的例子中，如果样本数从 500 增加到 5000，而各深度的训练错误率不变，结构风险最小化会选更深还是更浅的树？不用"
+   },
+   {
+    "line": 826,
+    "class": "A_系统决策",
+    "text": "**练习 3.2** ★ 一个团队说：\"我们用 $\\lambda=1$ 的叶子数罚分训练决策树，因为这样每个叶子至少纠正一个错误，所以不会过拟合。\"这个说法哪里"
+   },
+   {
+    "line": 828,
+    "class": "C_纯数学",
+    "text": "**练习 3.3** ★ 判断对错并说明理由：最大后验估计在任何先验下都等价于经验风险最小化。"
+   },
+   {
+    "line": 832,
+    "class": "C_纯数学",
+    "text": "**练习 3.4** ★★ 重算 3.2.3 节表格中 $d=3$ 那一行的余量。"
+   },
+   {
+    "line": 834,
+    "class": "B_玩具例计算",
+    "text": "**练习 3.5** ★★ 按 3.4.3 节的编码，计算 8 个案例上\"常量 S\"规则的总描述长度，并与常量 B 比较。"
+   },
+   {
+    "line": 836,
+    "class": "B_玩具例计算",
+    "text": "**练习 3.6** ★★ 在 3.5.3 节的硬币例子中，模型乙的边际似然 $\\int_0^1p^k(1-p)^{N-k}dp=\\dfrac{k!\\,(N-k"
+   },
+   {
+    "line": 838,
+    "class": "C_纯数学",
+    "text": "**练习 3.7** ★★ 证明 KL 散度非负：$\\mathrm{KL}(Q\\Vert P)\\ge0$。（提示：仿照引理 3.4 的证明，对 $\\ln\\fra"
+   },
+   {
+    "line": 840,
+    "class": "B_玩具例计算",
+    "text": "**练习 3.8** ★★ 在定理 3.5 中，取 $Q$ 为 $\\mathcal{H}$ 的一个有限子集 $A$ 上的均匀分布，$P$ 为整个有限 $\\mat"
+   },
+   {
+    "line": 842,
+    "class": "B_玩具例计算",
+    "text": "**练习 3.9** ★★ 对 3.7.2 节的估计二，推导它的偏差和方差公式，并找出使估计二的均方误差小于估计一的 $p$ 的范围（$n=5$）。"
+   },
+   {
+    "line": 846,
+    "class": "A_系统决策",
+    "text": "**练习 3.10** ★★★ 一个系统让语言模型提出事实问题，再学习规则。请为\"问题\"设计一个事先确定的复杂度度量或先验，并说明：（1）它怎样纳入结构风险最小"
+   },
+   {
+    "line": 848,
+    "class": "A_系统决策",
+    "text": "**练习 3.11** ★★★ 3.3.4 节说\"训练成本优先\"适合诊断而不适合选择上线规则。设计一个两阶段流程，第一阶段用训练成本优先做诊断，第二阶段做复杂度"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 3,
+   "选择集": 2,
+   "上线": 2,
+   "系统": 11,
+   "团队": 1
+  },
+  "L2_total": 19,
+  "L3_toy_terms": {
+   "售后": 2,
+   "腐烂": 1,
+   "卖家责任": 4,
+   "碰撞": 4
+  },
+  "L3_total": 11,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 1.36
+ },
+ {
+  "file": "04-model-selection.md",
+  "bytes": 44977,
+  "lines": 667,
+  "words": 9516,
+  "blocks": {
+   "定义": 9,
+   "定理": 1,
+   "命题": 4,
+   "引理": 0,
+   "推论": 0
+  },
+  "n_blocks": 14,
+  "proofs": 5,
+  "blocks_per_kword": 1.47,
+  "display_formulas": 10,
+  "disp_per_kword": 1.05,
+  "first_formal_line": 49,
+  "first_formal_pct": 7.3,
+  "body_start_line": 43,
+  "first_display_line": 69,
+  "motivation_words_to_first_display": 452,
+  "motivation_words_to_first_formal": 67,
+  "first_inline_body_line": 67,
+  "motivation_words_to_first_inline": 409,
+  "exercises": 8,
+  "answers": 8,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 3,
+   "B_玩具例计算": 4,
+   "C_纯数学": 1
+  },
+  "exercise_detail": [
+   {
+    "line": 537,
+    "class": "A_系统决策",
+    "text": "**练习 4.1** ★ 一个团队用 10 折交叉验证比较了 30 种提示词与深度的组合，报告\"最好组合的交叉验证错误率 7.2%，就是上线后的预期错误率\"。指"
+   },
+   {
+    "line": 539,
+    "class": "B_玩具例计算",
+    "text": "**练习 4.2** ★ 下面各属于哪种泄漏？（a）事实\"客服是否已发放优惠券补偿\"；（b）在全部数据上算\"描述长度\"的中位数作为阈值，再做交叉验证；（c）同一"
+   },
+   {
+    "line": 543,
+    "class": "B_玩具例计算",
+    "text": "**练习 4.3** ★★ 300 个测试案例零错误。（a）求错误率的精确 95% 单侧上界，并与 $3/m$ 比较。（b）用 Wilson 公式（$\\hat "
+   },
+   {
+    "line": 545,
+    "class": "B_玩具例计算",
+    "text": "**练习 4.4** ★★ 两个规则在 400 个案例上：甲错丁对 9 个，甲对丁错 2 个。（a）求精确符号检验的双侧 $p$ 值。（b）按 4.9.2 节的"
+   },
+   {
+    "line": 547,
+    "class": "B_玩具例计算",
+    "text": "**练习 4.5** ★★ 把 4.5.2 节的例子改为每个原始案例只有一个改写版本（900 组、1800 行），仍随机抽 360 行做测试，准确率仍为 0.9"
+   },
+   {
+    "line": 549,
+    "class": "C_纯数学",
+    "text": "**练习 4.6** ★★ 对留一法（$m=1$），写出命题 4.3 中 $\\operatorname{Var}(\\hat\\mu)$ 与朴素估计期望的表达式。$"
+   },
+   {
+    "line": 553,
+    "class": "A_系统决策",
+    "text": "**练习 4.7** ★★★ 一个系统每轮让语言模型看训练集上的错误案例、提新问题、重学规则，共 30 轮；每轮都在一份留出数据上看成绩，决定是否保留改动。设计"
+   },
+   {
+    "line": 555,
+    "class": "A_系统决策",
+    "text": "**练习 4.8** ★★★ 系统 A 覆盖率 0.95、选择性错误率 6%；系统 B 覆盖率 0.80、选择性错误率 3%。业务方问哪个更好。你需要哪些额外信"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 7,
+   "提示词": 2,
+   "选择集": 16,
+   "迭代": 1,
+   "预算": 1,
+   "上线": 4,
+   "系统": 7,
+   "团队": 3
+  },
+  "L2_total": 41,
+  "L3_toy_terms": {
+   "腐烂": 2,
+   "卖家责任": 1,
+   "碰撞": 11
+  },
+  "L3_total": 14,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 4.31
+ },
+ {
+  "file": "05-adaptive-analysis.md",
+  "bytes": 44921,
+  "lines": 627,
+  "words": 9089,
+  "blocks": {
+   "定义": 5,
+   "定理": 2,
+   "命题": 5,
+   "引理": 1,
+   "推论": 1
+  },
+  "n_blocks": 14,
+  "proofs": 7,
+  "blocks_per_kword": 1.54,
+  "display_formulas": 9,
+  "disp_per_kword": 0.99,
+  "first_formal_line": 66,
+  "first_formal_pct": 12.9,
+  "body_start_line": 48,
+  "first_display_line": 134,
+  "motivation_words_to_first_display": 1408,
+  "motivation_words_to_first_formal": 429,
+  "first_inline_body_line": 54,
+  "motivation_words_to_first_inline": 130,
+  "exercises": 10,
+  "answers": 10,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 3,
+   "B_玩具例计算": 3,
+   "C_纯数学": 4
+  },
+  "exercise_detail": [
+   {
+    "line": 496,
+    "class": "A_系统决策",
+    "text": "**练习 5.1** ★ \"我只在选择集上跑了一次最终版本，所以选择集成绩是无偏的。\"什么情况下这句话是错的？"
+   },
+   {
+    "line": 498,
+    "class": "B_玩具例计算",
+    "text": "**练习 5.2** ★ 5.3 节的攻击中，联合界保证了 $k$ 条随机规则的留出准确率都接近 50%。为什么这对最终的多数票规则不成立？"
+   },
+   {
+    "line": 500,
+    "class": "A_系统决策",
+    "text": "**练习 5.3** ★ 判断对错：\"只要把分数四舍五入到两位小数再告诉提出方，选择集就可以无限次使用。\""
+   },
+   {
+    "line": 504,
+    "class": "C_纯数学",
+    "text": "**练习 5.4** ★★ $n=2000$，自适应地提了 $k=50$ 个查询，每次只得到一个比特。求定理 5.1 的余量（$\\delta=0.05$），并与"
+   },
+   {
+    "line": 506,
+    "class": "C_纯数学",
+    "text": "**练习 5.5** ★★（1）选择事件为 $Z>1.645$，观察到 $Z=2.5$，求朴素与选择性 p 值。（2）选择事件为 $\\lvert Z\\rvert"
+   },
+   {
+    "line": 508,
+    "class": "B_玩具例计算",
+    "text": "**练习 5.6** ★★ 设查询 $q$ 的**敏感度**为 $\\Delta$：只差一个案例的数据集上 $\\lvert q(S)-q(S')\\rvert\\le"
+   },
+   {
+    "line": 510,
+    "class": "C_纯数学",
+    "text": "**练习 5.7** ★★ Ladder 取 $\\eta=0.05$，提交 $k=500$ 次。最多更新几次？按命题 5.7 证明第 1 步，$b$ 最多多少？"
+   },
+   {
+    "line": 512,
+    "class": "B_玩具例计算",
+    "text": "**练习 5.8** ★★ 5.10 节设计乙，共 1000 个选择案例。A：一份用 20 轮；B：分 4 批各 250 个、每批 5 轮。求每份用完时的定理 "
+   },
+   {
+    "line": 514,
+    "class": "C_纯数学",
+    "text": "**练习 5.9** ★★ 由引理 5.5 推出 $\\big\\lvert\\mathbb{E}[q(S)]-\\mathbb{E}[q(\\mathcal{D})]\\"
+   },
+   {
+    "line": 518,
+    "class": "A_系统决策",
+    "text": "**练习 5.10** ★★★ 为\"模型改写提示词、选择集评估、择优采纳\"的系统设计审计记录的字段和最终报告模板，说明每个字段用于计算定理 5.1 的哪个量。"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 7,
+   "提示词": 5,
+   "选择集": 32,
+   "迭代": 6,
+   "预算": 16,
+   "审计": 5,
+   "系统": 14
+  },
+  "L2_total": 85,
+  "L3_toy_terms": {
+   "售后": 1
+  },
+  "L3_total": 1,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 9.35
+ },
+ {
+  "file": "06-distribution-shift.md",
+  "bytes": 80001,
+  "lines": 1015,
+  "words": 17642,
+  "blocks": {
+   "定义": 15,
+   "定理": 4,
+   "命题": 8,
+   "引理": 0,
+   "推论": 0
+  },
+  "n_blocks": 27,
+  "proofs": 11,
+  "blocks_per_kword": 1.53,
+  "display_formulas": 21,
+  "disp_per_kword": 1.19,
+  "first_formal_line": 92,
+  "first_formal_pct": 9.7,
+  "body_start_line": 77,
+  "first_display_line": 94,
+  "motivation_words_to_first_display": 235,
+  "motivation_words_to_first_formal": 180,
+  "first_inline_body_line": 85,
+  "motivation_words_to_first_inline": 127,
+  "exercises": 10,
+  "answers": 10,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 5,
+   "B_玩具例计算": 4,
+   "C_纯数学": 1
+  },
+  "exercise_detail": [
+   {
+    "line": 852,
+    "class": "A_系统决策",
+    "text": "**练习 6.1** ★ 判断下列情形主要是哪种偏移：（a）平台开始卖冻品；（b）一次冷链事故后卖家责任变多，但每种结论的描述样式没变；（c）售后时限从 48 "
+   },
+   {
+    "line": 854,
+    "class": "A_系统决策",
+    "text": "**练习 6.2** ★ 一个团队训练了域分类器，留出部分的 AUC 为 0.51，于是宣布\"上线分布没有变化，规则的错误率可以沿用测试集的数字\"。指出这个推理"
+   },
+   {
+    "line": 856,
+    "class": "A_系统决策",
+    "text": "**练习 6.3** ★ 6.7.1 节里，什么样的数据划分能在上线前发现规则 $h_u$ 的问题？"
+   },
+   {
+    "line": 860,
+    "class": "B_玩具例计算",
+    "text": "**练习 6.4** ★★ 6.3 节的例子里，冬季海鲜比例为 0.3 时，求两类的权重和有效样本量，并与表中的三行比较。"
+   },
+   {
+    "line": 862,
+    "class": "C_纯数学",
+    "text": "**练习 6.5** ★★ 证明：对任意正权重，$n_{\\mathrm{eff}}\\le n$，等号当且仅当所有权重相等。（提示：柯西-施瓦茨不等式 $(\\su"
+   },
+   {
+    "line": 864,
+    "class": "A_系统决策",
+    "text": "**练习 6.6** ★★ 三种结论 S、B、O，训练时比例为 $(0.40,0.45,0.15)$。一条规则在训练分布上\"真实为 $j$ 时判为 $i$\"的比"
+   },
+   {
+    "line": 866,
+    "class": "B_玩具例计算",
+    "text": "**练习 6.7** ★★ 用定理 6.4 的后验调整公式，计算 6.4.1 节的标签偏移下，第 1 章 $(a,b)=(1,1)$ 那一格（$\\eta_{\\m"
+   },
+   {
+    "line": 868,
+    "class": "B_玩具例计算",
+    "text": "**练习 6.8** ★★ 6.8 节的例子里，若训练时给两个少数组的总权重为 $m$（各占一半）、两个多数组的总权重为 $1-m$，在加权平均错误率下，$m$"
+   },
+   {
+    "line": 870,
+    "class": "B_玩具例计算",
+    "text": "**练习 6.9** ★★ 在 6.9 节的例子里，把 $e_2$ 换成 $e_3$：\"急\"字的规律与 $e_1$ 相同（95% 与 5%），但腐烂案例只占 4"
+   },
+   {
+    "line": 874,
+    "class": "A_系统决策",
+    "text": "**练习 6.10** ★★★ 设计一份读取器升级的发布流程：升级前要准备什么数据、在哪些数据上算哪些量、什么结果下阻止发布、上线后监控什么。如果同一周恰好有政"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 6,
+   "提示词": 7,
+   "上线": 85,
+   "系统": 25,
+   "团队": 1
+  },
+  "L2_total": 124,
+  "L3_toy_terms": {
+   "售后": 6,
+   "腐烂": 12,
+   "卖家责任": 11
+  },
+  "L3_total": 29,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 7.03
+ },
+ {
+  "file": "07-uncertainty-abstention.md",
+  "bytes": 80152,
+  "lines": 1068,
+  "words": 15835,
+  "blocks": {
+   "定义": 10,
+   "定理": 3,
+   "命题": 8,
+   "引理": 1,
+   "推论": 0
+  },
+  "n_blocks": 22,
+  "proofs": 11,
+  "blocks_per_kword": 1.39,
+  "display_formulas": 28,
+  "disp_per_kword": 1.77,
+  "first_formal_line": 117,
+  "first_formal_pct": 11.3,
+  "body_start_line": 59,
+  "first_display_line": 79,
+  "motivation_words_to_first_display": 461,
+  "motivation_words_to_first_formal": 778,
+  "first_inline_body_line": 67,
+  "motivation_words_to_first_inline": 51,
+  "exercises": 8,
+  "answers": 8,
+  "answer_ratio": 1.0,
+  "exercise_classes": {
+   "A_系统决策": 2,
+   "B_玩具例计算": 5,
+   "C_纯数学": 1
+  },
+  "exercise_detail": [
+   {
+    "line": 898,
+    "class": "B_玩具例计算",
+    "text": "**练习 7.1** ★ 下面每种情况主要属于读取、偶然、认知哪一种不确定性？各该怎样减小？（1）一个新品类只有 5 个历史案例；（2）描述是\"有点软\"，审核员"
+   },
+   {
+    "line": 900,
+    "class": "B_玩具例计算",
+    "text": "**练习 7.2** ★ 对 7.2.1 节的 200 个案例，一个模型对所有案例都输出 0.445。它的 ECE、Brier 分数各是多少？据此说明为什么不能"
+   },
+   {
+    "line": 902,
+    "class": "B_玩具例计算",
+    "text": "**练习 7.3** ★ 用分割共形预测，$\\alpha=0.1$。（1）校准集只有 8 个案例时，预测集是什么？（2）至少要多少个校准案例，预测集才可能不是全"
+   },
+   {
+    "line": 906,
+    "class": "B_玩具例计算",
+    "text": "**练习 7.4** ★★ 对 $(a,b)=(1,0)$ 组（3 个案例 1 个 S），改用先验 $\\mathrm{Beta}(2,6)$（先验均值 0.25"
+   },
+   {
+    "line": 908,
+    "class": "C_纯数学",
+    "text": "**练习 7.5** ★★ 三个状态的目标分布 $\\tilde\\pi=(3,2,1)$。用\"独立提议\"：无论当前在哪，都以概率 $(1/2,1/4,1/4)$ "
+   },
+   {
+    "line": 910,
+    "class": "B_玩具例计算",
+    "text": "**练习 7.6** ★★ 在 7.8.3 节的 20 个案例上，把弃权代价改为 $d=0.2$。（1）在这些案例上，哪个门槛总代价最小？直接用 Chow 门槛"
+   },
+   {
+    "line": 914,
+    "class": "A_系统决策",
+    "text": "**练习 7.7** ★★★ 对一个事实组合，贝叶斯方法给出卖家责任比例的 95% 可信区间，共形预测给出一个结论集合。它们回答的是同一个问题吗？在一个需要向审"
+   },
+   {
+    "line": 916,
+    "class": "A_系统决策",
+    "text": "**练习 7.8** ★★★ 平台新上线一个品类，同时把读取\"是否腐烂\"的提示词改了一版。设计一套上线后的监控与报告方案：要监控哪些量、多久看一次、什么情况下重"
+   }
+  ],
+  "L1_engine_terms": {},
+  "L1_total": 0,
+  "L2_llm_system_terms": {
+   "语言模型": 12,
+   "提示词": 7,
+   "审计": 1,
+   "上线": 4,
+   "系统": 9,
+   "LLM": 2
+  },
+  "L2_total": 35,
+  "L3_toy_terms": {
+   "腐烂": 18,
+   "卖家责任": 6
+  },
+  "L3_total": 24,
+  "L1_per_kword": 0.0,
+  "L2_per_kword": 2.21
+ }
+]

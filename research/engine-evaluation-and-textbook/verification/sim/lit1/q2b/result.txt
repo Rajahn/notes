@@ -1,0 +1,23 @@
+== aux=False exit=0
+{'output:v': ('unresolved', None, ['choice_threshold:c'])}
+   inline:/effects/y/expr dispatched= False value= None
+   inline:/effects/n/expr dispatched= False value= None
+   inline:/effects/c/expr dispatched= True value= {'type': 'Bool', 'state': 'unknown', 'reasons': ['choice_threshold:c']}
+== aux=True exit=0
+{'output:v': ('resolved', True, []), 'output:aux': ('resolved', True, [])}
+   inline:/effects/c/expr dispatched= True value= {'type': 'Bool', 'state': 'unknown', 'reasons': ['choice_threshold:c']}
+   inline:/effects/y/expr dispatched= True value= {'type': 'Bool', 'state': 'known', 'value': True}
+   inline:/effects/n/expr dispatched= True value= {'type': 'Bool', 'state': 'known', 'value': True}
+== replay_v_only_with_c_receipt exit=0
+{'output:v': ('unresolved', None, ['choice_threshold:c'])}
+== replay_v_only_with_all_receipts exit=0
+{'output:v': ('resolved', True, [])}
+== replay_v_only_with_c_receipt_default exit=0
+{'output:w': ('resolved', 'MANUAL', [])}
+== replay_v_only_with_all_receipts_default exit=0
+{'output:w': ('resolved', 'SELLER', [])}
+== live_w (online run, empty store, fixtures for c,y,n) exit=0
+{'output:w': ('resolved', 'MANUAL', [])}
+   inline:/effects/y/expr dispatched= False
+   inline:/effects/n/expr dispatched= False
+   inline:/effects/c/expr dispatched= True

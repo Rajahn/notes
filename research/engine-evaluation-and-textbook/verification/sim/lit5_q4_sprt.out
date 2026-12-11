@@ -1,0 +1,32 @@
+H0: q<=0.6667  H1: q>=0.85  alpha=beta=0.1
+Wald thresholds: A=(1-b)/a=9.000 (ln 2.1972), B=b/(1-a)=0.1111 (ln -2.1972)
+LLR increment per hit: TP +0.2429, FP -0.7985 ; one FP cancels 3.29 TPs
+TPs in a row needed to accept H1 from 0: 10 ; FPs in a row to accept H0: 3
+E0[z]=-0.1042  E1[z]=0.0867
+Wald ASN approx: E[N|H0] = 16.87 hits ; E[N|H1] = 20.27 hits
+  simulated q=0.6667: E[N]=19.99 hits, P(accept H1)=0.0903
+  simulated q=0.8500: E[N]=22.80 hits, P(accept H1)=0.9254
+Fixed-sample exact binomial test with same alpha,beta: n=37, reject H0 if TP>=29
+Pilot +2TP/0FP: LLR = 0.486 vs ln A = 2.197 (22% of the way)
+
+Base rate pi=0.015
+P(zero hits in 48 random cases) = (1-pi)^48 = 0.4841
+E[hits in 48] = 0.72
+smallest n with P(>=3 hits) >= 0.95: n=418 (P=0.9502)
+smallest n with P(>=1 hit) >= 0.95: n=199
+  expected hits in whole visible (N=450): 6.75
+  expected hits in whole check (N=224): 3.36
+  expected hits in whole visible+check (N=674): 10.11
+  random cases needed for 16.9 expected hits: 1125
+  random cases needed for 20.3 expected hits: 1351
+
+Carrier-presence routing: route column flags a fraction s of cases, catching a fraction rho of hit-cases
+  s=0.05 rho=0.90: calls=22, expected hits=6.08, hit density in routed set=0.270 (x18.0), calls per hit=3.7 vs random 66.7
+  s=0.10 rho=0.90: calls=45, expected hits=6.08, hit density in routed set=0.135 (x9.0), calls per hit=7.4 vs random 66.7
+  s=0.15 rho=0.95: calls=68, expected hits=6.41, hit density in routed set=0.095 (x6.3), calls per hit=10.5 vs random 66.7
+  s=0.10 rho=0.60: calls=45, expected hits=4.05, hit density in routed set=0.090 (x6.0), calls per hit=11.1 vs random 66.7
+  (routing-column measurement is piggybacked on the wide panel: zero extra calls; otherwise add N calls once)
+  P(routed closure sees 0 hits), N=450, rho=0.9: (1-pi*rho)^N = 0.0022 ; of which P(no hit-case exists at all) = (1-pi)^N = 0.0011
+  compare: P(48 random cases see 0 hits) = 0.4841
+0.1 KL(.85||2/3)=0.0867 lower bound hits=16.46 KL(2/3||.85)=0.1042 LB under H0=13.70
+0.05 KL(.85||2/3)=0.0867 lower bound hits=24.45 KL(2/3||.85)=0.1042 LB under H0=20.35

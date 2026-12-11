@@ -1,0 +1,15 @@
+======================================================================
+Ex1 TP-redundancy (6 shared TP, 1 private FP each)
+union TP/FP = 6/2, precision = 0.7500
+  A: LOO lost_tp=0 removed_fp=1 dL=-2 marginal_precision=0.0 | ablate note='净有害' | dossier BASELINE_PURIFY_TARGET=False | Shapley=1 (closed form 1)
+  B: LOO lost_tp=0 removed_fp=1 dL=-2 marginal_precision=0.0 | ablate note='净有害' | dossier BASELINE_PURIFY_TARGET=False | Shapley=1 (closed form 1)
+  L(full)=5, L(drop A)=3, L(drop B)=3, L(drop both)=7
+======================================================================
+Ex2 FP-redundancy (2 shared FP, 2 private TP each)
+union TP/FP = 4/2, precision = 0.6667
+  A: LOO lost_tp=2 removed_fp=0 dL=2 marginal_precision=1.0 | ablate note='' | dossier BASELINE_PURIFY_TARGET=False | Shapley=0 (closed form 0)
+  B: LOO lost_tp=2 removed_fp=0 dL=2 marginal_precision=1.0 | ablate note='' | dossier BASELINE_PURIFY_TARGET=False | Shapley=0 (closed form 0)
+======================================================================
+Ex3 lazy-guard counterfactual (visible P0: 38 TP / 7 FP positive by p0)
+  lost_tp=38 removed_fp=0 dL=38 marginal_precision=1.0 technical_delta=45
+  dossier BASELINE_PURIFY_TARGET condition (removed_fp>=2) -> False ; dossier.baseline_targets does not read technical_delta.

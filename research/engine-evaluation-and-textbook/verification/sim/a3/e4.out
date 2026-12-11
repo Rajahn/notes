@@ -1,0 +1,39 @@
+min FP-rejection eta needed to reach 80% marginal precision after AND-purification
+q0 \ sigma   1.00   0.90   0.80   0.70
+    0.400   0.833  0.850  0.867  0.883
+    0.500   0.750  0.775  0.800  0.825
+    0.625   0.583  0.625  0.667  0.708
+    0.700   0.417  0.475  0.533  0.592
+    0.750   0.250  0.325  0.400  0.475
+
+surfaceResidue (5 TP / 3 FP) integer outcomes after purification (kept TP, kept FP): precision, dL2 = 2FP - TP vs no module
+  keep 5 TP, 3 FP -> precision 0.625       dL2=+1
+  keep 5 TP, 2 FP -> precision 0.714       dL2=-1
+  keep 5 TP, 1 FP -> precision 0.833 PASS  dL2=-3
+  keep 5 TP, 0 FP -> precision 1.000 PASS  dL2=-5
+  keep 4 TP, 3 FP -> precision 0.571       dL2=+2
+  keep 4 TP, 2 FP -> precision 0.667       dL2=+0
+  keep 4 TP, 1 FP -> precision 0.800 PASS  dL2=-2
+  keep 4 TP, 0 FP -> precision 1.000 PASS  dL2=-4
+  keep 3 TP, 3 FP -> precision 0.500       dL2=+3
+  keep 3 TP, 2 FP -> precision 0.600       dL2=+1
+  keep 3 TP, 1 FP -> precision 0.750       dL2=-1
+  keep 3 TP, 0 FP -> precision 1.000 PASS  dL2=-3
+  before purification: dL2 = 2*3-5 = +1 (P0 L2 72 -> 73, as reported)
+
+expected L2 reduction per purification call: sigma*q0 - 2*(1-eta)*(1-q0)  (vs. not adopting the stone)
+  q0=0.400 sigma=0.90 eta=0.850 -> 0.180 L2 per call; module precision after = 0.800
+  q0=0.400 sigma=1.00 eta=0.833 -> 0.200 L2 per call; module precision after = 0.800
+  q0=0.625 sigma=0.90 eta=0.800 -> 0.413 L2 per call; module precision after = 0.882
+  q0=0.625 sigma=1.00 eta=0.667 -> 0.375 L2 per call; module precision after = 0.833
+  q0=0.500 sigma=0.90 eta=0.800 -> 0.250 L2 per call; module precision after = 0.818
+
+Clopper-Pearson 95% intervals for the observed stepping-stone precision
+   3/ 8 = 0.375  CI [0.085, 0.755]
+   5/ 8 = 0.625  CI [0.245, 0.915]
+   6/15 = 0.400  CI [0.163, 0.677]
+   8/20 = 0.400  CI [0.191, 0.639]
+  16/40 = 0.400  CI [0.249, 0.567]
+  eta=0.70: P(reject all 3 FP)=0.343  P(reject >=2 of 3)=0.784
+  eta=0.85: P(reject all 3 FP)=0.614  P(reject >=2 of 3)=0.939
+  eta=0.95: P(reject all 3 FP)=0.857  P(reject >=2 of 3)=0.993

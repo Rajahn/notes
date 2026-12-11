@@ -1,0 +1,42 @@
+== sanity: repo test vector (ChoiceDecoderTest.capsuleUsesRawSiblingsAndExactInclusiveCutoffs)
+ net = 0.425001  decode = True
+
+== (a) several disjoint confounders: max under-counts.  y_K=.90, c1=c2=c3=.25, lambda=1, tau=.60
+ implementation net = 0.65 -> decode True
+ exclusive-confounder posterior P(H)=P(K)-sum P(C) = 0.15000000000000002
+ noisy-OR P(any C)=1-prod(1-q) = 0.578125  vs max = 0.25
+
+== (b) co-occurring (non-exclusive) confounder kills a true positive (authoring.md example params: penalty 1.5, cutoff .45)
+  y_t=.95 y_c=.30: net=+0.500 -> decode True
+  y_t=.95 y_c=.50: net=+0.200 -> decode unknown
+  y_t=.95 y_c=.66: net=-0.040 -> decode False
+  if C independent of H and the target reader is calibrated for H itself, Bayes P(H|x)=.95 regardless of y_c
+
+== (c) ladder tent: stronger target evidence flips true -> unknown (y_easy=.50, slack .10, tau .45)
+  y_t=.55: net=+0.550 ->  True
+  y_t=.60: net=+0.600 ->  True
+  y_t=.70: net=+0.500 ->  True
+  y_t=.80: net=+0.400 ->  unknown
+  y_t=.90: net=+0.300 ->  unknown
+  y_t=.99: net=+0.210 ->  unknown
+  closed form (single ladder step, y_t > y_e + s): net = 2(y_e+s) - y_t  (slope -1 in y_t)
+
+== (c2) ladder ignores low easy-evidence when hard <= easy: y_e=.30, y_t=.28, tau .25 -> no penalty at all
+  net 0.28 -> True
+
+== (d) saturation on the probability scale: y_t in {.95,.99,.999}, one confounder .40, lambda 1.5, tau .45
+  y_t=.95: logit= 2.94  net=+0.350 -> unknown
+  y_t=.99: logit= 4.60  net=+0.390 -> unknown
+  y_t=.999: logit= 6.91  net=+0.399 -> unknown
+
+== (e) documented (not implemented) log-odds score with epsilon: compression of extremes
+  eps=0.001 : score(.95/.04,.99/.009,.999/.0009,1/0) =  3.14  4.60  6.27  6.91  cap=log((1+eps)/eps)=6.91
+  eps=0.01  : score(.95/.04,.99/.009,.999/.0009,1/0) =  2.95  3.96  4.53  4.62  cap=log((1+eps)/eps)=4.62
+  eps=0.05  : score(.95/.04,.99/.009,.999/.0009,1/0) =  2.41  2.87  3.03  3.04  cap=log((1+eps)/eps)=3.04
+
+== (f) mass tolerance: y+n+u may be 1.025; yes is not renormalised
+  y=.80 n=.20 u=.025 accepted; net = 0.79375 (unknown_penalty .25 * .025)
+
+== (g) prerequisite gate is a hard threshold: v=.49 vs .50 (floor .50)
+  y_v=.49: unknown
+  y_v=.50: True

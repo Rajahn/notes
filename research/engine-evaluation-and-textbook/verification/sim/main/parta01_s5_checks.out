@@ -1,0 +1,79 @@
+== S5.1 geometry of a hard double threshold ==
+  P0      TP= 38 FP=  7 P=0.8444 R=0.3958 F1=0.5390 L2=  72 feasible=False corrections=39 (+TP 39, -FP 0)
+  A       TP= 60 FP=  0 P=1.0000 R=0.6250 F1=0.7692 L2=  36 feasible=False corrections=17 (+TP 17, -FP 0)
+  E       TP= 74 FP= 12 P=0.8605 R=0.7708 F1=0.8132 L2=  46 feasible=False corrections=3 (+TP 3, -FP 0)
+  X       TP= 78 FP= 19 P=0.8041 R=0.8125 F1=0.8083 L2=  56 feasible=True corrections=0 (+TP 0, -FP 0)
+  B       TP= 96 FP= 25 P=0.7934 R=1.0000 F1=0.8848 L2=  50 feasible=False corrections=1 (+TP 0, -FP 1)
+  D       TP= 88 FP= 50 P=0.6377 R=0.9167 F1=0.7521 L2= 108 feasible=False corrections=28 (+TP 0, -FP 28)
+  ALLPOS  TP= 96 FP=354 P=0.2133 R=1.0000 F1=0.3516 L2= 708 feasible=False corrections=330 (+TP 0, -FP 330)
+  mix of A and B at FP=19: TP=87.36; X is below by 9.36
+  weighted-sum winners over w_FP/w_FN in [0,200]: ['A', 'B']
+  A beats B iff w_FP/w_FN > 36/25 = 1.44
+  F1 argmax: B
+  epsilon-constraint sweep finds: ['A', 'E', 'X', 'B']
+  Pareto set: ['A', 'E', 'X', 'B']
+  feasible pool: ['X']
+  without X, lowest L2: A ; fewest corrections: B
+
+== S5.2 Neyman-Pearson boundary randomization (3-point example) ==
+  best deterministic test: reject (0,) power 0.5
+  randomized: reject a, reject b w.p. 1/2 -> size 0.15000000000000002 power 0.7
+
+== S5.3 safety margin of an at-the-threshold program ==
+  FPR making true precision 0.8: 0.0489; P(recall>=0.8)=0.470; P(precision>=0.8)=0.536; P(both)=0.294; product=0.252
+  n=97: need k>=84 (0.866) for a one-sided 90% lower bound >= 0.8
+  n=96: need k>=83 (0.865) for a one-sided 90% lower bound >= 0.8
+  n=44: need k>=40 (0.909) for a one-sided 90% lower bound >= 0.8
+  n=27: need k>=25 (0.926) for a one-sided 90% lower bound >= 0.8
+
+== S5.4 cost ratio versus threshold: the mismatch band ==
+  w_FP:w_FN=1:1 -> a branch lowers L iff marginal precision > 1/2
+  w_FP:w_FN=2:1 -> a branch lowers L iff marginal precision > 2/3
+  w_FP:w_FN=4:1 -> a branch lowers L iff marginal precision > 4/5
+  w_FP:w_FN=9:1 -> a branch lowers L iff marginal precision > 9/10
+  P0 visible: slack=2.0; TP absorbable at q=2/3,0.70,0.75: [10.0, 14.0, 30.0]; to goal: +39 TP with <= 12 new FP -> min avg marginal precision 0.7647
+  P0 check: slack=0.4; TP absorbable at q=2/3,0.70,0.75: [2.0, 2.8, 6.0]; to goal: +18 TP with <= 5 new FP -> min avg marginal precision 0.7826
+  V8 visible: slack=1.8; TP absorbable at q=2/3,0.70,0.75: [9.0, 12.6, 27.0]; to goal: +36 TP with <= 11 new FP -> min avg marginal precision 0.7660
+  V8 check: slack=0.4; TP absorbable at q=2/3,0.70,0.75: [2.0, 2.8, 6.0]; to goal: +14 TP with <= 4 new FP -> min avg marginal precision 0.7778
+  visible, scanning end points: lowest required marginal precision 0.7636 at TP_final=80
+  visible, purify 2 parent FP first: 0.7358; check: 0.7200
+  visible, purify 4 parent FP first: 0.7091; check: 0.6667
+
+== S5.5 unions: what composes and what does not ==
+  sequential increments 38/7 +4/1 +8/2 +12/3: [0.84, 0.8333, 0.8267]
+  two standalone 80% modules sharing 8 TP, disjoint 2 FP each: union 0.6667
+  P0 + C1 + C2 (8 new TP shared; 2 and 3 new FP): 0.8364 0.8214 0.7931
+  leave-one-out: unique 4TP/1FP each, 5 shared FP: union 0.5333
+  gain of x at {m2}: 0 ; at {m1,m2}: 1/6 ; at {m1}: 1/2
+  number of unions tried at 16 branches: 65536
+
+== S5.6 SPRT on marginal precision, q0=2/3 vs q1=0.85, alpha=beta=0.1 ==
+  increments: TP +0.2429, FP -0.7985; thresholds -2.1972 .. +2.1972; one FP cancels 3.29 TPs
+  consecutive TPs to accept H1: 10; consecutive FPs to accept H0: 3
+  H0: E[z]=-0.1042; Wald ASN=16.87; exact E[N]=20.01; P(accept H1)=0.0893; change-of-measure bound log(1/(2.4*0.1))/KL=13.70
+  H1: E[z]=+0.0867; Wald ASN=20.27; exact E[N]=22.82; P(accept H1)=0.9249; change-of-measure bound log(1/(2.4*0.1))/KL=16.46
+  pilot +2TP/0FP: 0.486 of 2.197 = 22%
+  fixed-sample n=37: reject H0 if TP>=29; size 0.0874; power 0.9076
+
+== S5.7 rare mechanisms: the bottleneck is hits ==
+  P(0 hits in 48 random cases)=0.4841
+  smallest n with P(>=3 hits)>=0.95: 418
+  expected hits: visible 6.75; visible+check 10.11; check positives share 3.36
+  routing s=0.05, rho=0.9: calls 22, hits 6.08, calls/hit 3.7 (random 66.7); gain x18.0
+  routing s=0.10, rho=0.9: calls 45, hits 6.08, calls/hit 7.4 (random 66.7); gain x9.0
+  routing s=0.10, rho=0.6: calls 45, hits 4.05, calls/hit 11.1 (random 66.7); gain x6.0
+  routing s=0.20, rho=0.9: calls 90, hits 6.08, calls/hit 14.8 (random 66.7); gain x4.5
+  posterior P(q>2/3 | 2TP/0FP) = 0.704
+  posterior P(q>2/3 | 4TP/0FP) = 0.868
+  posterior P(q>2/3 | 6TP/0FP) = 0.941
+  posterior P(q>2/3 | 4TP/1FP) = 0.649
+
+== S5.8 budget book-keeping ==
+  remaining 3185; one full panel round (visible + check) 607; rounds 5.25
+
+== S5.9 feasible-arm identification: the constraint gap ==
+  V8 check precision 22/27: gap 0.0148 -> H >= 4,556
+  V8 visible precision 41/49: gap 0.0367 -> H >= 741
+  P0 check 18/22: gap 0.0182 -> H >= 3,025
+  two arms, gap 0.05: sequential-halving exponent reaches 1 at T = 8*H2*log2(2) = 6,400 pulls
+  two arms, gap 0.1: sequential-halving exponent reaches 1 at T = 8*H2*log2(2) = 1,600 pulls

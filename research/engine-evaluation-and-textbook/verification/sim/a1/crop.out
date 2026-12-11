@@ -1,0 +1,14 @@
+logical box x in [400,410]/1000, pad .25; columns: size -> pixel interval, relative interval, enlargement factor
+    100px -> [32,48) = [0.3200,0.4800]  width 160.0/1000 vs logical 10/1000 (x16.0)
+    320px -> [121,137) = [0.3781,0.4281]  width 50.0/1000 vs logical 10/1000 (x5.0)
+    640px -> [243,275) = [0.3797,0.4297]  width 50.0/1000 vs logical 10/1000 (x5.0)
+   1280px -> [486,550) = [0.3797,0.4297]  width 50.0/1000 vs logical 10/1000 (x5.0)
+   4000px -> [1520,1720) = [0.3800,0.4300]  width 50.0/1000 vs logical 10/1000 (x5.0)
+logical box [400,600] (no min-size), pad 0:
+    333px -> [133,200) rel [0.39940,0.60060] logical [133.20,199.80]
+   1000px -> [400,600) rel [0.40000,0.60000] logical [400.00,600.00]
+   1001px -> [400,601) rel [0.39960,0.60040] logical [400.40,600.60]
+   4031px -> [1612,2419) rel [0.39990,0.60010] logical [1612.40,2418.60]
+recentre case can drop up to 0.5px of the logical box:
+  max uncovered logical extent over scan = 0.000 px
+clamping: box (-100, 1200) on 1000px -> (0, 1000) ; box (1200,1300) -> ValueError empty crop

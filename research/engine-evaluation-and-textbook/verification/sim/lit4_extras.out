@@ -1,0 +1,17 @@
+== two-sided 95% intervals
+  recall 22/44             Wilson [0.358, 0.642]  Clopper-Pearson [0.346, 0.654]
+  precision 22/27          Wilson [0.633, 0.918]  Clopper-Pearson [0.619, 0.937]
+  error 27/224             Wilson [0.084, 0.170]  Clopper-Pearson [0.081, 0.171]
+  recall P0 check 18/44    Wilson [0.277, 0.556]  Clopper-Pearson [0.263, 0.568]
+  recall V6 check 26/44    Wilson [0.444, 0.723]  Clopper-Pearson [0.432, 0.737]
+
+== one-sided 95% upper bound on the true error, emp = 27/224, n = 224
+  Hoeffding 0.2023 | empirical Bernstein (Maurer-Pontil 2009) 0.2184 | kl-Chernoff 0.1803 | exact CP one-sided 0.1624
+
+== precision as ratio: conditional on m predicted positives, TP ~ Bin(m, precision)
+  m=27: one case moves precision by 0.0370
+  m=31: one case moves precision by 0.0323
+  threshold 0.80: with m=27 predicted positives, need TP >= 22 (TP/m >= .8)
+  one-sided 95% lower bound for 22/27: 0.649 (so "precision >= 0.80" is not certified)
+  smallest TP out of 27 whose one-sided 95% lower CP bound >= 0.80: 26
+  smallest TP out of 44 positives with one-sided 95% lower CP bound on recall >= 0.80: 40

@@ -1,0 +1,11 @@
+--- a/engine/runtime/src/main/java/dsl/runtime/run/Interpreter.java
++++ b/engine/runtime/src/main/java/dsl/runtime/run/Interpreter.java
+@@ -549,7 +549,7 @@
+       blocked.add(arg.value);
+       if (arg.dependencies.stream().noneMatch(Dependency::fromRead)) localBlockers.add(arg);
+     }
+-    if (!localBlockers.isEmpty()) {
++    if (false) {
+       List<Value> values = new ArrayList<>();
+       localBlockers.forEach(arg -> values.add(arg.value));
+       return Evaluation.valueFrom(Value.blocked(e.type, values), localBlockers);

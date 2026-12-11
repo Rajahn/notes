@@ -1,0 +1,22 @@
+model vs interpreter tables: 145 cells, 0 mismatches
+commutativity  x&y = y&x                   state-level:holds      value-level:FAILS(30)   e.g. U1,U2 -> U['u1', 'u2'] vs U['u2', 'u1']
+associativity  (x&y)&z = x&(y&z)           state-level:holds      value-level:holds     
+idempotence    x&x = x                     state-level:holds      value-level:holds     
+double neg     not not x = x               state-level:holds      value-level:holds     
+De Morgan      not(x&y) = not x | not y    state-level:holds      value-level:holds     
+De Morgan      not(x|y) = not x & not y    state-level:holds      value-level:holds     
+distributivity x&(y|z) = (x&y)|(x&z)       state-level:FAILS(24)  value-level:FAILS(60)   e.g. U1,T,E1 -> U['u1'] vs E['u1', 'e1']
+distributivity x|(y&z) = (x|y)&(x|z)       state-level:FAILS(24)  value-level:FAILS(60)   e.g. U1,F,E1 -> U['u1'] vs E['u1', 'e1']
+absorption     x&(x|y) = x                 state-level:FAILS(12)  value-level:FAILS(30)   e.g. U1,E1 -> E['u1', 'e1'] vs U['u1']
+absorption     x|(x&y) = x                 state-level:FAILS(12)  value-level:FAILS(30)   e.g. U1,E1 -> E['u1', 'e1'] vs U['u1']
+excluded mid.  x|not x = T                 state-level:FAILS(6)   value-level:FAILS(6)    e.g. U1 -> U['u1'] vs known:true
+contradiction  x&not x = F                 state-level:FAILS(6)   value-level:FAILS(6)    e.g. U1 -> U['u1'] vs known:false
+if-and         if(c,y,F) = c&y             state-level:FAILS(12)  value-level:FAILS(30)   e.g. U1,E1 -> U['u1'] vs E['u1', 'e1']
+monotone (non-known ⊑ anything) and                         : holds
+monotone (non-known ⊑ anything) or                          : holds
+monotone (non-known ⊑ anything) not                         : holds
+monotone (non-known ⊑ anything) eq                          : holds
+monotone (non-known ⊑ anything) if(c,y,n)                   : holds
+monotone (non-known ⊑ anything) default(x,if_unknown=T)     : FAILS, e.g. U1 -> known:true; refined F -> known:false
+monotone (non-known ⊑ anything) default(x,if_absent=T)      : FAILS, e.g. A1 -> known:true; refined F -> known:false
+composite default(U and A, if_unknown=T) = known:true ; refine U->T gives absent:[a1] ; refine U->F gives known:false

@@ -1,0 +1,51 @@
+{
+ "program": {
+  "authoring": "v5-author/1",
+  "dsl": "5",
+  "id": "monotone-probe",
+  "types": {
+   "V": {
+    "Enum": [
+     "SELLER",
+     "BUYER",
+     "MANUAL"
+    ]
+   }
+  },
+  "inputs": {
+   "a": "Bool"
+  },
+  "features": {
+   "a2": "=inputs.a",
+   "r": {
+    "$expr": "=true",
+    "type": "Bool"
+   }
+  },
+  "decisions": {
+   "v": {
+    "$expr": {
+     "$default": {
+      "$if": "=features.a2 and features.r",
+      "then": "SELLER",
+      "else": "BUYER"
+     },
+     "if_absent": "BUYER",
+     "if_unknown": "MANUAL"
+    },
+    "type": "V"
+   }
+  },
+  "outputs": {
+   "v": {
+    "type": "V",
+    "value": "=decisions.v"
+   },
+   "conj": {
+    "type": "Bool",
+    "value": "=features.a2 and features.r"
+   }
+  }
+ },
+ "inputs": {}
+}

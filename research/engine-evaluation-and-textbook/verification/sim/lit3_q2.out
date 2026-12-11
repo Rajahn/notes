@@ -1,0 +1,50 @@
+Part 1: binary input AWGN, soft output vs hard decision (sign) output
+ SNR(dB)   I_soft    I_hard   ratio
+  -20.0   0.00718   0.00458  0.6383
+  -10.0   0.06874   0.04489  0.6531
+   -5.0   0.19773   0.13526  0.6841
+    0.0   0.48594   0.36892  0.7592
+    3.0   0.72066   0.60172  0.8350
+    6.0   0.91188   0.84199  0.9234
+   10.0   0.99676   0.99079  0.9940
+ low-SNR limit of ratio: 2/pi = 0.6366  -> power penalty 10log10(pi/2) = 1.961 dB
+ rate 0.1: SNR needed soft  -8.28 dB, hard  -6.40 dB, gap 1.88 dB
+ rate 0.5: SNR needed soft   0.19 dB, hard   1.77 dB, gap 1.59 dB
+ rate 0.8: SNR needed soft   4.08 dB, hard   5.41 dB, gap 1.33 dB
+
+Part 2: Gaussian location Y ~ N(theta, 1); Fisher info of T = 1[Y > c] relative to I_Y(theta) = 1
+  |c - theta| = 0.0:  I_T / I_Y = 0.6366
+  |c - theta| = 0.5:  I_T / I_Y = 0.5810
+  |c - theta| = 1.0:  I_T / I_Y = 0.4386
+  |c - theta| = 1.5:  I_T / I_Y = 0.2691
+  |c - theta| = 2.0:  I_T / I_Y = 0.1311
+  |c - theta| = 3.0:  I_T / I_Y = 0.0146
+  3-level quantizer (gate cut g, confirm cut c), theta = 0, relative Fisher info:
+    cuts (-0.6, +0.6) -> 0.8098
+    cuts (-1.0, +1.0) -> 0.7381
+    cuts (-0.3, +1.5) -> 0.7469
+    cuts (+0.0, +2.0) -> 0.6958
+    optimal symmetric 3-level: cuts [-0.612  0.612] -> 0.8098
+
+Part 3a: single test, one LLR threshold. Equal-variance binormal, d' = 1, prior pi = 0.2, cost FP:FN = 2:1
+  Bayes risk with continuous y: 0.19649; with stored bit 1[y > 2.579]: identical 0.19649 (bit is sufficient for THIS decision)
+  costs move to 1:1 afterwards: re-threshold continuous y -> risk 0.18616; best rule from stored bit -> 0.19253 (+3.4%)
+
+Part 3b: fuse two conditionally independent readings y1, y2 (each d' = 1). TPR at fixed FPR
+  FPR=0.01: single=0.0924  soft LLR sum=0.1808  best hard AND=0.1514  best hard OR=0.1119
+  FPR=0.05: single=0.2595  soft LLR sum=0.4088  best hard AND=0.3538  best hard OR=0.3110
+  FPR=0.10: single=0.3891  soft LLR sum=0.5528  best hard AND=0.4887  best hard OR=0.4577
+  FPR=0.20: single=0.5629  soft LLR sum=0.7165  best hard AND=0.6514  best hard OR=0.6414
+  asymmetric quality d1=2.0 (verifier), d2=0.6 (gate reading):
+  FPR=0.01: verifier alone=0.3721  soft=0.4058  best AND=0.3757
+  FPR=0.05: verifier alone=0.6388  soft=0.6712  best AND=0.6401
+  FPR=0.10: verifier alone=0.7638  soft=0.7900  best AND=0.7642
+
+Part 3c: saturation (question design) is upstream of any threshold
+  offset a=0.0: P(p_yes > 0.9 | negative) = 0.014; ROC/AUC unchanged by monotone map, but with 4-decimal receipts/ties
+  offset a=3.0: P(p_yes > 0.9 | negative) = 0.789; ROC/AUC unchanged by monotone map, but with 4-decimal receipts/ties
+  offset a=5.0: P(p_yes > 0.9 | negative) = 0.997; ROC/AUC unchanged by monotone map, but with 4-decimal receipts/ties
+  offset a=0.0: AUC of 2-decimal-rounded P(yes) = 0.7607  (unrounded AUC = 0.7602); share of negatives at 1.00 = 0.000
+  offset a=3.0: AUC of 2-decimal-rounded P(yes) = 0.7559  (unrounded AUC = 0.7602); share of negatives at 1.00 = 0.011
+  offset a=5.0: AUC of 2-decimal-rounded P(yes) = 0.7026  (unrounded AUC = 0.7602); share of negatives at 1.00 = 0.384
+  offset a=7.0: AUC of 2-decimal-rounded P(yes) = 0.5201  (unrounded AUC = 0.7602); share of negatives at 1.00 = 0.956

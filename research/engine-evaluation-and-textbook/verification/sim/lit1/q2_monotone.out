@@ -1,0 +1,6 @@
+正确(⊥,U 都保持未定)            r: ⊥ -> U -> T  ==> verdict: U -> U -> SELLER   已知结论被推翻: False
+把缺回执当 false (CWA)        r: ⊥ -> U -> T  ==> verdict: BUYER -> U -> SELLER   已知结论被推翻: True
+把模型 unknown 当 false      r: ⊥ -> U -> T  ==> verdict: U -> BUYER -> SELLER   已知结论被推翻: True
+tau_yes=0.8, tau_no=0.8: 同时满足 P(yes)>=tau_yes 且 P(no)>=tau_no 的格点数 = 0
+tau_yes=0.2, tau_no=0.8: 同时满足 P(yes)>=tau_yes 且 P(no)>=tau_no 的格点数 = 1，例 (0.2, 0.8) 解码为 T
+tau_yes=0.2, tau_no=0.3: 同时满足 P(yes)>=tau_yes 且 P(no)>=tau_no 的格点数 = 66，例 (0.2, 0.3) 解码为 T

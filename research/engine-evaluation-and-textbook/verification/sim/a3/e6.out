@@ -1,0 +1,25 @@
+(a) P(reject by cost_check | n blind hits, true precision p)
+   n  p=0.60 p=0.67 p=0.75 p=0.80 p=0.90 p=1.00
+   1   0.400  0.330  0.250  0.200  0.100  0.000
+   2   0.640  0.551  0.438  0.360  0.190  0.000
+   3   0.352  0.255  0.156  0.104  0.028  0.000
+   4   0.525  0.401  0.262  0.181  0.052  0.000
+   5   0.663  0.532  0.367  0.263  0.081  0.000
+   6   0.456  0.313  0.169  0.099  0.016  0.000
+   7   0.580  0.422  0.244  0.148  0.026  0.000
+   8   0.685  0.524  0.321  0.203  0.038  0.000
+   9   0.517  0.342  0.166  0.086  0.008  0.000
+  10   0.618  0.432  0.224  0.121  0.013  0.000
+   blind P0: false_positives_allowed at p=0.8 = floor(18/4) - 4 = 0
+   blind V8: false_positives_allowed at p=0.8 = floor(22/4) - 5 = 0
+   blind V6: false_positives_allowed at p=0.8 = floor(26/4) - 5 = 1
+
+(a2) visible P0 38/7 + 39 TP at 75% marginal precision (+13 FP): 77/20 precision 0.7938, L2 72 -> 59
+
+(b) complete 2-group 100%-precision module with --min-support 3 -> archive entries: []
+    same module while incomplete -> ['SCOPE_CLOSURE_TARGET']
+    incomplete 2TP/1FP (66.7%) 2 groups -> []
+
+(c) one PURIFY lesson on a shared program id + two free-text residual paradigms -> {'goal_met': False, 'unrefined_purify_targets': 0, 'unclosed_scope_targets': 0, 'underexplored_paradigms': False, 'residual_paradigms': ['a', 'b'], 'may_claim_no_better_in_scope': True}
+    no lessons -> False
+    residual=2 cases (< support 3), no lessons, no targets -> True

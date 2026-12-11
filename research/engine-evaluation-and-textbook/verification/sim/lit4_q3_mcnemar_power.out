@@ -1,0 +1,51 @@
+== minimum fixes f (with h harms) for the exact McNemar / sign test to reject
+   h | one-sided a=.05 | one-sided a=.10 | two-sided a=.05 | two-sided a=.10
+   0 |               5 |               4 |               6 |               5   (net = f-h: [5, 4, 6, 5])
+   1 |               7 |               6 |               8 |               7   (net = f-h: [6, 5, 7, 6])
+   2 |               9 |               7 |              10 |               9   (net = f-h: [7, 5, 8, 7])
+   3 |              10 |               9 |              12 |              10   (net = f-h: [7, 6, 9, 7])
+   4 |              12 |              10 |              13 |              12   (net = f-h: [8, 6, 9, 8])
+   5 |              13 |              12 |              15 |              13   (net = f-h: [8, 7, 10, 8])
+   6 |              15 |              13 |              17 |              15   (net = f-h: [9, 7, 11, 9])
+   p-values for the deterministic case f=4 TP gained, h=1 FP added: one-sided 0.1875, two-sided 0.3750
+   recall-only McNemar (positives only, h=0): f=4 one-sided p=0.0625, f=5 p=0.0312
+
+== calibration of the 95% percentile bootstrap on recall under a fair-coin null (D discordant positives)
+   D= 2: bootstrap two-sided rejection rate 0.000 | exact sign test (two-sided a=.05) 0.000
+   D= 3: bootstrap two-sided rejection rate 0.000 | exact sign test (two-sided a=.05) 0.000
+   D= 4: bootstrap two-sided rejection rate 0.119 | exact sign test (two-sided a=.05) 0.000
+   D= 5: bootstrap two-sided rejection rate 0.069 | exact sign test (two-sided a=.05) 0.000
+   D= 6: bootstrap two-sided rejection rate 0.033 | exact sign test (two-sided a=.05) 0.031
+   D= 8: bootstrap two-sided rejection rate 0.077 | exact sign test (two-sided a=.05) 0.008
+   D=10: bootstrap two-sided rejection rate 0.028 | exact sign test (two-sided a=.05) 0.021
+   D=16: bootstrap two-sided rejection rate 0.045 | exact sign test (two-sided a=.05) 0.021
+
+== power under random realisation on the blind set (parent = P0 check TP18 FN26 FP4 TN176), 4000 reps
+-- true +4 TP (+9.09pp recall) and +1 FP (expected)
+   power exact McNemar (all cases, one-sided): a=.05 0.173 | a=.10 0.298
+   power exact McNemar (positives only = recall, one-sided): a=.05 0.372 | a=.10 0.585
+   bootstrap verdicts: {'EXPANDS': 0.349, 'INDISTINGUISHABLE': 0.42, 'TRADEOFF': 0.231}
+   P(gate passes: verdict != CONTRACTS and cost not worse; gap check not modelled) = 0.826
+-- true +4 TP and 0 FP
+   power exact McNemar (all cases, one-sided): a=.05 0.365 | a=.10 0.583
+   power exact McNemar (positives only = recall, one-sided): a=.05 0.365 | a=.10 0.583
+   bootstrap verdicts: {'EXPANDS': 0.575, 'INDISTINGUISHABLE': 0.425}
+   P(gate passes: verdict != CONTRACTS and cost not worse; gap check not modelled) = 1.000
+-- true +8 TP and +2 FP
+   power exact McNemar (all cases, one-sided): a=.05 0.483 | a=.10 0.652
+   power exact McNemar (positives only = recall, one-sided): a=.05 0.932 | a=.10 0.980
+   bootstrap verdicts: {'EXPANDS': 0.493, 'INDISTINGUISHABLE': 0.021, 'TRADEOFF': 0.485}
+   P(gate passes: verdict != CONTRACTS and cost not worse; gap check not modelled) = 0.882
+-- null: +2 TP / -2 TP, +1 FP / -1 FP (zero expected net)
+   power exact McNemar (all cases, one-sided): a=.05 0.010 | a=.10 0.029
+   power exact McNemar (positives only = recall, one-sided): a=.05 0.004 | a=.10 0.017
+   bootstrap verdicts: {'CONTRACTS': 0.033, 'EXPANDS': 0.015, 'INDISTINGUISHABLE': 0.942, 'TRADEOFF': 0.009}
+   P(gate passes: verdict != CONTRACTS and cost not worse; gap check not modelled) = 0.580
+-- harmful: -2 TP and +1 FP
+   power exact McNemar (all cases, one-sided): a=.05 0.000 | a=.10 0.000
+   power exact McNemar (positives only = recall, one-sided): a=.05 0.000 | a=.10 0.000
+   bootstrap verdicts: {'CONTRACTS': 0.311, 'INDISTINGUISHABLE': 0.689}
+   P(gate passes: verdict != CONTRACTS and cost not worse; gap check not modelled) = 0.042
+
+-- deterministic +4TP +1FP on blind: precision 0.8182 -> 0.8148, recall 0.4091 -> 0.5000, cost delta -2
+   verdict over 500 bootstrap seeds: {'TRADEOFF': 0.95, 'INDISTINGUISHABLE': 0.05}

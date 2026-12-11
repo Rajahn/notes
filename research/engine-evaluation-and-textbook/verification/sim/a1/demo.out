@@ -1,0 +1,10 @@
+A1 live, outputs=[O1]      : O1 resolved value=false reasons=[] calls=0
+A2 live, outputs=[O1,O2]   : O1 resolved value=true reasons=[] | O2 resolved value=true reasons=[] calls=2
+A3 frozen w/ A2 receipts, [O1]: O1 resolved value=true reasons=[] calls=2
+A4 frozen w/o receipts,  [O1]: O1 resolved value=false reasons=[] calls=2
+B1 live gate-only          : gate resolved value=false reasons=[] jevCalls=1
+B2 live gate+confirm w/ B1 receipts: gate resolved value=false reasons=[] | confirm resolved value=true reasons=[] | confirm and not gate resolved value=true reasons=[] jevCalls=2
+   read measurement_id=f483e5b61b32 acquisition=RECEIPT
+   read measurement_id=f483e5b61b32 acquisition=DISPATCH
+B3 frozen strict replay    : confirm and not gate resolved value=true reasons=[] jevCalls=2
+B4 derived third decoder   : threw java.lang.IllegalArgumentException: conflicting frozen measurements

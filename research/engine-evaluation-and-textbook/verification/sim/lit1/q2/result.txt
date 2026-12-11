@@ -1,0 +1,3 @@
+s1_absent_unknown {'output:v': ('resolved', 'MANUAL', []), 'output:conj': ('unresolved', None, ['missing:inputs/a', 'choice_threshold:r'])}
+s2_absent_true {'output:v': ('resolved', 'BUYER', []), 'output:conj': ('unresolved', None, ['missing:inputs/a'])}
+s3_false_true {'output:v': ('resolved', 'BUYER', []), 'output:conj': ('resolved', False, [])}

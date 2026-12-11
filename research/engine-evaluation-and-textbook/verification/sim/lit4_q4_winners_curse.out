@@ -1,0 +1,22 @@
+== Model A: independent candidates, true recall r=0.3958, sigma=sqrt(r(1-r)/96)=0.0499
+   m | simulated E[max]-r | sigma*E[max of m N(0,1)] | sigma*sqrt(2 ln m) | in positives (sim)
+   10 |             0.0770 |                   0.0768 |             0.1071 |   7.39
+   50 |             0.1132 |                   0.1123 |             0.1396 |  10.87
+  200 |             0.1388 |                   0.1371 |             0.1625 |  13.32
+
+== Model B: candidates = parent + D coin-flip changes on positives (zero true effect)
+   D | m | simulated E[max gain] (pp) | sqrt(D)/96*E[maxN] (pp) | sqrt(D)/96*sqrt(2 ln m) (pp) | positives
+   4 |  10 |                       3.03 |                    3.21 |                         4.47 |  2.91
+   4 |  50 |                       4.08 |                    4.69 |                         5.83 |  3.92
+   4 | 200 |                       4.17 |                    5.72 |                         6.78 |  4.00
+   8 |  10 |                       4.41 |                    4.53 |                         6.32 |  4.24
+   8 |  50 |                       6.27 |                    6.63 |                         8.24 |  6.01
+   8 | 200 |                       7.38 |                    8.09 |                         9.59 |  7.09
+  16 |  10 |                       6.35 |                    6.41 |                         8.94 |  6.09
+  16 |  50 |                       9.13 |                    9.37 |                        11.65 |  8.77
+  16 | 200 |                      11.00 |                   11.44 |                        13.56 | 10.56
+
+== Model A in cost units: L2 = 2FP + FN on visible (96 pos, 354 neg), FP rate 7/354 for all candidates
+   m= 10: E[L] = 72.0, E[min_j L_j] = 61.3, optimism 10.7 cost units
+   m= 50: E[L] = 72.0, E[min_j L_j] = 56.7, optimism 15.3 cost units
+   m=200: E[L] = 72.0, E[min_j L_j] = 53.5, optimism 18.5 cost units

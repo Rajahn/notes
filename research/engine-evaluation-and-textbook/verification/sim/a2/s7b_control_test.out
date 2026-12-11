@@ -1,0 +1,4 @@
+kappa=0.0: control CONTESTED 23/38 (rate 0.60, 95% upper 0.739); RS 31/58 ; P(TP|RS)=0.773 ; p=1 -> suspects_beyond_it=False
+kappa=0.5: control CONTESTED 11/38 (rate 0.30, 95% upper 0.433); RS 40/58 ; P(TP|RS)=0.820 ; p=7.18e-05 -> suspects_beyond_it=True
+kappa=0.8: control CONTESTED 5/38 (rate 0.12, 95% upper 0.257); RS 44/58 ; P(TP|RS)=0.840 ; p=1.92e-15 -> suspects_beyond_it=True
+kappa=1.0: control CONTESTED 0/38 (rate 0.00, 95% upper 0.076); RS 48/58 ; P(TP|RS)=0.851 ; p=4.06e-44 -> suspects_beyond_it=True

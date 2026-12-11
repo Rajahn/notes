@@ -1,0 +1,91 @@
+Branch with net a TP, b FP lowers L = w_FP*FP + w_FN*FN  iff  w_FN*a > w_FP*b  iff  a/(a+b) > w_FP/(w_FP+w_FN)
+  w_FP:w_FN = 1:1 -> marginal precision threshold 1/2 = 0.5000
+  w_FP:w_FN = 2:1 -> marginal precision threshold 2/3 = 0.6667
+  w_FP:w_FN = 3:1 -> marginal precision threshold 3/4 = 0.7500
+  w_FP:w_FN = 4:1 -> marginal precision threshold 4/5 = 0.8000
+  w_FP:w_FN = 9:1 -> marginal precision threshold 9/10 = 0.9000
+  precision floor p <-> cost ratio p/(1-p): p=0.8 -> 4:1
+
+== P0 visible: TP=38 FP=7 FN=58 N_pos=96  precision=0.8444 recall=0.3958 L2=72
+  precision slack 0.2*TP-0.8*FP = 2 ; false_positives_allowed = floor(TP/4)-FP = 2
+  branches with marginal precision q=2/3 (0.667): absorbable new TP <= 10.00, new FP <= 5.00 -> TP_final 48.00, recall 0.5000; dL2 per TP = +0.000
+  branches with marginal precision q=7/10 (0.700): absorbable new TP <= 14.00, new FP <= 6.00 -> TP_final 52.00, recall 0.5417; dL2 per TP = -0.143
+  branches with marginal precision q=3/4 (0.750): absorbable new TP <= 30.00, new FP <= 10.00 -> TP_final 68.00, recall 0.7083; dL2 per TP = -0.333
+  branches with marginal precision q=39/50 (0.780): absorbable new TP <= 58.00, new FP <= 16.36 -> TP_final 96.00, recall 1.0000; dL2 per TP = -0.436 (capped: precision floor never binds before all N_pos are found)
+  integer example: k branches of 3TP/1FP (q=0.75, each dL2=-1): k_max=10 -> TP=68 FP=17 precision=0.8000 recall=0.7083 L2=62
+    ... adding 5 more such branches still lowers L2 to 57 but precision falls to 0.7905
+  target TP >= ceil(0.8*96) = 77 ; FP_total <= floor(TP/4)
+    TP_final=77: new TP=39, new FP<=12, min average marginal precision=13/17=0.7647
+    TP_final=78: new TP=40, new FP<=12, min average marginal precision=10/13=0.7692
+    TP_final=79: new TP=41, new FP<=12, min average marginal precision=41/53=0.7736
+    TP_final=80: new TP=42, new FP<=13, min average marginal precision=42/55=0.7636
+    TP_final=81: new TP=43, new FP<=13, min average marginal precision=43/56=0.7679
+    TP_final=82: new TP=44, new FP<=13, min average marginal precision=44/57=0.7719
+    TP_final=95: new TP=57, new FP<=16, min average marginal precision=57/73=0.7808
+    TP_final=96: new TP=58, new FP<=17, min average marginal precision=58/75=0.7733
+  lowest required average marginal precision over TP_final: TP_final=80, 42 new TP / <=13 new FP -> 0.7636
+    if PURIFY first removes 2 parent FP: at TP_final=77 new FP <= 14 -> min marginal precision 0.7358
+    if PURIFY first removes 4 parent FP: at TP_final=77 new FP <= 16 -> min marginal precision 0.7091
+
+== P0 check: TP=18 FP=4 FN=26 N_pos=44  precision=0.8182 recall=0.4091 L2=34
+  precision slack 0.2*TP-0.8*FP = 2/5 ; false_positives_allowed = floor(TP/4)-FP = 0
+  branches with marginal precision q=2/3 (0.667): absorbable new TP <= 2.00, new FP <= 1.00 -> TP_final 20.00, recall 0.4545; dL2 per TP = +0.000
+  branches with marginal precision q=7/10 (0.700): absorbable new TP <= 2.80, new FP <= 1.20 -> TP_final 20.80, recall 0.4727; dL2 per TP = -0.143
+  branches with marginal precision q=3/4 (0.750): absorbable new TP <= 6.00, new FP <= 2.00 -> TP_final 24.00, recall 0.5455; dL2 per TP = -0.333
+  branches with marginal precision q=39/50 (0.780): absorbable new TP <= 15.60, new FP <= 4.40 -> TP_final 33.60, recall 0.7636; dL2 per TP = -0.436
+  integer example: k branches of 3TP/1FP (q=0.75, each dL2=-1): k_max=2 -> TP=24 FP=6 precision=0.8000 recall=0.5455 L2=32
+    ... adding 5 more such branches still lowers L2 to 27 but precision falls to 0.7800
+  target TP >= ceil(0.8*44) = 36 ; FP_total <= floor(TP/4)
+    TP_final=36: new TP=18, new FP<=5, min average marginal precision=18/23=0.7826
+    TP_final=37: new TP=19, new FP<=5, min average marginal precision=19/24=0.7917
+    TP_final=38: new TP=20, new FP<=5, min average marginal precision=4/5=0.8000
+    TP_final=39: new TP=21, new FP<=5, min average marginal precision=21/26=0.8077
+    TP_final=40: new TP=22, new FP<=6, min average marginal precision=11/14=0.7857
+    TP_final=41: new TP=23, new FP<=6, min average marginal precision=23/29=0.7931
+    TP_final=43: new TP=25, new FP<=6, min average marginal precision=25/31=0.8065
+    TP_final=44: new TP=26, new FP<=7, min average marginal precision=26/33=0.7879
+  lowest required average marginal precision over TP_final: TP_final=36, 18 new TP / <=5 new FP -> 0.7826
+    if PURIFY first removes 2 parent FP: at TP_final=36 new FP <= 7 -> min marginal precision 0.7200
+    if PURIFY first removes 4 parent FP: at TP_final=36 new FP <= 9 -> min marginal precision 0.6667
+
+== V6 visible (reference): TP=49 FP=7 FN=47 N_pos=96  precision=0.8750 recall=0.5104 L2=61
+  precision slack 0.2*TP-0.8*FP = 21/5 ; false_positives_allowed = floor(TP/4)-FP = 5
+  branches with marginal precision q=2/3 (0.667): absorbable new TP <= 21.00, new FP <= 10.50 -> TP_final 70.00, recall 0.7292; dL2 per TP = +0.000
+  branches with marginal precision q=7/10 (0.700): absorbable new TP <= 29.40, new FP <= 12.60 -> TP_final 78.40, recall 0.8167; dL2 per TP = -0.143
+  branches with marginal precision q=3/4 (0.750): absorbable new TP <= 47.00, new FP <= 15.67 -> TP_final 96.00, recall 1.0000; dL2 per TP = -0.333 (capped: precision floor never binds before all N_pos are found)
+  branches with marginal precision q=39/50 (0.780): absorbable new TP <= 47.00, new FP <= 13.26 -> TP_final 96.00, recall 1.0000; dL2 per TP = -0.436 (capped: precision floor never binds before all N_pos are found)
+  integer example: k branches of 3TP/1FP (q=0.75, each dL2=-1): k_max=15 -> TP=94 FP=22 precision=0.8103 recall=0.9792 L2=46
+  target TP >= ceil(0.8*96) = 77 ; FP_total <= floor(TP/4)
+    TP_final=77: new TP=28, new FP<=12, min average marginal precision=7/10=0.7000
+    TP_final=78: new TP=29, new FP<=12, min average marginal precision=29/41=0.7073
+    TP_final=79: new TP=30, new FP<=12, min average marginal precision=5/7=0.7143
+    TP_final=80: new TP=31, new FP<=13, min average marginal precision=31/44=0.7045
+    TP_final=81: new TP=32, new FP<=13, min average marginal precision=32/45=0.7111
+    TP_final=82: new TP=33, new FP<=13, min average marginal precision=33/46=0.7174
+    TP_final=95: new TP=46, new FP<=16, min average marginal precision=23/31=0.7419
+    TP_final=96: new TP=47, new FP<=17, min average marginal precision=47/64=0.7344
+  lowest required average marginal precision over TP_final: TP_final=77, 28 new TP / <=12 new FP -> 0.7000
+    if PURIFY first removes 2 parent FP: at TP_final=77 new FP <= 14 -> min marginal precision 0.6667
+    if PURIFY first removes 4 parent FP: at TP_final=77 new FP <= 16 -> min marginal precision 0.6364
+
+== V8 visible: TP=41 FP=8 FN=55 N_pos=96  precision=0.8367 recall=0.4271 L2=71
+  precision slack 0.2*TP-0.8*FP = 9/5 ; false_positives_allowed = floor(TP/4)-FP = 2
+  branches with marginal precision q=2/3 (0.667): absorbable new TP <= 9.00, new FP <= 4.50 -> TP_final 50.00, recall 0.5208; dL2 per TP = +0.000
+  branches with marginal precision q=7/10 (0.700): absorbable new TP <= 12.60, new FP <= 5.40 -> TP_final 53.60, recall 0.5583; dL2 per TP = -0.143
+  branches with marginal precision q=3/4 (0.750): absorbable new TP <= 27.00, new FP <= 9.00 -> TP_final 68.00, recall 0.7083; dL2 per TP = -0.333
+  branches with marginal precision q=39/50 (0.780): absorbable new TP <= 55.00, new FP <= 15.51 -> TP_final 96.00, recall 1.0000; dL2 per TP = -0.436 (capped: precision floor never binds before all N_pos are found)
+  integer example: k branches of 3TP/1FP (q=0.75, each dL2=-1): k_max=9 -> TP=68 FP=17 precision=0.8000 recall=0.7083 L2=62
+    ... adding 5 more such branches still lowers L2 to 57 but precision falls to 0.7905
+  target TP >= ceil(0.8*96) = 77 ; FP_total <= floor(TP/4)
+    TP_final=77: new TP=36, new FP<=11, min average marginal precision=36/47=0.7660
+    TP_final=78: new TP=37, new FP<=11, min average marginal precision=37/48=0.7708
+    TP_final=79: new TP=38, new FP<=11, min average marginal precision=38/49=0.7755
+    TP_final=80: new TP=39, new FP<=12, min average marginal precision=13/17=0.7647
+    TP_final=81: new TP=40, new FP<=12, min average marginal precision=10/13=0.7692
+    TP_final=82: new TP=41, new FP<=12, min average marginal precision=41/53=0.7736
+    TP_final=95: new TP=54, new FP<=15, min average marginal precision=18/23=0.7826
+    TP_final=96: new TP=55, new FP<=16, min average marginal precision=55/71=0.7746
+  lowest required average marginal precision over TP_final: TP_final=80, 39 new TP / <=12 new FP -> 0.7647
+    if PURIFY first removes 2 parent FP: at TP_final=77 new FP <= 13 -> min marginal precision 0.7347
+    if PURIFY first removes 4 parent FP: at TP_final=77 new FP <= 15 -> min marginal precision 0.7059
+

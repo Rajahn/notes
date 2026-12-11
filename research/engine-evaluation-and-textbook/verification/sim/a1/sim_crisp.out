@@ -1,0 +1,18 @@
+S1 AND-of-cues (d=2, negatives carry each cue w.p. .15)
+   I(H;cont)=0.5037 bits  max I(H;bool cells)=0.4458  max I(H;ternary cells)=0.5021
+   cont : R@P80= 0.605   min L2/450=  66.5
+   bool : R@P80= 0.569   min L2/450=  67.9
+   bool*: R@P80= 0.569   min L2/450=  67.9
+   tern*: R@P80= 0.544   min L2/450=  68.2
+S2 OR-of-mechanisms (d=2)
+   I(H;cont)=0.4453 bits  max I(H;bool cells)=0.2786  max I(H;ternary cells)=0.3220
+   cont : R@P80= 0.443   min L2/450=  73.6
+   bool : R@P80= 0.430   min L2/450=  74.5
+   bool*: R@P80= 0.430   min L2/450=  74.5
+   tern*: R@P80= 0.430   min L2/450=  74.5
+S3 two correlated probes of one cue (mu=1.6, rho_neg=.683, rho_pos=.3)
+   I(H;cont)=0.4739 bits  max I(H;bool cells)=0.3647  max I(H;ternary cells)=0.4186
+   cont : R@P80= 0.513   min L2/450=  70.3
+   bool : R@P80= 0.485   min L2/450=  71.3
+   bool*: R@P80= 0.485   min L2/450=  71.3
+   tern*: R@P80= 0.434   min L2/450=  72.0

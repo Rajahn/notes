@@ -1,0 +1,33 @@
+Q3.1 coverage TP(S)=|U A_i|, FP(S)=|U B_i|: submodularity violations in 300 random 4-module systems: 0
+Q3.2 precision, modules m1={n1}, m2={p1}, x={p2}:
+   prec(['m2']) = 1
+   prec(['m2', 'x']) = 1
+   prec(['m1', 'm2']) = 1/2
+   prec(['m1', 'm2', 'x']) = 2/3
+   prec(['m1']) = 0
+   prec(['m1', 'x']) = 1/2
+   gain of x at S={m2}: 0 ; at T={m1,m2}: 1/6  -> larger gain at superset: NOT submodular
+   gain of x at S={m1}: 1/2 ; at T={m1,m2}: 1/6  -> smaller gain at superset: NOT supermodular
+   monotone? prec({m2})=1 > prec({m2,m1})=1/2 -> NOT monotone
+Q3.3 incremental (sequential) marginals: parent 38/7 + increments (4,1),(8,2),(12,3) ->
+   after +4/1: precision 0.8400 (>= min(parent, 0.8))
+   after +8/2: precision 0.8333 (>= min(parent, 0.8))
+   after +12/3: precision 0.8267 (>= min(parent, 0.8))
+Q3.4 independent-hit counterexample: A1 = 8TP/2FP (0.800), A2 = same 8 TP / 2 other FP (0.800) -> union 8 TP / 4 FP = 0.6667
+   on top of P0 (38/7): C1 alone fires 20TP/2FP (0.909), C2 alone 20TP/3FP (0.870) measured standalone;
+   ['C1', 'P0']     TP=46 FP=9 precision=0.8364
+   ['C2', 'P0']     TP=46 FP=10 precision=0.8214
+   ['C1', 'C2', 'P0'] TP=46 FP=12 precision=0.7931
+Q3.5 leave-one-out (ablate) marginals: B1 unique 4 TP/1 FP (0.80), B2 unique 4 TP/1 FP (0.80); union 8/7 = 0.5333
+Q3.6 AND purification m^G (m: 8TP/10FP): TP and FP after adding guards
+   []               TP=8 FP=10
+   ['g1']           TP=7 FP=7
+   ['g2']           TP=7 FP=6
+   ['g3']           TP=8 FP=8
+   ['g1', 'g2']     TP=6 FP=3
+   ['g1', 'g3']     TP=7 FP=7
+   ['g2', 'g3']     TP=7 FP=4
+   ['g1', 'g2', 'g3'] TP=6 FP=3
+   removed_FP(G) = |U_j (B_m minus pass_j)|: submodular violations: None
+   lost_TP(G) likewise coverage: submodular violations: None
+   => remaining TP(G)=|A_m|-lost_TP(G) is monotone non-increasing and supermodular

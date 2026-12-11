@@ -1,0 +1,43 @@
+== S6.1 a minibatch acceptance gate: accept iff the candidate fixes more cases than it breaks ==
+  b=  3: pass good 0.208, neutral 0.129, harmful 0.074; P(good | passed, equal priors) = 0.507
+  b= 10: pass good 0.464, neutral 0.275, harmful 0.135; P(good | passed, equal priors) = 0.531
+  b= 24: pass good 0.663, neutral 0.365, harmful 0.133; P(good | passed, equal priors) = 0.571
+  b=100: pass good 0.919, neutral 0.436, harmful 0.043; P(good | passed, equal priors) = 0.657
+  b=300: pass good 0.995, neutral 0.463, harmful 0.003; P(good | passed, equal priors) = 0.681
+  b=3, good candidate: P(no case changes at all) = 0.705
+  hand check, b=3 neutral: P(tie) = 0.7425, P(pass) = (1 - tie)/2 = 0.1287
+
+== S6.2 instance-wise frontier weights under 0/1 scores ==
+  3000 random score matrices: weight != (#correct + #nobody-correct) in 0 cases
+  example: 10 instances, nobody solves 6; candidates with 3 and 1 correct get weights 9 and 7 -> sampling ratio 1.29 instead of 3.00
+
+== S6.3 an AND guard under four-state values ==
+  outside the hit set (A not known-true): 14 triples change `A or B` itself
+    A=A B=F G=F : A -> F
+    A=A B=F G=U : A -> U
+    A=A B=F G=E : A -> E
+    A=A B=A G=U : A -> U
+    A=A B=A G=E : A -> E
+    A=A B=U G=E : U -> E
+    A=U B=F G=F : U -> F
+    A=U B=F G=E : U -> E
+    A=U B=A G=F : U -> A
+    A=U B=A G=E : U -> E
+    A=U B=U G=E : U -> E
+    A=E B=F G=F : E -> F
+    A=E B=A G=F : E -> A
+    A=E B=U G=F : E -> U
+  after $default(if_unknown: true): 14 triples change the output
+  of which true<->false flips: ['A=U B=F G=F: T->F']
+  with known values only, changes outside the hit set: []
+
+== S6.4 a conditional repetition bound (attempts per exposed condition) ==
+  n=5 conditions, failure budget 0.1, success probability >= 0.3: m >= 11 attempts each (55 in total)
+  n=5 conditions, failure budget 0.1, success probability >= 0.1: m >= 38 attempts each (190 in total)
+  n=10 conditions, failure budget 0.05, success probability >= 0.3: m >= 15 attempts each (150 in total)
+
+== S6.5 what a frozen receipt store removes from the cost of one iteration ==
+  text-evolution loop, full re-evaluation: 300 paid calls to score one candidate on 300 cases
+  frozen replay, candidate needs no new reading: 0 paid calls to score one candidate on 300 cases
+  frozen replay, guard read on 15 firing cases: 15 paid calls to score one candidate on 300 cases
+  frozen replay, routed special read on 45 carrier cases: 45 paid calls to score one candidate on 300 cases

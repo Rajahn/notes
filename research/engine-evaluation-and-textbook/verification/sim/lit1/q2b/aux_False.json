@@ -1,0 +1,174 @@
+{
+ "program": {
+  "authoring": "v5-author/1",
+  "dsl": "5",
+  "id": "agree-probe",
+  "inputs": {
+   "d": "Text"
+  },
+  "effects": {
+   "c": {
+    "$read": "jev@1",
+    "binding": {
+     "request": {
+      "model": "example-model@1",
+      "questions": {
+       "c": {
+        "type": "choice",
+        "instructions": "判断 c",
+        "criteria": {
+         "yes": "是",
+         "no": "否",
+         "unknown": "无法判断"
+        }
+       }
+      },
+      "state": {
+       "d": {
+        "$expr": "=inputs.d"
+       }
+      }
+     },
+     "decode": {
+      "mode": "yes_no_at_least@1",
+      "thresholds": {
+       "tau_yes": 0.8,
+       "tau_no": 0.8
+      }
+     }
+    },
+    "returns": "Bool"
+   },
+   "y": {
+    "$read": "jev@1",
+    "binding": {
+     "request": {
+      "model": "example-model@1",
+      "questions": {
+       "y": {
+        "type": "choice",
+        "instructions": "判断 y",
+        "criteria": {
+         "yes": "是",
+         "no": "否",
+         "unknown": "无法判断"
+        }
+       }
+      },
+      "state": {
+       "d": {
+        "$expr": "=inputs.d"
+       }
+      }
+     },
+     "decode": {
+      "mode": "yes_no_at_least@1",
+      "thresholds": {
+       "tau_yes": 0.8,
+       "tau_no": 0.8
+      }
+     }
+    },
+    "returns": "Bool"
+   },
+   "n": {
+    "$read": "jev@1",
+    "binding": {
+     "request": {
+      "model": "example-model@1",
+      "questions": {
+       "n": {
+        "type": "choice",
+        "instructions": "判断 n",
+        "criteria": {
+         "yes": "是",
+         "no": "否",
+         "unknown": "无法判断"
+        }
+       }
+      },
+      "state": {
+       "d": {
+        "$expr": "=inputs.d"
+       }
+      }
+     },
+     "decode": {
+      "mode": "yes_no_at_least@1",
+      "thresholds": {
+       "tau_yes": 0.8,
+       "tau_no": 0.8
+      }
+     }
+    },
+    "returns": "Bool"
+   }
+  },
+  "decisions": {
+   "v": {
+    "$expr": {
+     "$if": "=effects.c",
+     "then": "=effects.y",
+     "else": "=effects.n"
+    },
+    "type": "Bool"
+   }
+  },
+  "outputs": {
+   "v": {
+    "type": "Bool",
+    "value": "=decisions.v"
+   }
+  }
+ },
+ "inputs": {
+  "d": "案例"
+ },
+ "raw_scores": [
+  {
+   "port": "inline:/effects/c/expr",
+   "required": {
+    "arg_a77816e860a53368": "案例"
+   },
+   "answers": {
+    "c": {
+     "probabilities": {
+      "yes": 0.4,
+      "no": 0.4,
+      "unknown": 0.2
+     }
+    }
+   }
+  },
+  {
+   "port": "inline:/effects/y/expr",
+   "required": {
+    "arg_a77816e860a53368": "案例"
+   },
+   "answers": {
+    "y": {
+     "probabilities": {
+      "yes": 0.9,
+      "no": 0.05,
+      "unknown": 0.05
+     }
+    }
+   }
+  },
+  {
+   "port": "inline:/effects/n/expr",
+   "required": {
+    "arg_a77816e860a53368": "案例"
+   },
+   "answers": {
+    "n": {
+     "probabilities": {
+      "yes": 0.9,
+      "no": 0.05,
+      "unknown": 0.05
+     }
+    }
+   }
+  }
+ ]
+}

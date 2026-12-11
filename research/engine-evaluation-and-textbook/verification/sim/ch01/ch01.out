@@ -1,0 +1,79 @@
+== 1 三值真值表，并核对"逐联结词=全部补全一致才取值" ==
+  and [('T', 'T', 'T'), ('T', 'F', 'F'), ('T', 'U', 'U'), ('F', 'T', 'F'), ('F', 'F', 'F'), ('F', 'U', 'F'), ('U', 'T', 'U'), ('U', 'F', 'F'), ('U', 'U', 'U')]
+   与补全一致性不符格数: 0
+  or [('T', 'T', 'T'), ('T', 'F', 'T'), ('T', 'U', 'T'), ('F', 'T', 'T'), ('F', 'F', 'F'), ('F', 'U', 'U'), ('U', 'T', 'T'), ('U', 'F', 'U'), ('U', 'U', 'U')]
+   与补全一致性不符格数: 0
+  not [('T', 'F'), ('F', 'T'), ('U', 'U')]
+== 2 八案例，用仓库 objective.classify 记账（w_FP=2, w_FN=1） ==
+  保留未决(Kleene)                 输出=TTUUUFFF TP=2 FP=0 FN=2 未决=3 精确率=1 召回=1/2 L=4
+  未知一律当否                       输出=TTTFTFFF TP=3 FP=1 FN=1 未决=0 精确率=3/4 召回=3/4 L=3
+  只B未知当是(D未知保留)                输出=TTFUFFFF TP=2 FP=0 FN=2 未决=1 精确率=1 召回=1/2 L=2
+  出口 $default if_unknown:true  输出=TTTTTFFF TP=4 FP=1 FN=0 未决=0 精确率=4/5 召回=1 L=2
+  出口 $default if_unknown:false 输出=TTFFFFFF TP=2 FP=0 FN=2 未决=0 精确率=1 召回=1/2 L=2
+  只看已解析案例的精确率(Kleene): TP=2 FP=0 → 1
+  吸收元定值的案例(另一事实无需知道): [6, 7, 8]
+== 3 (D=T,B=U) 格与出口未决池 ==
+  8例格: 案3(+),案5(-): {'liable': 2, 'not_liable': 1, 'unresolved': 3}
+  8例出口未决池 案3,4(+),案5(-): q= 2/3 {'liable': 2, 'not_liable': 2, 'unresolved': 4}
+  q=1/2 每例: 判责 1 不判责 1/2 未决 3/2
+  q=2/3 每例: 判责 2/3 不判责 2/3 未决 4/3
+  q=3/4 每例: 判责 1/2 不判责 3/4 未决 5/4
+== 4 单调性：Kleene 已定值在所有补全下不变；内层 $default 会翻转 ==
+  案1 D=T B=F Kleene=T 补全结果集=['T'] | 内层B默认真=T 补全结果集=['T']
+  案2 D=T B=F Kleene=T 补全结果集=['T'] | 内层B默认真=T 补全结果集=['T']
+  案3 D=T B=U Kleene=U 补全结果集=['F', 'T'] | 内层B默认真=F 补全结果集=['F', 'T']
+  案4 D=U B=F Kleene=U 补全结果集=['F', 'T'] | 内层B默认真=U 补全结果集=['F', 'T']
+  案5 D=T B=U Kleene=U 补全结果集=['F', 'T'] | 内层B默认真=F 补全结果集=['F', 'T']
+  案6 D=T B=T Kleene=F 补全结果集=['F'] | 内层B默认真=F 补全结果集=['F']
+  案7 D=U B=T Kleene=F 补全结果集=['F'] | 内层B默认真=F 补全结果集=['F']
+  案8 D=F B=U Kleene=F 补全结果集=['F'] | 内层B默认真=F 补全结果集=['F']
+== 5 定理2: (c and X) or (not c and X)；read-once 穷举检验 ==
+  Kleene: U  补全: ['T', 'T']
+  b or not b, b=U: U
+  三变量、至多3个叶子: read-once 公式数=438 赋值数=10818 不完备次数=0
+                         非read-once 公式数=1368 赋值数=11016 不完备次数=972
+  补全枚举次数 2^k: k=10 → 1024  k=20 → 1048576
+== 6 引擎四态（按 semantics.md 规则）==
+  投影到 Kleene 后 and/or 不一致格数 (共 50): 0
+  文档例: e and F=F, T and u=u, u and a=u, a or e=e, not a=a, e or T=T, a or u=u
+  分配律 x=u,y=T,z=e: 左 u  右 e
+  吸收律 x=u,y=e: x and (x or y)= e  x= u
+  $if u then e else F = u  ; u and e = e
+  分配律：赋值 125 组，投影后不等 0，状态标签不等 6，出口层不等 4（其中不含 error 的 0）：uTe ueT aTe aeT
+  吸收律：赋值 25 组，投影后不等 0，状态标签不等 3，出口层不等 2（其中不含 error 的 0）：ue ae
+  $if c then y else F 与 c and y：赋值 25 组，投影后不等 0，状态标签不等 3，出口层不等 2（其中不含 error 的 0）：ue ae
+  $default(u and a, if_unknown:T)= T  u→T: a  u→F: F
+  $default(x, if_unknown:T): x=u → T ; x=F → F
+== 7 练习 L1 八个表达式 ==
+  e and false                              现值=F  细化后可能值=['F']
+  true and u                               现值=u  细化后可能值=['F', 'T', 'u']
+  a or e                                   现值=e  细化后可能值=['F', 'T', 'a', 'e']
+  not a                                    现值=a  细化后可能值=['F', 'T', 'a']
+  $if u then X else X (X=true)             现值=T  细化后可能值=['T']
+  $default(u and a, if_unknown:true)       现值=T  细化后可能值=['F', 'T', 'a']
+  $if u then true else false               现值=u  细化后可能值=['F', 'T', 'u']
+  $default(e or u, if_unknown:false)       现值=e  细化后可能值=['F', 'T', 'e']
+  #6 只细化 u→T: a
+== 8 练习 L2：追加两例 (D=T,B=U,有责) ==
+  保留未决(Kleene)                 输出=TTUUUFFFUU TP=2 FP=0 FN=4 未决=5 精确率=1 召回=1/3 L=6
+  未知一律当否                       输出=TTTFTFFFTT TP=5 FP=1 FN=1 未决=0 精确率=5/6 召回=5/6 L=3
+  只B未知当是(D未知保留)                输出=TTFUFFFFFF TP=2 FP=0 FN=4 未决=1 精确率=1 召回=1/3 L=4
+  出口 $default if_unknown:true  输出=TTTTTFFFTT TP=6 FP=1 FN=0 未决=0 精确率=6/7 召回=1 L=2
+  出口 $default if_unknown:false 输出=TTFFFFFFFF TP=2 FP=0 FN=4 未决=0 精确率=1 召回=1/3 L=4
+  格(案3,5,9,10): q= 3/4 {'liable': 2, 'not_liable': 3, 'unresolved': 5}
+  w_FP:w_FN=1:1  每例 判责=1/4 不判责=3/4 保本点=1/2 判责更优=True
+  w_FP:w_FN=2:1  每例 判责=1/2 不判责=3/4 保本点=2/3 判责更优=True
+  w_FP:w_FN=3:1  每例 判责=3/4 不判责=3/4 保本点=3/4 判责更优=False
+  w_FP:w_FN=4:1  每例 判责=1 不判责=3/4 保本点=4/5 判责更优=False
+  2:1 下转人工保本价 c_M < min(2(1-q), q) = 1/2
+  10例出口未决池 案3,4,9,10(+),5(-): q= 4/5 {'liable': 2, 'not_liable': 4, 'unresolved': 6}
+== 9 练习 L3：假设 $default 触发 9 例中 7 正 2 负 ==
+  ΔL = 2b - a = -3  边际精确率 = 7/9 0.7777777777777778
+  7/9 单侧95% Clopper-Pearson 下界 = 0.450
+  P0 visible 38/7 → 加上后 精确率 5/6=0.833 召回 15/32=0.469
+  真实 q=2/3 时 9 例中正例 ≥7 的概率 = 0.377
+== 10 陷阱3：B 的读取在全部 8 例上调用失败(error)；案 8 由 D=F 吸收 ==
+  引擎值: ['e', 'e', 'e', 'e', 'e', 'e', 'e', 'F']
+  引擎(error 不回退)              TP=0 FP=0 FN=4 技术失败=7 未决=0 L=10
+  若 error 也回退成 false         TP=0 FP=0 FN=4 技术失败=0 未决=0 L=4
+  若 error 也回退成 true          TP=4 FP=3 FN=0 技术失败=0 未决=0 L=6

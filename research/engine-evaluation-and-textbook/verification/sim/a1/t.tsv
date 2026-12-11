@@ -1,0 +1,225 @@
+not_T	RESOLVED	known:false
+id_T	RESOLVED	known:true
+and_TT	RESOLVED	known:true
+or_TT	RESOLVED	known:true
+eq_TT	RESOLVED	known:true
+ifdiff_TT	RESOLVED	known:true
+ifsame_TT	RESOLVED	known:true
+first_TT	RESOLVED	known:P1
+firstagree_TT	RESOLVED	known:P
+and_TF	RESOLVED	known:false
+or_TF	RESOLVED	known:true
+eq_TF	RESOLVED	known:false
+ifdiff_TF	RESOLVED	known:false
+ifsame_TF	RESOLVED	known:false
+first_TF	RESOLVED	known:P1
+firstagree_TF	RESOLVED	known:P
+and_TU	UNRESOLVED	unknown:[u2]
+or_TU	RESOLVED	known:true
+eq_TU	UNRESOLVED	unknown:[u2]
+ifdiff_TU	UNRESOLVED	unknown:[u2]
+ifsame_TU	UNRESOLVED	unknown:[u2]
+first_TU	RESOLVED	known:P1
+firstagree_TU	RESOLVED	known:P
+and_TA	UNRESOLVED	absent:[missing:inputs/a2]
+or_TA	RESOLVED	known:true
+eq_TA	UNRESOLVED	absent:[missing:inputs/a2]
+ifdiff_TA	UNRESOLVED	absent:[missing:inputs/a2]
+ifsame_TA	UNRESOLVED	absent:[missing:inputs/a2]
+first_TA	RESOLVED	known:P1
+firstagree_TA	RESOLVED	known:P
+and_TE	ERROR	error:[arithmetic_domain:div]
+or_TE	RESOLVED	known:true
+eq_TE	ERROR	error:[arithmetic_domain:div]
+ifdiff_TE	ERROR	error:[arithmetic_domain:div]
+ifsame_TE	ERROR	error:[arithmetic_domain:div]
+first_TE	RESOLVED	known:P1
+firstagree_TE	RESOLVED	known:P
+defU_T	RESOLVED	known:true
+defA_T	RESOLVED	known:true
+defUA_T	RESOLVED	known:true
+not_F	RESOLVED	known:true
+id_F	RESOLVED	known:false
+and_FT	RESOLVED	known:false
+or_FT	RESOLVED	known:true
+eq_FT	RESOLVED	known:false
+ifdiff_FT	RESOLVED	known:true
+ifsame_FT	RESOLVED	known:true
+first_FT	RESOLVED	known:P2
+firstagree_FT	RESOLVED	known:P
+and_FF	RESOLVED	known:false
+or_FF	RESOLVED	known:false
+eq_FF	RESOLVED	known:true
+ifdiff_FF	RESOLVED	known:true
+ifsame_FF	RESOLVED	known:false
+first_FF	RESOLVED	known:O
+firstagree_FF	RESOLVED	known:P
+and_FU	RESOLVED	known:false
+or_FU	UNRESOLVED	unknown:[u2]
+eq_FU	UNRESOLVED	unknown:[u2]
+ifdiff_FU	RESOLVED	known:true
+ifsame_FU	UNRESOLVED	unknown:[u2]
+first_FU	UNRESOLVED	unknown:[u2]
+firstagree_FU	RESOLVED	known:P
+and_FA	RESOLVED	known:false
+or_FA	UNRESOLVED	absent:[missing:inputs/a2]
+eq_FA	UNRESOLVED	absent:[missing:inputs/a2]
+ifdiff_FA	RESOLVED	known:true
+ifsame_FA	UNRESOLVED	absent:[missing:inputs/a2]
+first_FA	UNRESOLVED	absent:[missing:inputs/a2]
+firstagree_FA	RESOLVED	known:P
+and_FE	RESOLVED	known:false
+or_FE	ERROR	error:[arithmetic_domain:div]
+eq_FE	ERROR	error:[arithmetic_domain:div]
+ifdiff_FE	RESOLVED	known:true
+ifsame_FE	ERROR	error:[arithmetic_domain:div]
+first_FE	ERROR	error:[arithmetic_domain:div]
+firstagree_FE	RESOLVED	known:P
+defU_F	RESOLVED	known:false
+defA_F	RESOLVED	known:false
+defUA_F	RESOLVED	known:false
+not_U	UNRESOLVED	unknown:[u1]
+id_U	UNRESOLVED	unknown:[u1]
+and_UT	UNRESOLVED	unknown:[u1]
+or_UT	RESOLVED	known:true
+eq_UT	UNRESOLVED	unknown:[u1]
+ifdiff_UT	RESOLVED	known:true
+ifsame_UT	RESOLVED	known:true
+first_UT	UNRESOLVED	unknown:[u1]
+firstagree_UT	RESOLVED	known:P
+and_UF	RESOLVED	known:false
+or_UF	UNRESOLVED	unknown:[u1]
+eq_UF	UNRESOLVED	unknown:[u1]
+ifdiff_UF	UNRESOLVED	unknown:[u1]
+ifsame_UF	RESOLVED	known:false
+first_UF	UNRESOLVED	unknown:[u1]
+firstagree_UF	RESOLVED	known:P
+and_UU	UNRESOLVED	unknown:[u1, u2]
+or_UU	UNRESOLVED	unknown:[u1, u2]
+eq_UU	UNRESOLVED	unknown:[u1, u2]
+ifdiff_UU	UNRESOLVED	unknown:[u1]
+ifsame_UU	UNRESOLVED	unknown:[u2]
+first_UU	UNRESOLVED	unknown:[u1]
+firstagree_UU	RESOLVED	known:P
+and_UA	UNRESOLVED	unknown:[u1, missing:inputs/a2]
+or_UA	UNRESOLVED	unknown:[u1, missing:inputs/a2]
+eq_UA	UNRESOLVED	unknown:[u1, missing:inputs/a2]
+ifdiff_UA	UNRESOLVED	unknown:[u1]
+ifsame_UA	UNRESOLVED	absent:[missing:inputs/a2]
+first_UA	UNRESOLVED	unknown:[u1]
+firstagree_UA	RESOLVED	known:P
+and_UE	ERROR	error:[u1, arithmetic_domain:div]
+or_UE	ERROR	error:[u1, arithmetic_domain:div]
+eq_UE	ERROR	error:[u1, arithmetic_domain:div]
+ifdiff_UE	UNRESOLVED	unknown:[u1]
+ifsame_UE	ERROR	error:[arithmetic_domain:div]
+first_UE	UNRESOLVED	unknown:[u1]
+firstagree_UE	RESOLVED	known:P
+defU_U	RESOLVED	known:true
+defA_U	UNRESOLVED	unknown:[u1]
+defUA_U	RESOLVED	known:false
+not_A	UNRESOLVED	absent:[missing:inputs/a]
+id_A	UNRESOLVED	absent:[missing:inputs/a]
+and_AT	UNRESOLVED	absent:[missing:inputs/a]
+or_AT	RESOLVED	known:true
+eq_AT	UNRESOLVED	absent:[missing:inputs/a]
+ifdiff_AT	RESOLVED	known:true
+ifsame_AT	RESOLVED	known:true
+first_AT	UNRESOLVED	absent:[missing:inputs/a]
+firstagree_AT	RESOLVED	known:P
+and_AF	RESOLVED	known:false
+or_AF	UNRESOLVED	absent:[missing:inputs/a]
+eq_AF	UNRESOLVED	absent:[missing:inputs/a]
+ifdiff_AF	UNRESOLVED	absent:[missing:inputs/a]
+ifsame_AF	RESOLVED	known:false
+first_AF	UNRESOLVED	absent:[missing:inputs/a]
+firstagree_AF	RESOLVED	known:P
+and_AU	UNRESOLVED	unknown:[missing:inputs/a, u2]
+or_AU	UNRESOLVED	unknown:[missing:inputs/a, u2]
+eq_AU	UNRESOLVED	unknown:[missing:inputs/a, u2]
+ifdiff_AU	UNRESOLVED	absent:[missing:inputs/a]
+ifsame_AU	UNRESOLVED	unknown:[u2]
+first_AU	UNRESOLVED	absent:[missing:inputs/a]
+firstagree_AU	RESOLVED	known:P
+and_AA	UNRESOLVED	absent:[missing:inputs/a, missing:inputs/a2]
+or_AA	UNRESOLVED	absent:[missing:inputs/a, missing:inputs/a2]
+eq_AA	UNRESOLVED	absent:[missing:inputs/a, missing:inputs/a2]
+ifdiff_AA	UNRESOLVED	absent:[missing:inputs/a]
+ifsame_AA	UNRESOLVED	absent:[missing:inputs/a2]
+first_AA	UNRESOLVED	absent:[missing:inputs/a]
+firstagree_AA	RESOLVED	known:P
+and_AE	ERROR	error:[missing:inputs/a, arithmetic_domain:div]
+or_AE	ERROR	error:[missing:inputs/a, arithmetic_domain:div]
+eq_AE	ERROR	error:[missing:inputs/a, arithmetic_domain:div]
+ifdiff_AE	UNRESOLVED	absent:[missing:inputs/a]
+ifsame_AE	ERROR	error:[arithmetic_domain:div]
+first_AE	UNRESOLVED	absent:[missing:inputs/a]
+firstagree_AE	RESOLVED	known:P
+defU_A	UNRESOLVED	absent:[missing:inputs/a]
+defA_A	RESOLVED	known:true
+defUA_A	RESOLVED	known:true
+not_E	ERROR	error:[arithmetic_domain:div]
+id_E	ERROR	error:[arithmetic_domain:div]
+and_ET	ERROR	error:[arithmetic_domain:div]
+or_ET	RESOLVED	known:true
+eq_ET	ERROR	error:[arithmetic_domain:div]
+ifdiff_ET	RESOLVED	known:true
+ifsame_ET	RESOLVED	known:true
+first_ET	ERROR	error:[arithmetic_domain:div]
+firstagree_ET	RESOLVED	known:P
+and_EF	RESOLVED	known:false
+or_EF	ERROR	error:[arithmetic_domain:div]
+eq_EF	ERROR	error:[arithmetic_domain:div]
+ifdiff_EF	ERROR	error:[arithmetic_domain:div]
+ifsame_EF	RESOLVED	known:false
+first_EF	ERROR	error:[arithmetic_domain:div]
+firstagree_EF	RESOLVED	known:P
+and_EU	ERROR	error:[arithmetic_domain:div, u2]
+or_EU	ERROR	error:[arithmetic_domain:div, u2]
+eq_EU	ERROR	error:[arithmetic_domain:div, u2]
+ifdiff_EU	ERROR	error:[arithmetic_domain:div]
+ifsame_EU	UNRESOLVED	unknown:[u2]
+first_EU	ERROR	error:[arithmetic_domain:div]
+firstagree_EU	RESOLVED	known:P
+and_EA	ERROR	error:[arithmetic_domain:div, missing:inputs/a2]
+or_EA	ERROR	error:[arithmetic_domain:div, missing:inputs/a2]
+eq_EA	ERROR	error:[arithmetic_domain:div, missing:inputs/a2]
+ifdiff_EA	ERROR	error:[arithmetic_domain:div]
+ifsame_EA	UNRESOLVED	absent:[missing:inputs/a2]
+first_EA	ERROR	error:[arithmetic_domain:div]
+firstagree_EA	RESOLVED	known:P
+and_EE	ERROR	error:[arithmetic_domain:div]
+or_EE	ERROR	error:[arithmetic_domain:div]
+eq_EE	ERROR	error:[arithmetic_domain:div]
+ifdiff_EE	ERROR	error:[arithmetic_domain:div]
+ifsame_EE	ERROR	error:[arithmetic_domain:div]
+first_EE	ERROR	error:[arithmetic_domain:div]
+firstagree_EE	RESOLVED	known:P
+defU_E	ERROR	error:[arithmetic_domain:div]
+defA_E	ERROR	error:[arithmetic_domain:div]
+defUA_E	ERROR	error:[arithmetic_domain:div]
+defUand_TT	RESOLVED	known:true
+defUand_TF	RESOLVED	known:false
+defUand_TU	RESOLVED	known:true
+defUand_TA	UNRESOLVED	absent:[missing:inputs/a2]
+defUand_TE	ERROR	error:[arithmetic_domain:div]
+defUand_FT	RESOLVED	known:false
+defUand_FF	RESOLVED	known:false
+defUand_FU	RESOLVED	known:false
+defUand_FA	RESOLVED	known:false
+defUand_FE	RESOLVED	known:false
+defUand_UT	RESOLVED	known:true
+defUand_UF	RESOLVED	known:false
+defUand_UU	RESOLVED	known:true
+defUand_UA	RESOLVED	known:true
+defUand_UE	ERROR	error:[u1, arithmetic_domain:div]
+defUand_AT	UNRESOLVED	absent:[missing:inputs/a]
+defUand_AF	RESOLVED	known:false
+defUand_AU	RESOLVED	known:true
+defUand_AA	UNRESOLVED	absent:[missing:inputs/a, missing:inputs/a2]
+defUand_AE	ERROR	error:[missing:inputs/a, arithmetic_domain:div]
+defUand_ET	ERROR	error:[arithmetic_domain:div]
+defUand_EF	RESOLVED	known:false
+defUand_EU	ERROR	error:[arithmetic_domain:div, u2]
+defUand_EA	ERROR	error:[arithmetic_domain:div, missing:inputs/a2]
+defUand_EE	ERROR	error:[arithmetic_domain:div]

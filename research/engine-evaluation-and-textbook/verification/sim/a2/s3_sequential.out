@@ -1,0 +1,25 @@
+rho_g=0.0833 phi_g=0.00236 ; noise rho=0.0862 phi=0.01441 ; patch k=4 phi=0.010
+-- A1: 12 patches
+   E[#good adopted]=0.000  E[#garbage adopted]=1.528  P(>=1 garbage adopted)=0.8940  P(no adoption at all)=0.1060
+   final champion: check-measured L=34.00 (P0 34)  P=0.8182 R=0.4091 | population-true L per 224=40.54 (P0 35.23) P=0.7486 R=0.4000
+   check optimism (true minus measured L, per 224): 6.54   visible L=65.89 (P0 72)
+-- A2: 12 best-of-20 noise branches
+   E[#good adopted]=0.000  E[#garbage adopted]=1.998  P(>=1 garbage adopted)=0.9481  P(no adoption at all)=0.0519
+   final champion: check-measured L=31.60 (P0 34)  P=0.8077 R=0.5418 | population-true L per 224=40.43 (P0 35.23) P=0.7358 R=0.5033
+   check optimism (true minus measured L, per 224): 8.83   visible L=64.34 (P0 72)
+-- A3: 6 patches + 6 noise, alternating
+   E[#good adopted]=0.000  E[#garbage adopted]=1.970  P(>=1 garbage adopted)=0.9257  P(no adoption at all)=0.0743
+   final champion: check-measured L=32.66 (P0 34)  P=0.8119 R=0.4832 | population-true L per 224=41.15 (P0 35.23) P=0.7338 R=0.4547
+   check optimism (true minus measured L, per 224): 8.49   visible L=64.27 (P0 72)
+-- B: 3 good (q=0.85, dr=5pp) + 5 patches + 4 noise, random order
+   E[#good adopted]=1.471  E[#garbage adopted]=1.395  P(>=1 garbage adopted)=0.8164  P(no adoption at all)=0.0099
+   final champion: check-measured L=30.56 (P0 34)  P=0.8263 R=0.5281 | population-true L per 224=37.30 (P0 35.23) P=0.7699 R=0.5070
+   check optimism (true minus measured L, per 224): 6.74   visible L=60.32 (P0 72)
+-- C: 12 good (q=0.85, dr=5pp)
+   E[#good adopted]=4.900  E[#garbage adopted]=0.000  P(>=1 garbage adopted)=0.0000  P(no adoption at all)=0.0000
+   final champion: check-measured L=26.05 (P0 34)  P=0.8486 R=0.6342 | population-true L per 224=27.85 (P0 35.23) P=0.8411 R=0.6450
+   check optimism (true minus measured L, per 224): 1.80   visible L=52.13 (P0 72)
+-- D: 3 good only (no garbage)
+   E[#good adopted]=1.659  E[#garbage adopted]=0.000  P(>=1 garbage adopted)=0.0000  P(no adoption at all)=0.0662
+   final champion: check-measured L=30.97 (P0 34)  P=0.8323 R=0.4949 | population-true L per 224=32.73 (P0 35.23) P=0.8381 R=0.4829
+   check optimism (true minus measured L, per 224): 1.76   visible L=64.69 (P0 72)

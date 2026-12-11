@@ -1,0 +1,37 @@
+identity P(union) = sum_k (n_k/N) p_k verified on 10000 random cases
+counterexample: A=4TP/1FP (80%), B=4TP/1FP (80%), union=4 TP/2 FP = 0.6667
+visible P0  TP>=77 FP<=19  -> +TP>=39, +FP<=12, min mean marginal precision of the additions = 13/17 (0.7647)
+blind P0    TP>=36 FP<=9  -> +TP>=18, +FP<=5, min mean marginal precision of the additions = 18/23 (0.7826)
+visible V8  TP>=77 FP<=19  -> +TP>=36, +FP<=11, min mean marginal precision of the additions = 36/47 (0.7660)
+blind V8    TP>=36 FP<=9  -> +TP>=14, +FP<=4, min mean marginal precision of the additions = 7/9 (0.7778)
+visible V6  TP>=77 FP<=19  -> +TP>=28, +FP<=12, min mean marginal precision of the additions = 7/10 (0.7000)
+blind V6    TP>=36 FP<=9  -> +TP>=10, +FP<=4, min mean marginal precision of the additions = 5/7 (0.7143)
+
+Scenario A: 5 modules, true incremental precision pi exactly, disjoint, blind hits ~ Poisson(4.5) each
+  pi=0.75  P(blind precision>=0.8)=0.400  P(dual 80%)=0.240  E[TP]=34.9 E[FP]=9.6
+  pi=0.80  P(blind precision>=0.8)=0.624  P(dual 80%)=0.405  E[TP]=35.9 E[FP]=8.5
+  pi=0.85  P(blind precision>=0.8)=0.832  P(dual 80%)=0.576  E[TP]=37.0 E[FP]=7.4
+  pi=0.90  P(blind precision>=0.8)=0.960  P(dual 80%)=0.710  E[TP]=38.0 E[FP]=6.2
+  pi=0.95  P(blind precision>=0.8)=0.997  P(dual 80%)=0.795  E[TP]=39.0 E[FP]=5.1
+Scenario A with lam chosen so expected gain reaches TP 36 exactly (lam = 18/(5 pi))
+  pi=0.80 lam=4.50 P(prec)=0.624 P(dual)=0.405 E[TP]=35.9 E[FP]=8.5
+  pi=0.85 lam=4.24 P(prec)=0.829 P(dual)=0.490 E[TP]=35.9 E[FP]=7.2
+  pi=0.90 lam=4.00 P(prec)=0.954 P(dual)=0.526 E[TP]=35.9 E[FP]=6.0
+  pi=0.95 lam=3.79 P(prec)=0.996 P(dual)=0.531 E[TP]=35.9 E[FP]=4.9
+Scenario A with TP overlap 25% between modules (FP disjoint), pi=0.8/0.9
+  pi=0.80 overlap=.25 P(prec)=0.437 P(dual)=0.100 E[TP]=31.5 E[FP]=8.5
+  pi=0.90 overlap=.25 P(prec)=0.885 P(dual)=0.261 E[TP]=33.2 E[FP]=6.2
+
+Scenario B: selection on visible (Beta prior, k=10), 5 selected modules scored on blind
+  prior mean=0.6  visible threshold t_v=0.80  mean true pi of selected=0.729  P(blind prec>=0.8)=0.339  P(dual)=0.201  candidates screened/run=23.2
+  prior mean=0.6  visible threshold t_v=0.85  mean true pi of selected=0.746  P(blind prec>=0.8)=0.406  P(dual)=0.248  candidates screened/run=36.2
+  prior mean=0.6  visible threshold t_v=0.90  mean true pi of selected=0.762  P(blind prec>=0.8)=0.462  P(dual)=0.286  candidates screened/run=60.5
+  prior mean=0.6  visible threshold t_v=1.00  mean true pi of selected=0.760  P(blind prec>=0.8)=0.451  P(dual)=0.285  candidates screened/run=89.4
+  prior mean=0.7  visible threshold t_v=0.80  mean true pi of selected=0.791  P(blind prec>=0.8)=0.578  P(dual)=0.379  candidates screened/run=13.3
+  prior mean=0.7  visible threshold t_v=0.85  mean true pi of selected=0.807  P(blind prec>=0.8)=0.642  P(dual)=0.428  candidates screened/run=18.7
+  prior mean=0.7  visible threshold t_v=0.90  mean true pi of selected=0.822  P(blind prec>=0.8)=0.702  P(dual)=0.473  candidates screened/run=28.2
+  prior mean=0.7  visible threshold t_v=1.00  mean true pi of selected=0.826  P(blind prec>=0.8)=0.718  P(dual)=0.487  candidates screened/run=40.9
+  prior mean=0.8  visible threshold t_v=0.80  mean true pi of selected=0.855  P(blind prec>=0.8)=0.818  P(dual)=0.573  candidates screened/run=8.5
+  prior mean=0.8  visible threshold t_v=0.85  mean true pi of selected=0.868  P(blind prec>=0.8)=0.861  P(dual)=0.615  candidates screened/run=10.7
+  prior mean=0.8  visible threshold t_v=0.90  mean true pi of selected=0.879  P(blind prec>=0.8)=0.899  P(dual)=0.646  candidates screened/run=14.5
+  prior mean=0.8  visible threshold t_v=1.00  mean true pi of selected=0.886  P(blind prec>=0.8)=0.912  P(dual)=0.670  candidates screened/run=19.7

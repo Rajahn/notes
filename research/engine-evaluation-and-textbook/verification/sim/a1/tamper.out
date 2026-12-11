@@ -1,0 +1,4 @@
+live: resolved value=false reasons=[]
+receipt value field: {type=Bool, state=known, value=false}
+tampered replay derive=false: resolved value=true reasons=[]
+tampered replay derive=true: rejected raw/decoder/receipt mismatch

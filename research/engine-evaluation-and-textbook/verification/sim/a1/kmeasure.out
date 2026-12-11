@@ -1,0 +1,9 @@
+V1_one_read_two_questions           raw=  1847  K=  675
+V1_plus_dead_definition             raw=  1847  K=  675
+V1_tau_0.8137                       raw=  1850  K=  681
+V2_two_reads                        raw=  2192  K=  644
+V2b_two_reads_swapped_and           raw=  2192  K=  646
+V2c_two_reads_renamed_defs          raw=  2192  K=  644
+V3_one_question_conjoined_text      raw=  1408  K=  607
+deletion trials 3000 K increased after deleting bytes in 2146 cases; max increase (10, 529, 533)
+or-permutations 24 K min 715 max 719

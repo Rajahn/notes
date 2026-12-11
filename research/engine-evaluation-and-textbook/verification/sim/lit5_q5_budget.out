@@ -1,0 +1,12 @@
+remaining budget R = 4000 - 815 = 3185 calls
+one wide-panel pass: visible 405 calls, check (judge --live) 202 calls
+full passes affordable (visible+check per pass = 607): 5.25
+pilot 2TP/0FP, Beta(1,1) prior: P(q>2/3)=0.704  P(q>0.8)=0.488
+pilot 5TP/3FP, Beta(1,1) prior: P(q>2/3)=0.350  P(q>0.8)=0.086
+pilot 6TP/0FP, Beta(1,1) prior: P(q>2/3)=0.941  P(q>0.8)=0.790
+pilot 6TP/1FP, Beta(1,1) prior: P(q>2/3)=0.805  P(q>0.8)=0.497
+budget 3185: optimum ['W_panel', 'S_ocr', 'S_scale', 'P_surface', 'C_panel'] cost 803, expected L2 reduction 8.50
+budget  700: optimum ['W_panel', 'P_surface', 'C_panel'] cost 691, expected L2 reduction 4.00
+budget  500: optimum ['P_surface'] cost 36, expected L2 reduction 2.80
+budget  300: optimum ['P_surface'] cost 36, expected L2 reduction 2.80
+myopic value/cost ranking (ignores that W enables S and needs C): [('P_surface', 0.0778), ('S_ocr', 0.0597), ('S_scale', 0.0111), ('W_panel', 0.0026), ('C_panel', 0.0)]

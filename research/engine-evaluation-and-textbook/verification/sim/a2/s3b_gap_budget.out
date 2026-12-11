@@ -1,0 +1,9 @@
+patches here: k=4 visible TP, phi=0 (never fire on check -> tie -> cost check passes)
+-- E: 4 zero-harm patches then 3 good
+   E[#good adopted]=1.190  E[#garbage adopted]=2.000  P(>=1 garbage adopted)=1.0000  P(no adoption at all)=0.0000
+   final champion: check-measured L=31.51 (P0 34)  P=0.8298 R=0.4798 | population-true L per 224=33.44 (P0 35.23) P=0.8375 R=0.4595
+   check optimism (true minus measured L, per 224): 1.93   visible L=59.35 (P0 72)
+-- D: 3 good only (reference)
+   E[#good adopted]=1.659  E[#garbage adopted]=0.000  P(>=1 garbage adopted)=0.0000  P(no adoption at all)=0.0670
+   final champion: check-measured L=30.98 (P0 34)  P=0.8322 R=0.4948 | population-true L per 224=32.73 (P0 35.23) P=0.8381 R=0.4829
+   check optimism (true minus measured L, per 224): 1.75   visible L=64.69 (P0 72)

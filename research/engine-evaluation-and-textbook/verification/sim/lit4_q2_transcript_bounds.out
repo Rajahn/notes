@@ -1,0 +1,83 @@
+
+== Russo-Zou / Xu-Raginsky expected-bias bound sigma*sqrt(2*I), I <= bits*ln2
+   12.0 bits: error 0.136 | precision 0.392 | recall 0.307
+   36.0 bits: error 0.236 | precision 0.680 | recall 0.533
+   51.9 bits: error 0.283 | precision 0.816 | recall 0.639
+   0.5 bits: error 0.028 | precision 0.080 | recall 0.063
+== (i)/(ii) worst-case deviation bound for the final selected candidate, delta=0.05
+representative point estimates: error 0.1205, precision 0.8148, recall 0.5000
+-- 12 x 1 bit : total 12.0 bits
+   error (n=224)        Hoeffding +-0.164 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.119 [0.046, 0.239]
+   precision (den=27)   Hoeffding +-0.472 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.430 [0.385, 0.990]
+   recall (den=44)      Hoeffding +-0.369 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.304 [0.196, 0.804]
+-- 12 x 3 bits : total 36.0 bits
+   error (n=224)        Hoeffding +-0.253 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.210 [0.021, 0.330]
+   precision (den=27)   Hoeffding +-0.728 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.645 [0.169, 1.000]
+   recall (den=44)      Hoeffding +-0.571 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.419 [0.081, 0.919]
+-- 12 x log2(20)=4.32 bits (verdict 5-valued x cost bit x gap bit) : total 51.9 bits
+   error (n=224)        Hoeffding +-0.297 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.257 [0.013, 0.378]
+   precision (den=27)   Hoeffding +-0.857 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.714 [0.101, 1.000]
+   recall (den=44)      Hoeffding +-0.671 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.452 [0.048, 0.952]
+-- 12 x log2(225)=7.81 bits (one count per answer) : total 93.8 bits
+   error (n=224)        Hoeffding +-0.392 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.360 [0.004, 0.480]
+   precision (den=27)   Hoeffding +-1.128 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.788 [0.027, 1.000]
+   recall (den=44)      Hoeffding +-0.883 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.488 [0.012, 0.988]
+-- 12 x log2(45*181)=12.99 bits (candidate TP,FP) : total 155.9 bits
+   error (n=224)        Hoeffding +-0.499 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.474 [0.001, 0.594]
+   precision (den=27)   Hoeffding +-1.439 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.811 [0.004, 1.000]
+   recall (den=44)      Hoeffding +-1.127 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.498 [0.002, 0.998]
+-- SparseValidate, at most 1 fail in 12: log2(13)=3.70 bits : total 3.7 bits
+   error (n=224)        Hoeffding +-0.118 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.075 [0.066, 0.196]
+   precision (den=27)   Hoeffding +-0.340 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.287 [0.528, 0.966]
+   recall (den=44)      Hoeffding +-0.267 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.217 [0.283, 0.717]
+-- SparseValidate, at most 2 fails in 12: log2(79)=6.30 bits : total 6.3 bits
+   error (n=224)        Hoeffding +-0.134 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.090 [0.058, 0.211]
+   precision (den=27)   Hoeffding +-0.386 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.339 [0.476, 0.977]
+   recall (den=44)      Hoeffding +-0.303 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.250 [0.250, 0.750]
+-- 0 bits (single pre-registered question) : total 0.0 bits
+   error (n=224)        Hoeffding +-0.091 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.050 [0.081, 0.171]
+   precision (den=27)   Hoeffding +-0.261 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.196 [0.619, 0.937]
+   recall (den=44)      Hoeffding +-0.205 | exact binomial (Clopper-Pearson at delta/2^bits) half-width 0.154 [0.346, 0.654]
+
+== SparseValidate counting (Thm 27): transcripts of 12 boolean answers with at most B ones (= fails)
+   B= 0:     1 transcripts = 0.00 bits
+   B= 1:    13 transcripts = 3.70 bits
+   B= 2:    79 transcripts = 6.30 bits
+   B= 3:   299 transcripts = 8.22 bits
+   B= 4:   794 transcripts = 9.63 bits
+   B= 6:  2510 transcripts = 11.29 bits
+   B=12:  4096 transcripts = 12.00 bits
+
+== free --max-gap channel: distinct values of max(gap_p, gap_r, 0) over all (TP<=44, FP<=180): 4786 -> up to 12.22 extra bits per paid question (recoverable with ~13 free re-asks)
+   12 paid questions x (4.32 + 12.22) bits = 198.6 bits
+   error (n=224)        Hoeffding +-0.562 | exact half-width 0.535
+   precision (den=27)   Hoeffding +-1.618 | exact half-width 0.814
+   recall (den=44)      Hoeffding +-1.267 | exact half-width 0.500
+
+== (iii) Thresholdout Theorem 25, beta=0.05
+   m=12 B= 1 tau=0.0227: sigma=0.000034 (Lap scales: eta 4sigma=0.000138, xi sigma), T=0.0170, n required=2.05e+07 (n0=2.05e+07, n1=2.84e+09)
+   m=12 B= 1 tau=0.0909: sigma=0.000138 (Lap scales: eta 4sigma=0.000552, xi sigma), T=0.0682, n required=1.28e+06 (n0=1.28e+06, n1=1.67e+08)
+   m=12 B= 1 tau=0.2000: sigma=0.000303 (Lap scales: eta 4sigma=0.001214, xi sigma), T=0.1500, n required=2.64e+05 (n0=2.64e+05, n1=3.31e+07)
+   m=12 B= 1 tau=0.5000: sigma=0.000758 (Lap scales: eta 4sigma=0.003034, xi sigma), T=0.3750, n required=4.22e+04 (n0=4.22e+04, n1=5.05e+06)
+   m=12 B= 1 n=224: no tau <= 1 is certified (n required at tau=1: 1.05e+04)
+   m=12 B= 1 n= 44: no tau <= 1 is certified (n required at tau=1: 1.05e+04)
+   m=12 B= 3 tau=0.0227: sigma=0.000034 (Lap scales: eta 4sigma=0.000138, xi sigma), T=0.0170, n required=6.14e+07 (n0=6.14e+07, n1=4.92e+09)
+   m=12 B= 3 tau=0.0909: sigma=0.000138 (Lap scales: eta 4sigma=0.000552, xi sigma), T=0.0682, n required=3.83e+06 (n0=3.83e+06, n1=2.89e+08)
+   m=12 B= 3 tau=0.2000: sigma=0.000303 (Lap scales: eta 4sigma=0.001214, xi sigma), T=0.1500, n required=7.91e+05 (n0=7.91e+05, n1=5.74e+07)
+   m=12 B= 3 tau=0.5000: sigma=0.000758 (Lap scales: eta 4sigma=0.003034, xi sigma), T=0.3750, n required=1.27e+05 (n0=1.27e+05, n1=8.74e+06)
+   m=12 B= 3 n=224: no tau <= 1 is certified (n required at tau=1: 3.16e+04)
+   m=12 B= 3 n= 44: no tau <= 1 is certified (n required at tau=1: 3.16e+04)
+   m=12 B=12 tau=0.0227: sigma=0.000034 (Lap scales: eta 4sigma=0.000138, xi sigma), T=0.0170, n required=2.46e+08 (n0=2.46e+08, n1=9.84e+09)
+   m=12 B=12 tau=0.0909: sigma=0.000138 (Lap scales: eta 4sigma=0.000552, xi sigma), T=0.0682, n required=1.53e+07 (n0=1.53e+07, n1=5.77e+08)
+   m=12 B=12 tau=0.2000: sigma=0.000303 (Lap scales: eta 4sigma=0.001214, xi sigma), T=0.1500, n required=3.16e+06 (n0=3.16e+06, n1=1.15e+08)
+   m=12 B=12 tau=0.5000: sigma=0.000758 (Lap scales: eta 4sigma=0.003034, xi sigma), T=0.3750, n required=5.06e+05 (n0=5.06e+05, n1=1.75e+07)
+   m=12 B=12 n=224: no tau <= 1 is certified (n required at tau=1: 1.27e+05)
+   m=12 B=12 n= 44: no tau <= 1 is certified (n required at tau=1: 1.27e+05)
+
+== (iv) floors without adaptivity
+   one fixed question  error (n=224)        95% Clopper-Pearson [0.081, 0.171] (half-width ~0.045); one case = 0.0045
+   12 fixed questions  error (n=224)        Hoeffding +-0.117 (union over 12)
+   one fixed question  precision (den=27)   95% Clopper-Pearson [0.619, 0.937] (half-width ~0.159); one case = 0.0370
+   12 fixed questions  precision (den=27)   Hoeffding +-0.338 (union over 12)
+   one fixed question  recall (den=44)      95% Clopper-Pearson [0.346, 0.654] (half-width ~0.154); one case = 0.0227
+   12 fixed questions  recall (den=44)      Hoeffding +-0.265 (union over 12)

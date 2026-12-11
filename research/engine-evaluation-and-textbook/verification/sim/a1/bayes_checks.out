@@ -1,0 +1,7 @@
+m=2 brute odds=1.53037 closed=1.53037 rel.err=1.5e-16
+m=1 brute odds=0.00411671 closed=0.00411671 rel.err=4.2e-16
+m=2 brute odds=0.134471 closed=0.134471 rel.err=2.1e-16
+m=1 brute odds=0.909923 closed=0.909923 rel.err=1.2e-16
+m=1 brute odds=0.611852 closed=0.611852 rel.err=3.6e-16
+(2) L->inf limit: O -> O_prior/P_any; with P_any=1 the posterior returns to the prior (not to false).
+(1) exclusive: P(K)=0.45; P(K)-sum P(C)=0.20 == P(H)=0.20;  P(K)-max P(C)=0.30

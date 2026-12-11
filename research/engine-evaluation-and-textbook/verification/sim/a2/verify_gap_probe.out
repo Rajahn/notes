@@ -1,0 +1,4 @@
+first look: {'verdict': 'INDISTINGUISHABLE', 'cost_check': {'not_worse': False}, 'max_gap': {'limit': 0.1, 'limit_fraction': '1/10', 'candidate_within': True}} queries {'used': 1, 'limit': 1, 'left': 0, 'shown_in_full': 0}
+probes=40  ledger lines=1  queries used={'used': 1, 'limit': 1, 'left': 0, 'shown_in_full': 0}
+bisection bracket for max(precision_gap, recall_gap): [0.068376068, 0.068376068]
+check (TP,FP) consistent with the leaked value: 4 pair(s), e.g. [(21, 6), (28, 8), (35, 10), (42, 12)] ; secret=(21, 6)

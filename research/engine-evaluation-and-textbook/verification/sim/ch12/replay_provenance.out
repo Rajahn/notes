@@ -1,0 +1,17 @@
+== A. sibling receipt for an absorbed read; no $if anywhere
+sibling live: calls=[k, r2] s1=RESOLVED BOOL:KNOWN:false | s2=UNRESOLVED BOOL:UNKNOWN:[r2]
+h' live alone: calls=[] e=RESOLVED BOOL:KNOWN:true reasons=[]
+h' frozen on sibling receipts: e=UNRESOLVED BOOL:UNKNOWN:[missing:inputs/u, r2] reasons=[]
+== B. one program replayed on its own receipts
+live: calls=[g, k, r2] e=RESOLVED BOOL:KNOWN:true | o2=RESOLVED BOOL:KNOWN:false | o3=UNRESOLVED BOOL:UNKNOWN:[r2] rounds=3
+strict replay on its own receipts: e=UNRESOLVED BOOL:UNKNOWN:[missing:inputs/u, r2] | o2=RESOLVED BOOL:KNOWN:false | o3=UNRESOLVED BOOL:UNKNOWN:[r2]
+== C. as B without $default; r2 answers error
+live: calls=[g, k, r2] e=UNRESOLVED BOOL:ABSENT:[missing:inputs/u] | o2=RESOLVED BOOL:KNOWN:false | o3=ERROR BOOL:ERROR:[r2]
+strict replay on its own receipts: e=ERROR BOOL:ERROR:[missing:inputs/u, r2] | o2=RESOLVED BOOL:KNOWN:false | o3=ERROR BOOL:ERROR:[r2]
+== D. live value of e, with all outputs requested and with only e
+live, all outputs: calls=[k, r2] e=UNRESOLVED BOOL:UNKNOWN:[missing:inputs/u, r2] | o2=RESOLVED BOOL:KNOWN:false | o3=UNRESOLVED BOOL:UNKNOWN:[r2]
+live, only e: calls=[] e=RESOLVED BOOL:KNOWN:true
+== E. oracle replay of B (restarts, adding only blocking reads)
+all outputs: e=UNRESOLVED BOOL:UNKNOWN:[missing:inputs/u, r2] | o2=RESOLVED BOOL:KNOWN:false | o3=UNRESOLVED BOOL:UNKNOWN:[r2]
+only e: e=RESOLVED BOOL:KNOWN:true
+live, only e: calls=[] e=RESOLVED BOOL:KNOWN:true

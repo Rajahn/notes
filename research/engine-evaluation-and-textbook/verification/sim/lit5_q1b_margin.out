@@ -1,0 +1,17 @@
+delta=0.10
+  precision: with 45 predicted positives need TP >= 40 (empirical 0.889) for lower bound >= 0.8
+  precision: with 97 predicted positives need TP >= 84 (empirical 0.866) for lower bound >= 0.8
+  precision: with 120 predicted positives need TP >= 103 (empirical 0.858) for lower bound >= 0.8
+  recall: with N_pos=96 need TP >= 83 (empirical 0.865)
+  recall: with N_pos=44 need TP >= 40 (empirical 0.909)
+delta=0.05
+  precision: with 45 predicted positives need TP >= 41 (empirical 0.911) for lower bound >= 0.8
+  precision: with 97 predicted positives need TP >= 85 (empirical 0.876) for lower bound >= 0.8
+  precision: with 120 predicted positives need TP >= 104 (empirical 0.867) for lower bound >= 0.8
+  recall: with N_pos=96 need TP >= 84 (empirical 0.875)
+  recall: with N_pos=44 need TP >= 40 (empirical 0.909)
+If true precision = 0.80 and recall = 0.80 exactly, on check (N_pos=44):
+  P(recall_check >= 0.8) = P(Bin(44,0.8) >= 36) = 0.470
+  P(precision_check >= 0.8) with 44 predicted positives = 0.470
+  joint (independent approx) = 0.221
+Umbrella (Tong-Feng-Li) minimal held-out size for alpha=0.2 (1-precision analogue), delta=0.05: n >= log(delta)/log(1-alpha) = 13.4

@@ -1,0 +1,20 @@
+--- sweep: P(dual) vs expected blind TP gain (lam) for pi in {0.85,0.9,0.95}
+  pi=0.85 lam=4.5 E[TP]=37.0 E[FP]=7.4 P(prec)=0.830 P(dual)=0.574
+  pi=0.85 lam=5.0 E[TP]=38.8 E[FP]=7.8 P(prec)=0.834 P(dual)=0.700
+  pi=0.85 lam=5.5 E[TP]=40.5 E[FP]=8.1 P(prec)=0.835 P(dual)=0.772
+  pi=0.85 lam=6.0 E[TP]=41.7 E[FP]=8.5 P(prec)=0.834 P(dual)=0.808
+  pi=0.85 lam=7.0 E[TP]=43.2 E[FP]=9.3 P(prec)=0.804 P(dual)=0.801
+  pi=0.90 lam=4.5 E[TP]=38.0 E[FP]=6.3 P(prec)=0.958 P(dual)=0.709
+  pi=0.90 lam=5.0 E[TP]=39.8 E[FP]=6.5 P(prec)=0.963 P(dual)=0.837
+  pi=0.90 lam=5.5 E[TP]=41.3 E[FP]=6.8 P(prec)=0.967 P(dual)=0.911
+  pi=0.90 lam=6.0 E[TP]=42.4 E[FP]=7.0 P(prec)=0.969 P(dual)=0.946
+  pi=0.90 lam=7.0 E[TP]=43.6 E[FP]=7.5 P(prec)=0.965 P(dual)=0.963
+  pi=0.95 lam=4.5 E[TP]=39.0 E[FP]=5.1 P(prec)=0.998 P(dual)=0.797
+  pi=0.95 lam=5.0 E[TP]=40.7 E[FP]=5.2 P(prec)=0.998 P(dual)=0.904
+  pi=0.95 lam=5.5 E[TP]=42.0 E[FP]=5.4 P(prec)=0.999 P(dual)=0.960
+  pi=0.95 lam=6.0 E[TP]=42.9 E[FP]=5.5 P(prec)=0.999 P(dual)=0.985
+  pi=0.95 lam=7.0 E[TP]=43.8 E[FP]=5.8 P(prec)=0.999 P(dual)=0.998
+--- selection with more visible hits per module (prior mean 0.7, t_v=0.8)
+  visible hits/module ~ Poisson(9): mean true pi of selected=0.791 P(blind prec)=0.582 P(dual)=0.379
+  visible hits/module ~ Poisson(20): mean true pi of selected=0.819 P(blind prec)=0.699 P(dual)=0.468
+  visible hits/module ~ Poisson(40): mean true pi of selected=0.837 P(blind prec)=0.776 P(dual)=0.534

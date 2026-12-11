@@ -1,0 +1,27 @@
+P(zero hits in one random batch of 48) and kill probability of the v1 doubling rule
+  doubling batches: [48, 96, 192, 90]
+  pi=0.010  P(0 in 48)=0.617  P(killed somewhere in doubling sequence)=0.879  expected hits in 426=4.3
+  pi=0.015  P(0 in 48)=0.484  P(killed somewhere in doubling sequence)=0.722  expected hits in 426=6.4
+  pi=0.030  P(0 in 48)=0.232  P(killed somewhere in doubling sequence)=0.322  expected hits in 426=12.8
+  pi=0.050  P(0 in 48)=0.085  P(killed somewhere in doubling sequence)=0.101  expected hits in 426=21.3
+  pi=0.015 rho_m=0.8  P(0 in 48)=0.560
+  pi=0.030 rho_m=0.8  P(0 in 48)=0.312
+  hypergeometric: pool 300 with 4 positives, batch 48 -> P(0)=0.496
+  hypergeometric: pool 300 with 5 positives, batch 48 -> P(0)=0.416
+  hypergeometric: pool 450 with 7 positives, batch 48 -> P(0)=0.451
+
+routing: recall and calls (N=450)
+  carrier prevalence 0.15 gate recall 0.90 false-trigger 0.05 specialist recall 0.90 readability 0.90 -> mechanism recall 0.729, calls 80, invisible loss share 0.081
+  carrier prevalence 0.15 gate recall 0.70 false-trigger 0.05 specialist recall 0.90 readability 0.90 -> mechanism recall 0.567, calls 66, invisible loss share 0.243
+  carrier prevalence 0.30 gate recall 0.80 false-trigger 0.10 specialist recall 0.90 readability 0.85 -> mechanism recall 0.612, calls 140, invisible loss share 0.153
+
+zero-hit audit: exact 95% upper bound 1-0.05^(1/n) vs 3/n
+  n= 10 exact 0.2589  rule-of-three 0.3000
+  n= 20 exact 0.1391  rule-of-three 0.1500
+  n= 30 exact 0.0950  rule-of-three 0.1000
+  n= 50 exact 0.0582  rule-of-three 0.0600
+  n=100 exact 0.0295  rule-of-three 0.0300
+  enrichment: if gate-missed positives are m of the R residual FN, sampling n of R finds >=1 with prob 1-(1-m/R)^n
+    m=3 R=55 n=15 -> 0.569
+    m=5 R=55 n=15 -> 0.761
+    m=3 R=55 n=30 -> 0.814
