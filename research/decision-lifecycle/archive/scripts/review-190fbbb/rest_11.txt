@@ -1,0 +1,1 @@
+solver parity seed 11 : instances 300 mismatches 0

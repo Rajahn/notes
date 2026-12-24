@@ -1,0 +1,1 @@
+good 0%, bad N share 5%-10%, holdout tries 1, min TP 5, ideas 80               OLD: released  32.3, losing  32.3 (100%), net/10k    -1340 | NEW: released  0.0, losing 0.000 ( 0.0%), runs with any losing 0.0%, losing batches/run 0.008, net/10k    0.0, extra M 0.0%

@@ -1,0 +1,6 @@
+## mature start, traps heal as in iterate5 | helpful 0.1, top-fix 0.0, misleading 0.4 (<= 0.08), keep=0, start trap 0.0, label noise 0.0 | start: recall 0.399 payoff 71.2 runs 75
+  0 today: zero N on 308 at the 700-ticket line, more hits   recall 0.452+-0.009 payoff   82.9+-2.0 accepted  4.6 harmful  1.7 | released after 10,000 fresh: recall 0.410+-0.024 payoff   61.6 | false cases looking perfect 0.022
+  1 recall at zero false N, all 1008                         recall 0.478+-0.009 payoff   88.0+-2.1 accepted  6.9 harmful  2.3 | released after 10,000 fresh: recall 0.423+-0.028 payoff   61.0 | false cases looking perfect 0.027
+  2 recall with 3% let through                               recall 0.508+-0.009 payoff   93.8+-2.5 accepted  8.1 harmful  2.7 | released after 10,000 fresh: recall 0.435+-0.031 payoff   64.3 | false cases looking perfect 0.025
+  4 whole ordering                                           recall 0.529+-0.008 payoff  101.2+-2.1 accepted 10.3 harmful  3.3 | released after 10,000 fresh: recall 0.469+-0.031 payoff   69.3 | false cases looking perfect 0.022
+  7 ordering up AND zero-false-N recall not down by >2 pts   recall 0.497+-0.008 payoff   94.5+-2.0 accepted  7.2 harmful  2.1 | released after 10,000 fresh: recall 0.481+-0.023 payoff   74.5 | false cases looking perfect 0.023

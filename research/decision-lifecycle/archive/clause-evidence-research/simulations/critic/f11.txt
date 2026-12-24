@@ -1,0 +1,6 @@
+## mature start, stay, 3% helpful | helpful 0.03, top-fix 0.0, misleading 0.4 (<= 0.08), keep=1, start trap 0.0, label noise 0.0 | start: recall 0.380 payoff 69.6 runs 60
+  0 today: zero N on 308 at the 700-ticket line, more hits   recall 0.413+-0.009 payoff   69.4+-2.3 accepted  4.2 harmful  1.9 | released after 10,000 fresh: recall 0.331+-0.029 payoff   45.7 | false cases looking perfect 0.034
+  1 recall at zero false N, all 1008                         recall 0.391+-0.011 payoff   65.0+-2.5 accepted  5.9 harmful  3.0 | released after 10,000 fresh: recall 0.284+-0.032 payoff   34.8 | false cases looking perfect 0.049
+  2 recall with 3% let through                               recall 0.410+-0.010 payoff   64.7+-2.0 accepted  6.8 harmful  3.5 | released after 10,000 fresh: recall 0.242+-0.034 payoff   28.1 | false cases looking perfect 0.058
+  4 whole ordering                                           recall 0.409+-0.009 payoff   63.6+-2.1 accepted  7.9 harmful  3.8 | released after 10,000 fresh: recall 0.287+-0.031 payoff   34.4 | false cases looking perfect 0.065
+  7 ordering up AND zero-false-N recall not down by >2 pts   recall 0.413+-0.010 payoff   68.6+-2.0 accepted  5.2 harmful  2.4 | released after 10,000 fresh: recall 0.314+-0.031 payoff   39.5 | false cases looking perfect 0.047

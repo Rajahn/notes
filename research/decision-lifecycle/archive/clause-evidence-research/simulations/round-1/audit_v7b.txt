@@ -1,0 +1,23 @@
+--- 1. missing veto: search counts hits, runtime does not fire
+search hits 8 of 8 | runtime fires 0 of 8
+--- 2. smallest clean TP count that one rule needs for the full certificate (nominal min_tp 5, TPs spread evenly, one shop each)
+{'3 folds': 7, '5 folds': 6} | uneven 4/1/1 over 3 folds: 1 | 5 TPs any split: 0
+--- 3. certificate says optimal; hand-built better feasible set
+returned: ['B'] {'tp': 10, 'fp_n': 0, 'fp_u': 0} {'optimal': True, 'nodes': 2, 'truth_sets': 2, 'objective': 10, 'max_add': 6}
+A then B: A adds 7 new, B adds 5 new; union TP 12 -> every step >= min_tp 5, unique slices 2 5 all pure
+--- 3b. random instances: solver vs brute force over orders with the SAME per-step eligibility
+instances 400 certified optimal but beaten 361 mean TP left behind when beaten 2.62
+--- 4. vote free-riding: rule X has no validation TP of its own in the fold that votes for it
+certified: ['Y', 'X']
+  standard_group fold 0 selected ['Y'] own validation TP {'Y': 4}
+  standard_group fold 1 selected ['Y'] own validation TP {'Y': 4}
+  standard_group fold 2 selected ['Y', 'X'] own validation TP {'Y': 4, 'X': 0}
+  entity_purged fold 0 selected ['Y'] own validation TP {'Y': 4}
+  entity_purged fold 1 selected ['Y'] own validation TP {'Y': 4}
+  entity_purged fold 2 selected ['Y', 'X'] own validation TP {'Y': 4, 'X': 0}
+same X rows without Y present -> []
+--- 5. erasure check passes although a statistical prior decides the verdict
+erasure: True | same evidence, prior swapped -> True False
+--- 6. external shield: unread veto on an external packet kills the rule although runtime would not fire
+admitted [] {'support_passed': 1, 'external_rejected': 1} | runtime fires on that packet: False
+no shield -> [Rule(core='c', witness='', reader='', vetoes=('v',), withdraw=False)]

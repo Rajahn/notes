@@ -1,0 +1,6 @@
+look-perfect false pairs 0.015, rules need >= 15 M and <= 0 U each; facts 3, readings per fact 4, shared noise 0.2, quality 2.1, runs 14
+  rules                                  big: recall 0.000, false share 0.000, payoff/1000    0.0 | 774: recall 0.000, N 0.00, U 0.00
+  ledger, zero N on 700                  big: recall 0.104, false share 0.043, payoff/1000   10.7 | 774: recall 0.103, N 0.71, U 0.64
+  ledger, best payoff on 700             big: recall 0.365, false share 0.066, payoff/1000   24.6 | 774: recall 0.366, N 3.07, U 3.93
+  ledger at the rules' own false share   big: recall 0.000, false share 0.000, payoff/1000    0.0 | 774: recall 0.000, N 0.00, U 0.00
+  774 tickets, same number of wrong hits: ledger finds 14.7 more M and loses 0.0; net 14.7 (10th-90th pct 2..29); p<.05 in 0.86

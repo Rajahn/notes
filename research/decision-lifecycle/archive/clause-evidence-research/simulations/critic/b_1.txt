@@ -1,0 +1,8 @@
+all non-M with one broken fact | NO learning: fact with the fewest yes answers           0.928
+all non-M with one broken fact | learned from 1000 verdicts (EM)                         0.938
+top 1% of non-M by strength | NO learning: fact with the fewest yes answers              0.765
+top 1% of non-M by strength | learned from 1000 verdicts (EM)                            0.685
+top 1% | always guess the most common broken fact there                                  0.532
+top 5% of non-M by strength | NO learning: fact with the fewest yes answers              0.856
+top 5% of non-M by strength | learned from 1000 verdicts (EM)                            0.843
+top 5% | always guess the most common broken fact there                                  0.524

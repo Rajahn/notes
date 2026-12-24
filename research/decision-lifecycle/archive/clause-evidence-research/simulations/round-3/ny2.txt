@@ -1,0 +1,4 @@
+  recall at zero false N           arguable 0%: 0.77  arguable 5%: 0.65  arguable 10%: 0.62
+  area up to 5% let through        arguable 0%: 0.98  arguable 5%: 0.96  arguable 10%: 0.91
+  area up to 10% let through       arguable 0%: 0.99  arguable 5%: 0.98  arguable 10%: 0.97
+  whole ordering                   arguable 0%: 1.00  arguable 5%: 0.99  arguable 10%: 0.97

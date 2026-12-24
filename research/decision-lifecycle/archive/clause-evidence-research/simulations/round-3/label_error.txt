@@ -1,0 +1,13 @@
+true N 0.005 U .010  reviewer error 0.00 | one reader: median hits     97, proven by 200/400/1200: 0.95/1.00/1.00 | flagged hits reread twice:     97, 0.96/1.00/1.00
+true N 0.005 U .010  reviewer error 0.01 | one reader: median hits    146, proven by 200/400/1200: 0.73/0.98/1.00 | flagged hits reread twice:     97, 0.96/1.00/1.00
+true N 0.005 U .010  reviewer error 0.02 | one reader: median hits    226, proven by 200/400/1200: 0.45/0.84/1.00 | flagged hits reread twice:     97, 0.95/1.00/1.00
+true N 0.005 U .010  reviewer error 0.03 | one reader: median hits    306, proven by 200/400/1200: 0.31/0.64/0.98 | flagged hits reread twice:    100, 0.94/1.00/1.00
+true N 0.005 U .010  reviewer error 0.05 | one reader: median hits   >1200, proven by 200/400/1200: 0.10/0.22/0.49 | flagged hits reread twice:    140, 0.83/1.00/1.00
+true N 0.010 U .010  reviewer error 0.00 | one reader: median hits    143, proven by 200/400/1200: 0.78/0.97/1.00 | flagged hits reread twice:    143, 0.74/0.98/1.00
+true N 0.010 U .010  reviewer error 0.01 | one reader: median hits    201, proven by 200/400/1200: 0.50/0.86/1.00 | flagged hits reread twice:    143, 0.76/0.98/1.00
+true N 0.010 U .010  reviewer error 0.02 | one reader: median hits    290, proven by 200/400/1200: 0.33/0.69/0.99 | flagged hits reread twice:    143, 0.73/0.98/1.00
+true N 0.010 U .010  reviewer error 0.03 | one reader: median hits    525, proven by 200/400/1200: 0.18/0.39/0.86 | flagged hits reread twice:    143, 0.76/0.97/1.00
+true N 0.010 U .010  reviewer error 0.05 | one reader: median hits   >1200, proven by 200/400/1200: 0.07/0.12/0.25 | flagged hits reread twice:    149, 0.67/0.95/1.00
+losing release, N 6%: ever proven within 1200 hits, one reader / reread: 0 0.0025 0.0075
+losing release, N 6%: ever proven within 1200 hits, one reader / reread: 0.02 0.0 0.01
+losing release, N 6%: ever proven within 1200 hits, one reader / reread: 0.05 0.0 0.0075

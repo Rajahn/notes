@@ -1,0 +1,16 @@
+seed 2
+0.0|single+veto min5|0.3758|0.0604|-45.47
+0.0|pairs+veto min2|0.1423|0.0132|26.88
+0.0|role votes|0.6036|0.0046|144.46
+0.0|family votes|0.5369|0.0033|132.93
+0.0|single OR role votes|0.7049|0.0368|31.72
+0.3|single+veto min5|0.3223|0.0651|-48.80
+0.3|pairs+veto min2|0.1602|0.0331|10.75
+0.3|role votes|0.4772|0.0104|96.20
+0.3|family votes|0.4346|0.0081|94.30
+0.3|single OR role votes|0.5630|0.0447|-2.76
+0.6|single+veto min5|0.3305|0.0604|-40.38
+0.6|pairs+veto min2|0.1815|0.0406|2.63
+0.6|role votes|0.3471|0.0153|63.48
+0.6|family votes|0.2764|0.0084|61.36
+0.6|single OR role votes|0.4576|0.0497|-17.82

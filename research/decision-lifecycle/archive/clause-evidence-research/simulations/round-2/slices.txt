@@ -1,0 +1,9 @@
+clean hits needed 62 | tickets needed when the improvement adds
+  +15pp recall (one fact read better, shared by several mechanisms)    1.815% of tickets -> 3,416
+  +5pp recall                                                          0.605% of tickets -> 10,248
+  rule with 4 dev hits of 661 (seam)                                   0.253% of tickets -> 24,471
+  rule with 2 dev hits of 661 (stain or hardware)                      0.127% of tickets -> 48,941
+  the three together                                                   0.507% of tickets -> 12,235
+target on the main holdout: 89 true, 31 hit now; 50% needs 45 65% needs 58 -> extra 14 27 of 58 missed
+ceiling test on 100 true cases: 75 right -> 95% lower bound 0.669 | 64 right -> upper bound 0.72 | 0 wrong of 100 look-alikes -> upper bound 0.03
+40 clean checks: chance to pass with false share 6%, 10%, 20%, and .5%: [0.084, 0.015, 0.0, 0.818]

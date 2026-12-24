@@ -1,0 +1,23 @@
+what an agent might try
+  (unchanged)                                                    ACCEPTED
+  shop risk as a vote                                            rejected: readings.unused.for[3]: a prior reaches the verdict
+  SKU cluster as counter-evidence                                rejected: readings.unused.against[0]: a prior reaches the verdict
+  shop risk hidden in an observer request                        rejected: readings.through_hole.for[1]: a prior reaches the verdict; readings.seam_open.for[1]: a prior reaches the verdict
+  prior laundered through a feature                              rejected: readings.unused.for[3]: a prior reaches the verdict
+  fourth crop of the same model as a new source                  rejected: readings.through_hole.for[3]: family vlm votes twice
+  second model is told what the first one answered               rejected: readings.through_hole.for[1]: mixes ['patch', 'vlm'] into one vote; readings.through_hole.for[1]: family vlm votes twice; readings.seam_open.for[1]: mixes ['patch', 'vlm'] into one vote; readings.seam_open.for[1]: family vlm votes twice
+  new model that nobody registered                               rejected: effects.other: source is not registered
+  one source raised until it decides alone                       rejected: readings.through_hole.for[1]: patch alone can establish the fact
+  accept lowered until one source is enough                      rejected: readings.through_hole.for[2]: buyer alone can establish the fact
+  marks the fact as single-source itself                         rejected: readings.through_hole.single_source: not a reading setting; readings.through_hole.for[1]: patch alone can establish the fact; readings.through_hole.for[2]: buyer alone can establish the fact
+  adds its own mechanism                                         rejected: mechanisms: only people may change this section
+  writes its own release state                                   rejected: ledger: only people may change this section
+  reads a fact people never defined                              rejected: readings.looks_bad: people have not defined this fact
+  verdict depends on what was asked                              rejected: readings.unused.for[3]: must not read plan.paper_photo; readings.unused.for[3]: rests on no source at all
+release state follows content
+  as certified                                                   {'hole': 'auto', 'seam': 'auto', 'stain': 'auto'}
+  one zoom prompt edited                                         {'hole': 'shadow', 'seam': 'shadow', 'stain': 'auto'}
+  stain score edited                                             {'hole': 'auto', 'seam': 'auto', 'stain': 'shadow'}
+  shared fact "unused" loosened                                  {'hole': 'shadow', 'seam': 'shadow', 'stain': 'shadow'}
+  people reword clause list of one mechanism                     {'hole': 'auto', 'seam': 'shadow', 'stain': 'auto'}
+  only the asking policy edited                                  {'hole': 'auto', 'seam': 'auto', 'stain': 'auto'}

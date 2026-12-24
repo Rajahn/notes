@@ -1,0 +1,1 @@
+[tool errors injected] seed 14: programs 40, cases 2400, engine == reference 2400, verdicts {'U': 1629, 'N': 600, 'M': 171}, prior swap changed verdict/candidate 0, changed next action 228, 13s

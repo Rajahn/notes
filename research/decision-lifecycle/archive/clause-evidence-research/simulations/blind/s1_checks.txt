@@ -1,0 +1,21 @@
+False real M/N/U [0.2903 0.427  0.2828] patterns|nonM [0.2113 0.2696 0.1202 0.1486 0.0661 0.0843 0.0998]
+  max |yes rate - Phi| over observers 0.0016 real [0 0 0 0 1 1 1 1 2 2 2 2]
+  mean answer corr within nominal fact2 group (M tickets): 0.306  fact1 group 0.286  fact1-vs-swapped nan
+True real M/N/U [0.2908 0.4265 0.2827] patterns|nonM [0.2097 0.2692 0.1209 0.149  0.0659 0.0853 0.1   ]
+  max |yes rate - Phi| over observers 0.0014 real [0 0 0 0 0 0 0 1 2 2 2 2]
+  mean answer corr within nominal fact2 group (M tickets): 0.148  fact1 group 0.299  fact1-vs-swapped 0.278
+True nom M/N/U [0.2898 0.4276 0.2826] patterns|nonM [0.2113 0.2701 0.1186 0.149  0.0661 0.0848 0.1002]
+  max |yes rate - Phi| over observers 0.0014 real [0 0 0 0 0 1 0 0 2 2 2 2]
+  mean answer corr within nominal fact2 group (M tickets): 0.294  fact1 group 0.284  fact1-vs-swapped 0.043
+seed 0 clean ll default -4164.8444 its 108 best of 15 random starts -4164.8444 worst -4164.8444 default run long -4164.8444 (186)
+seed 1 swapped ll default -4044.2541 its 59 best of 15 random starts -4044.2541 worst -4044.2541 default run long -4044.2541 (104)
+seed 2 clean ll default -4203.4614 its 103 best of 15 random starts -4203.4614 worst -4203.4614 default run long -4203.4614 (172)
+seed 3 swapped ll default -4190.4391 its 139 best of 15 random starts -4190.4391 worst -4190.4391 default run long -4190.4391 (268)
+seed 4 clean ll default -4193.8846 its 102 best of 15 random starts -4193.8846 worst -4193.8846 default run long -4193.8846 (174)
+seed 5 swapped ll default -4014.2129 its 105 best of 15 random starts -4014.2129 worst -4014.2129 default run long -4014.2129 (194)
+seed 6 clean ll default -4157.4246 its 81 best of 15 random starts -4157.4246 worst -4157.4246 default run long -4157.4246 (144)
+seed 7 swapped ll default -4113.4878 its 162 best of 15 random starts -4113.4878 worst -4113.4878 default run long -4113.4877 (307)
+seed 8 clean ll default -4166.7415 its 76 best of 15 random starts -4166.7415 worst -4166.7415 default run long -4166.7415 (120)
+seed 9 swapped ll default -4054.6890 its 91 best of 15 random starts -4054.6890 worst -4054.6890 default run long -4054.6889 (168)
+seed 10 clean ll default -4157.2941 its 71 best of 15 random starts -4157.2941 worst -4157.2941 default run long -4157.2941 (116)
+seed 11 swapped ll default -4031.6416 its 89 best of 15 random starts -4031.6416 worst -4031.6416 default run long -4031.6416 (163)

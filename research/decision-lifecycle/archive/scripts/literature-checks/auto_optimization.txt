@@ -1,0 +1,27 @@
+loss 20 break-even error 0.0476 clean rulings needed (95%) 62 share of 290 M 0.214
+loss 2 break-even error 0.3333 clean rulings needed (95%) 8 share of 290 M 0.028
+false N 0 needs total new M rulings 62
+false N 1 needs total new M rulings 98
+false N 2 needs total new M rulings 131
+false N 3 needs total new M rulings 161
+alpha 0.05 (losses, wins needed, net recall gain pp on 290 M) [(0, 5, 1.7), (2, 9, 2.4), (5, 13, 2.8), (10, 20, 3.4)]
+alpha 0.0025 (losses, wins needed, net recall gain pp on 290 M) [(0, 9, 3.1), (2, 14, 4.1), (5, 20, 5.2), (10, 29, 6.6)]
+alpha 0.001 (losses, wins needed, net recall gain pp on 290 M) [(0, 10, 3.4), (2, 16, 4.8), (5, 22, 5.9), (10, 31, 7.2)]
+alpha 0.00025 (losses, wins needed, net recall gain pp on 290 M) [(0, 12, 4.1), (2, 18, 5.5), (5, 25, 6.9), (10, 34, 8.3)]
+kept 0.391 gap 0.123
+kept 0.448 gap 0.16
+kept 0.762 gap 0.035
+ScoNe train gain 17.6 test gain 10.3 diff 7.3
+HotPotQA train gain 13.6 test gain 10.3 diff 3.3
+HoVer train gain 14.5 test gain 13.7 diff 0.8
+HotCond train gain 14.6 test gain 17.3 diff -2.7
+Iris train gain 52.0 test gain 47.7 diff 4.3
+IrisTypo train gain 34.4 test gain 36.7 diff -2.3
+Heart train gain 51.9 test gain 47.4 diff 4.5
+REUSE n 300 [(1, 0, 5.8), (10, 2, 9.8), (30, 3, 12.0)]
+REUSE n 1000 [(1, 0, 3.2), (10, 2, 5.4), (30, 3, 6.6)]
+null best of 1 on n=290, 5% discordant: median, 95th pct (pp) (0.0, 2.1)
+null best of 10 on n=290, 5% discordant: median, 95th pct (pp) (2.1, 3.4)
+null best of 20 on n=290, 5% discordant: median, 95th pct (pp) (2.4, 3.8)
+OPTIMAS TextGrad minus unoptimised [-0.33, -0.5, 0.58, -8.94, -0.96]
+OPTIMAS DSPy minus unoptimised [-3.03, 2.8, 0.67, 11.1, -2.86]

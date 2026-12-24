@@ -1,0 +1,1 @@
+good 20%, bad N share 6%-50%, holdout tries 1, min TP 5, ideas 80              OLD: released  22.3, losing  14.5 ( 65%), net/10k    -2965 | NEW: released  5.1, losing 0.010 ( 0.2%), runs with any losing 1.0%, losing batches/run 0.000, fact checks 855, hits judged 521, real FP-N in service 3.8, net/10k  138.5, extra M 14.1%

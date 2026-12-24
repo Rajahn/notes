@@ -1,0 +1,11 @@
+== non-M tickets usually break several facts together (.2/.3/.5)
+  a weakest + 1e-6*sum tie-break (as in code)          recall 0.585  payoff/1000  120.0
+  b weakest, no additive tie-break                     recall 0.584  payoff/1000  119.2
+  c plain sum (their baseline)                         recall 0.464  payoff/1000   98.7
+  d weakest with prior of each fact + tie-break        recall 0.571  payoff/1000  121.3
+  e full posterior with pattern prior (best)           recall 0.578  payoff/1000  121.1
+  f gate every fact >= 2/4, then SUM                   recall 0.609  payoff/1000  113.3
+  f gate every fact >= 3/4, then SUM                   recall 0.388  payoff/1000   96.6
+  g gate every fact >= 2/4, then WEAKEST               recall 0.585  payoff/1000  120.0
+  g gate every fact >= 3/4, then WEAKEST               recall 0.388  payoff/1000   96.6
+  h logistic on fact counts (additive), 1000 labels    recall 0.577  payoff/1000  116.4

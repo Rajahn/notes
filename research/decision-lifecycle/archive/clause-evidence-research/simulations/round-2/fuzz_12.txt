@@ -1,0 +1,1 @@
+seed 12: programs 40, cases 2400, engine == reference 2400, verdicts {'U': 1743, 'N': 518, 'M': 139}, prior swap changed verdict/candidate 0, changed next action 171, 12s

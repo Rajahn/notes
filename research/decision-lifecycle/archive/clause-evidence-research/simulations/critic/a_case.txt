@@ -1,0 +1,11 @@
+== strong shared ticket effect (rho_case .3)
+  a weakest + 1e-6*sum tie-break (as in code)          recall 0.349  payoff/1000   54.7
+  b weakest, no additive tie-break                     recall 0.349  payoff/1000   54.7
+  c plain sum (their baseline)                         recall 0.278  payoff/1000   47.4
+  d weakest with prior of each fact + tie-break        recall 0.357  payoff/1000   55.9
+  e full posterior with pattern prior (best)           recall 0.349  payoff/1000   55.1
+  f gate every fact >= 2/4, then SUM                   recall 0.278  payoff/1000   47.4
+  f gate every fact >= 3/4, then SUM                   recall 0.325  payoff/1000   49.9
+  g gate every fact >= 2/4, then WEAKEST               recall 0.349  payoff/1000   54.7
+  g gate every fact >= 3/4, then WEAKEST               recall 0.350  payoff/1000   54.9
+  h logistic on fact counts (additive), 1000 labels    recall 0.265  payoff/1000   20.7

@@ -1,0 +1,3 @@
+patched  all tools answered -> resolved U []
+patched  one zoom reading failed -> resolved U []
+patched  one zoom reading not taken -> resolved U []

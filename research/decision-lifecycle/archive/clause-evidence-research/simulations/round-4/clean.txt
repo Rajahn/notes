@@ -1,0 +1,33 @@
+columns: precision, recall, % of runs that read as reaching 90/70
+--- program true 80%/65%
+  truth                80.0 65.0 0
+  recorded labels      71.4 59.1 0
+  perfect reviewer           disagreements only 81.0 68.1 0 | every ticket 80.0 65.0 0
+  AI 90% right, independent  disagreements only 82.0 69.9 1 | every ticket 74.0 54.5 0
+  AI repeats program 25%     disagreements only 86.4 76.5 15 | every ticket 80.5 63.5 0
+  AI repeats program 50%     disagreements only 91.0 83.8 66 | every ticket 87.0 73.8 17
+  AI repeats program 75%     disagreements only 95.5 91.5 99 | every ticket 93.5 85.8 92
+--- program true 85%/60%
+  truth                85.0 60.0 0
+  recorded labels      75.6 54.3 0
+  perfect reviewer           disagreements only 85.7 63.2 1 | every ticket 85.0 60.0 0
+  AI 90% right, independent  disagreements only 86.2 65.1 3 | every ticket 78.0 49.9 0
+  AI repeats program 25%     disagreements only 89.6 72.1 35 | every ticket 83.5 58.7 0
+  AI repeats program 50%     disagreements only 93.1 80.1 87 | every ticket 89.0 69.4 21
+  AI repeats program 75%     disagreements only 96.5 89.3 100 | every ticket 94.5 82.9 96
+--- program true 90%/70%
+  truth                90.0 70.0 30
+  recorded labels      79.8 63.2 0
+  perfect reviewer           disagreements only 90.5 72.8 47 | every ticket 90.0 70.0 30
+  AI 90% right, independent  disagreements only 90.3 74.0 50 | every ticket 82.0 57.9 0
+  AI repeats program 25%     disagreements only 92.8 79.5 86 | every ticket 86.5 65.8 3
+  AI repeats program 50%     disagreements only 95.2 85.7 99 | every ticket 91.0 75.3 61
+  AI repeats program 75%     disagreements only 97.6 92.5 100 | every ticket 95.5 86.5 99
+--- program true 92%/46%
+  truth                92.0 46.0 0
+  recorded labels      81.4 41.5 0
+  perfect reviewer           disagreements only 92.4 49.3 0 | every ticket 92.0 46.0 0
+  AI 90% right, independent  disagreements only 92.1 51.2 0 | every ticket 83.6 37.9 0
+  AI repeats program 25%     disagreements only 94.0 58.9 1 | every ticket 87.7 46.0 0
+  AI repeats program 50%     disagreements only 96.0 68.7 40 | every ticket 91.8 57.3 0
+  AI repeats program 75%     disagreements only 98.0 81.7 99 | every ticket 95.9 73.7 78

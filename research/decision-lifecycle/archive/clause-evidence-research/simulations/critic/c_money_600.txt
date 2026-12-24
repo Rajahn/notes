@@ -1,0 +1,4 @@
+n=600 a masked at 4.8%                                                   false share 0.035 | released in 0.69 of runs, false share when released 0.051 | recall 0.196 | payoff per batch, all non-M=N  -13.6 (P<0 0.33), 60% N   11.8
+n=600 b best weights at 4.8%                                             false share 0.041 | released in 0.87 of runs, false share when released 0.048 | recall 0.297 | payoff per batch, all non-M=N  -14.1 (P<0 0.40), 60% N   22.0
+n=600 c five-fold cross-fitted line, plain                               false share 0.038 | released in 0.76 of runs, false share when released 0.050 | recall 0.215 | payoff per batch, all non-M=N  -14.9 (P<0 0.38), 60% N   12.9
+n=600 d best weights, payoff-optimal cut (oracle)                        false share 0.009 | released in 1.00 of runs, false share when released 0.009 | recall 0.239 | payoff per batch, all non-M=N   54.5 (P<0 0.00), 60% N   59.8

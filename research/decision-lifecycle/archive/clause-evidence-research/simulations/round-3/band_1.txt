@@ -1,0 +1,15 @@
+bad=1 tickets   1000 each mechanism alone   extra M per 1000   0.0 (recall + 0.0 pts)  net   0.0  P(net<0) 0.000  worst mechanism    0.0  hits reviewed    63
+bad=1 tickets   1000 shared bands           extra M per 1000   0.0 (recall + 0.0 pts)  net   0.0  P(net<0) 0.000  worst mechanism    0.0  hits reviewed    73
+bad=1 tickets   1000 shared bands + guard   extra M per 1000   0.0 (recall + 0.0 pts)  net   0.0  P(net<0) 0.000  worst mechanism    0.0  hits reviewed    73
+bad=1 tickets   2000 each mechanism alone   extra M per 1000   0.0 (recall + 0.0 pts)  net   0.0  P(net<0) 0.000  worst mechanism    0.0  hits reviewed   127
+bad=1 tickets   2000 shared bands           extra M per 1000   0.0 (recall + 0.0 pts)  net   0.0  P(net<0) 0.000  worst mechanism    0.0  hits reviewed   147
+bad=1 tickets   2000 shared bands + guard   extra M per 1000   0.0 (recall + 0.0 pts)  net   0.0  P(net<0) 0.000  worst mechanism    0.0  hits reviewed   147
+bad=1 tickets   5000 each mechanism alone   extra M per 1000   0.5 (recall + 0.2 pts)  net   0.4  P(net<0) 0.000  worst mechanism    0.0  hits reviewed   317
+bad=1 tickets   5000 shared bands           extra M per 1000  12.5 (recall + 4.3 pts)  net  11.2  P(net<0) 0.000  worst mechanism    0.1  hits reviewed   359
+bad=1 tickets   5000 shared bands + guard   extra M per 1000  12.5 (recall + 4.3 pts)  net  11.2  P(net<0) 0.000  worst mechanism    0.1  hits reviewed   359
+bad=1 tickets  10000 each mechanism alone   extra M per 1000   6.4 (recall + 2.2 pts)  net   5.2  P(net<0) 0.000  worst mechanism    0.0  hits reviewed   620
+bad=1 tickets  10000 shared bands           extra M per 1000  31.6 (recall +10.9 pts)  net  26.0  P(net<0) 0.000  worst mechanism   -0.1  hits reviewed   597
+bad=1 tickets  10000 shared bands + guard   extra M per 1000  31.0 (recall +10.7 pts)  net  25.9  P(net<0) 0.000  worst mechanism   -0.1  hits reviewed   597
+bad=1 tickets  20000 each mechanism alone   extra M per 1000  22.0 (recall + 7.6 pts)  net  17.7  P(net<0) 0.000  worst mechanism    0.0  hits reviewed  1109
+bad=1 tickets  20000 shared bands           extra M per 1000  44.5 (recall +15.4 pts)  net  34.2  P(net<0) 0.000  worst mechanism   -0.8  hits reviewed   920
+bad=1 tickets  20000 shared bands + guard   extra M per 1000  42.7 (recall +14.7 pts)  net  34.5  P(net<0) 0.000  worst mechanism   -0.3  hits reviewed   920

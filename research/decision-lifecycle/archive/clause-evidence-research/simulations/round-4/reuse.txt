@@ -1,0 +1,20 @@
+--- mixed q 0.4-1.0
+d= 4 K=  1  changed 51%  P read 93.5 real 90.5 (gap 3.1)  R read 44.4 real 43.3 (gap 1.1)  really below 90%: 37%
+d= 4 K= 10  changed 79%  P read 93.7 real 91.2 (gap 2.5)  R read 46.7 real 43.7 (gap 3.0)  really below 90%: 16%
+d= 4 K=100  changed 84%  P read 94.1 real 91.7 (gap 2.4)  R read 49.3 real 43.9 (gap 5.4)  really below 90%: 6%
+d= 8 K=  1  changed 42%  P read 93.3 real 89.8 (gap 3.5)  R read 48.1 real 47.0 (gap 1.1)  really below 90%: 46%
+d= 8 K= 10  changed 82%  P read 93.5 real 91.2 (gap 2.3)  R read 51.0 real 47.7 (gap 3.3)  really below 90%: 22%
+d= 8 K=100  changed 89%  P read 94.0 real 91.9 (gap 2.2)  R read 54.7 real 48.0 (gap 6.7)  really below 90%: 10%
+d=16 K=  1  changed 29%  P read 93.3 real 90.3 (gap 3.1)  R read 56.1 real 55.1 (gap 1.0)  really below 90%: 37%
+d=16 K= 10  changed 86%  P read 93.6 real 91.6 (gap 2.0)  R read 59.4 real 55.9 (gap 3.5)  really below 90%: 22%
+d=16 K=100  changed 95%  P read 94.1 real 92.4 (gap 1.7)  R read 64.5 real 56.4 (gap 8.1)  really below 90%: 9%
+--- mostly clean q 0.7-1.0
+d= 4 K=  1  changed 64%  P read 93.8 real 91.4 (gap 2.4)  R read 44.5 real 43.8 (gap 0.8)  really below 90%: 1%
+d= 4 K= 10  changed 81%  P read 94.0 real 91.7 (gap 2.3)  R read 47.4 real 43.9 (gap 3.4)  really below 90%: 0%
+d= 4 K=100  changed 84%  P read 94.1 real 91.9 (gap 2.2)  R read 49.9 real 44.0 (gap 5.9)  really below 90%: 0%
+d= 8 K=  1  changed 61%  P read 93.6 real 91.2 (gap 2.5)  R read 48.6 real 47.6 (gap 0.9)  really below 90%: 25%
+d= 8 K= 10  changed 86%  P read 93.8 real 91.7 (gap 2.1)  R read 52.2 real 47.9 (gap 4.3)  really below 90%: 12%
+d= 8 K=100  changed 90%  P read 94.2 real 92.1 (gap 2.1)  R read 55.6 real 48.1 (gap 7.5)  really below 90%: 6%
+d=16 K=  1  changed 53%  P read 93.4 real 91.0 (gap 2.4)  R read 56.6 real 55.6 (gap 1.1)  really below 90%: 32%
+d=16 K= 10  changed 92%  P read 93.8 real 92.1 (gap 1.7)  R read 61.2 real 56.2 (gap 5.0)  really below 90%: 15%
+d=16 K=100  changed 95%  P read 94.3 real 92.6 (gap 1.7)  R read 65.7 real 56.6 (gap 9.2)  really below 90%: 7%

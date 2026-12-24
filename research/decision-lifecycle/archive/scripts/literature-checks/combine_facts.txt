@@ -1,0 +1,25 @@
+m=2 n=2
+  product   P(M|all true)=0.9477  P(M|only fact1 false)=0.1557  P(M|all false)=0.003700  E[e|near miss]=65.790  E[e|all false]=1.000
+  mean      P(M|all true)=0.9639  P(M|only fact1 false)=0.8119  P(M|all false)=0.019900  E[e|near miss]=33.395  E[e|all false]=1.000
+  min       P(M|all true)=0.6561  P(M|only fact1 false)=0.0081  P(M|all false)=0.000100  E[e|near miss]=0.846  E[e|all false]=0.056
+  harmonic  P(M|all true)=0.6561  P(M|only fact1 false)=0.0081  P(M|all false)=0.000100  E[e|near miss]=1.000  E[e|all false]=0.063
+m=3 n=2
+  product   P(M|all true)=0.9842  P(M|only fact1 false)=0.7120  P(M|all false)=0.001270  E[e|near miss]=4328.340  E[e|all false]=1.000
+  mean      P(M|all true)=0.9931  P(M|only fact1 false)=0.9643  P(M|all false)=0.029701  E[e|near miss]=44.193  E[e|all false]=1.000
+  min       P(M|all true)=0.5314  P(M|only fact1 false)=0.0066  P(M|all false)=0.000001  E[e|near miss]=0.721  E[e|all false]=0.019
+  harmonic  P(M|all true)=0.5314  P(M|only fact1 false)=0.0066  P(M|all false)=0.000001  E[e|near miss]=1.000  E[e|all false]=0.024
+m=4 n=2
+  product   P(M|all true)=0.9950  P(M|only fact1 false)=0.9046  P(M|all false)=0.000432  E[e|near miss]=284762.046  E[e|all false]=1.000
+  mean      P(M|all true)=0.9987  P(M|only fact1 false)=0.9932  P(M|all false)=0.039404  E[e|near miss]=49.593  E[e|all false]=1.000
+  min       P(M|all true)=0.4305  P(M|only fact1 false)=0.0053  P(M|all false)=0.000000  E[e|near miss]=0.620  E[e|all false]=0.014
+  harmonic  P(M|all true)=0.4305  P(M|only fact1 false)=0.0053  P(M|all false)=0.000000  E[e|near miss]=1.000  E[e|all false]=0.018
+m=4 n=3
+  product   P(M|all true)=0.9995  P(M|only fact1 false)=0.9593  P(M|all false)=0.000050  E[e|near miss]=151957855.560  E[e|all false]=1.000
+  mean      P(M|all true)=0.9946  P(M|only fact1 false)=0.9801  P(M|all false)=0.003994  E[e|near miss]=400.473  E[e|all false]=1.000
+  min       P(M|all true)=0.2824  P(M|only fact1 false)=0.0004  P(M|all false)=0.000000  E[e|near miss]=0.539  E[e|all false]=0.002
+  harmonic  P(M|all true)=0.6590  P(M|only fact1 false)=0.0112  P(M|all false)=0.000000  E[e|near miss]=1.000  E[e|all false]=0.003
+m=5 n=3
+  product   P(M|all true)=0.9997  P(M|only fact1 false)=0.9802  P(M|all false)=0.000003  E[e|near miss]=81089422628.539  E[e|all false]=1.000
+  mean      P(M|all true)=0.9985  P(M|only fact1 false)=0.9946  P(M|all false)=0.004990  E[e|near miss]=427.105  E[e|all false]=1.000
+  min       P(M|all true)=0.2059  P(M|only fact1 false)=0.0003  P(M|all false)=0.000000  E[e|near miss]=0.457  E[e|all false]=0.002
+  harmonic  P(M|all true)=0.7778  P(M|only fact1 false)=0.0186  P(M|all false)=0.000000  E[e|near miss]=1.000  E[e|all false]=0.002

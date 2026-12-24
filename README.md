@@ -30,8 +30,9 @@
 | 内容 | 入口 | 说明 |
 |---|---|---|
 | 决策引擎研究评估与前沿教材 | [交付总览](research/engine-evaluation-and-textbook/README.md) · [目录](research/engine-evaluation-and-textbook/SUMMARY.md) | 对 `engine-cli-minimal` 提交 `b831a5f` 的整体研究：五份研究评估报告；一份教材蓝图加十二章教材，每章从引擎里一个真实的决定出发，经手算例子长出定理，再回到引擎；正文每个数字背后的验算脚本与输出 |
+| 个案决策全流程：每个环节叫什么、怎么做 | [总览](research/decision-lifecycle/README.md) · [目录](research/decision-lifecycle/SUMMARY.md) | 讲清一套按材料和规则作决定的系统要经过的各个环节：写规则、认定事实、标注、检验答案、选取个案、数据配比、自动修改、验收、监测。十五章正文，逐章给出中英文学术名称、主要方法和步骤，附练习；另有术语对照表、201 个来源的说明、示例脚本与输出，以及前几轮分析材料的归档 |
 
-这部分也编成了电子书，和甲篇、乙篇一起发布在 GitHub Pages 站点上，有网页版和 PDF。网页版和 PDF 里，指向验算脚本和输出记录的链接打开的是 GitHub 上的文件。
+第一项也编成了电子书，和甲篇、乙篇一起发布在 GitHub Pages 站点上，有网页版和 PDF。网页版和 PDF 里，指向验算脚本和输出记录的链接打开的是 GitHub 上的文件。第二项没有编进电子书，直接在 GitHub 上阅读。
 
 ## 阅读方式
 
@@ -39,7 +40,7 @@
 |---|---|
 | 在线阅读 | GitHub Pages 站点，首页列出甲篇、乙篇和研究评估与教材三本书的网页版和 PDF 下载链接（启用方法见下文） |
 | 离线 PDF | 每本书一个 PDF，A4 排版，带封面、页码和书签，练习答案全部展开 |
-| 直接看源文件 | 源文件是 Markdown，公式用 `$...$` 和 `$$...$$`，可以在 GitHub 上直接阅读：[甲篇目录](design/src/SUMMARY.md)、[乙篇目录](theory/src/SUMMARY.md)、[研究评估与教材目录](research/engine-evaluation-and-textbook/SUMMARY.md) |
+| 直接看源文件 | 源文件是 Markdown，公式用 `$...$` 和 `$$...$$`，可以在 GitHub 上直接阅读：[甲篇目录](design/src/SUMMARY.md)、[乙篇目录](theory/src/SUMMARY.md)、[研究评估与教材目录](research/engine-evaluation-and-textbook/SUMMARY.md)、[个案决策全流程目录](research/decision-lifecycle/SUMMARY.md) |
 
 目录中暂不可点的条目是尚未撰写的章节。
 

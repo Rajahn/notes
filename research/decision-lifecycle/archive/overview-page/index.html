@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>个案决策全景图</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#262320);
+--ink:light-dark(#141210,#f3f0eb);--soft:light-dark(#57524b,#b8b1a7);--line:light-dark(#c3beb6,#48433d);
+--brick:#c8371e;--on:light-dark(#fff,#171513);
+--g2:light-dark(#79736a,#9a9389);--g3:light-dark(#aaa49b,#6b655d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Schibsted Grotesk","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding:0 32px}
+section{padding:68px 0}
+.alt{background:var(--panel)}.alt .card{background:var(--bg)}
+.night{color-scheme:dark;background:#171513;color:var(--ink)}
+.act{background:var(--brick);color:#fff}
+h1,h2,h3{font-weight:700;margin:0;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.22}
+h2{font-size:clamp(25px,3.1vw,38px);line-height:1.32;margin-bottom:22px;max-width:24em}
+h3{font-size:21px;line-height:1.45;margin:38px 0 10px}
+p{margin:0 0 16px;max-width:40em}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--brick);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:3px}
+.act a{text-decoration-color:#fff}
+a:focus-visible,.bar i:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.small{font-size:15px;line-height:1.65;color:var(--soft)}
+.scroll{overflow-x:auto}
+
+header{padding:52px 0 40px}
+header .w{display:grid;gap:22px 56px}
+.key{list-style:none;margin:0;padding:0}
+.key li{padding:9px 0;border-top:1px solid var(--line);line-height:1.6}
+.key b{display:block}
+
+nav{background:var(--ink);color:var(--bg)}
+nav .scroll{display:flex;gap:4px 24px;white-space:nowrap}
+nav a{flex:none;padding:12px 0;font-size:15px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+
+.map{margin:0}
+.map figcaption{margin-top:16px;max-width:44em}
+.g{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr) 64px minmax(0,1fr)}
+.g>h3{font-size:18px;margin:0 0 12px;text-align:center}
+.n{background:var(--panel);padding:11px 14px 12px;position:relative}
+.n b{font-size:17px;line-height:1.4;display:block}
+.n p{font-size:14.5px;line-height:1.55;margin:2px 0 0;color:var(--soft)}
+.n .x{display:none}
+.tag{background:var(--ink);color:var(--bg);font-size:13px;font-weight:500;line-height:1.5;padding:1px 8px;float:right;margin:1px 0 0 8px}
+.v,.h,.u{position:relative;font-size:13.5px;line-height:1.3}
+.v,.u{min-height:36px;display:flex;align-items:center;padding-left:calc(50% + 14px)}
+.v::before,.u::before{content:"";position:absolute;left:calc(50% - 1px);top:4px;bottom:5px;border-left:2px solid}
+.v::after,.u::after{content:"";position:absolute;left:calc(50% - 5px);width:10px;height:10px;border:solid;transform:rotate(45deg)}
+.v::after{bottom:6px;border-width:0 2px 2px 0}
+.u::before{top:6px;bottom:4px}.u::after{top:6px;border-width:2px 0 0 2px}
+.h{display:flex;align-items:center;justify-content:center;padding-bottom:34px;text-align:center}
+.h::before{content:"";position:absolute;top:calc(50% - 1px);left:5px;right:6px;border-top:2px solid}
+.h::after{content:"";position:absolute;top:calc(50% - 5px);right:7px;width:10px;height:10px;border:solid;border-width:2px 2px 0 0;transform:rotate(45deg)}
+.c1{grid-column:1}.ga{grid-column:2}.c2{grid-column:3}.gb{grid-column:4}.c3{grid-column:5}
+.r1{grid-row:1}.r2{grid-row:2}.r3{grid-row:3}.r4{grid-row:4}.r5{grid-row:5}.r6{grid-row:6}.r7{grid-row:7}.r8{grid-row:8}.r9{grid-row:9}.r10{grid-row:10}.r11{grid-row:11}
+.r35{grid-row:3/6}.r911{grid-row:9/12}
+.hub{background:var(--brick);color:#fff;padding:18px 20px 20px}
+.hub h3{margin:0;font-size:21px}
+.hub>p{margin:2px 0 14px;font-size:16px;max-width:none}
+.why5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;list-style:none;margin:0;padding:0}
+.why5 li{background:var(--panel);color:var(--ink);padding:12px 14px 13px;font-size:15px;line-height:1.5;display:flex;flex-direction:column;gap:8px}
+.why5 b{font-size:16px}
+.why5 span{margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.why5 em{font-style:normal;color:var(--soft);display:block;font-size:14px}
+.st{font-style:normal;font-size:14px;float:right;margin-left:8px;line-height:1.7}
+.ok{color:var(--soft)}
+.half{outline:2px solid var(--brick);outline-offset:-2px}
+.bad{background:var(--brick);color:#fff}.bad p{color:#fff}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:18px 0 26px}
+.card{background:var(--panel);padding:20px 22px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card p{margin:0 0 8px}.card p:last-child{margin:0}
+
+.step{display:grid;grid-template-columns:210px minmax(0,1fr) 330px;gap:6px 36px;padding:24px 0;border-top:1px solid var(--line)}
+.step h3{margin:0 0 4px;font-size:20px;line-height:1.4}
+.step p{margin:0 0 10px}.step p:last-child{margin:0}
+.step.dsl{background:var(--panel);border:0;margin:0 -20px;padding:24px 20px}
+.step.dsl+.step{border:0}
+.step.dsl .tag{float:none;display:inline-block;margin:0 0 6px}
+
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.6;margin:8px 0 24px}
+th,td{text-align:start;vertical-align:top;padding:12px 20px 12px 0;border-bottom:1px solid var(--line)}
+thead th{border-bottom:2px solid;font-weight:700}
+tbody th{font-weight:700}
+.num{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+.lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-bottom:22px}
+.lists ul{margin:0;padding:0;list-style:none}
+.lists li{padding:9px 0;border-top:1px solid var(--line);line-height:1.6}
+
+.part{margin:28px 0 30px}
+.part p{margin:0;font-size:15px;line-height:1.5}
+.track{position:relative;padding:30px 0 30px}
+.bar{display:flex;gap:2px;height:28px}
+.bar i{display:block;border-radius:4px;font-style:normal;font-weight:700;font-size:15px;line-height:28px;padding-left:8px}
+.bar i.on{outline:2px solid var(--ink);outline-offset:2px}
+.b1{background:var(--ink);color:var(--on)}.b2{background:var(--g2);color:light-dark(#fff,#141210)}.b3{background:var(--g3);color:light-dark(#141210,#fff)}.b4{background:var(--brick);color:#fff}.bar .b4{text-align:end;padding-right:10px}
+.goal{position:absolute;left:70%;top:24px;bottom:24px;border-left:2px dashed var(--ink)}
+.lab{position:absolute;white-space:nowrap;font-size:14px;line-height:1.4}
+.lab.t{left:70%;top:0;transform:translateX(-50%);font-weight:700}
+.lab.d{right:38.2%;bottom:0}
+.parts td:first-child{padding-left:24px;text-indent:-24px}
+.fix{display:block;text-indent:0;font-size:15px;color:var(--soft)}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:10px;vertical-align:-2px}
+tr.on{background:var(--bg)}
+
+ol.do{list-style:none;margin:28px 0 0;padding:0}
+ol.do>li{padding:22px 0;border-top:1px solid rgba(255,255,255,.45)}
+ol.do h3{margin:0 0 8px}
+ol.do li>p:last-child{margin:0}
+.act .card{background:var(--panel);color:var(--ink)}
+.act .card a{text-decoration-color:var(--brick)}
+.act dl{margin:12px 0 0;display:grid;grid-template-columns:2em minmax(0,1fr);gap:6px 0}.act dt{font-weight:700}.act dd{margin:0}
+.lim{margin:0;padding:0;list-style:none}
+.lim li{padding:11px 0;border-top:1px solid var(--line);max-width:52em}
+
+@media(min-width:900px){
+ header .w{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+ .key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+ nav{position:sticky;top:0;z-index:5}
+}
+@media(max-width:1000px){
+ .step{grid-template-columns:160px minmax(0,1fr);gap:8px 28px}.step aside{grid-column:2}
+}
+@media(max-width:900px){
+ body{font-size:16.5px}.w{padding:0 20px}section{padding:50px 0}
+ .g{grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr) 46px minmax(0,1fr)}
+ .n{padding:9px 10px 10px}.n b{font-size:16px}.n p{font-size:14px}
+ .h,.v,.u{font-size:13px}
+ .why5{grid-template-columns:repeat(2,minmax(0,1fr))}.why5 li:last-child{grid-column:1/-1}
+ .step.dsl{margin:0 -12px;padding:20px 12px}
+}
+@media(max-width:640px){
+ header{padding:32px 0 28px}.w{padding:0 16px}
+ .g{display:block}.g>h3{text-align:start;margin:26px 0 8px;font-size:19px}.g>h3:first-child{margin-top:0}
+ .h,.u,.r11,.r911{display:none}
+ .v{padding-left:34px}.v::before{left:15px}.v::after{left:11px}
+ .n .x{display:block;color:var(--ink);margin-top:4px}
+ .n.bad .x{color:#fff}
+ .hub{margin-top:26px;padding:16px}
+ .why5{grid-template-columns:minmax(0,1fr)}
+ .two,.lists{grid-template-columns:minmax(0,1fr)}.lists{gap:0}
+ .step{grid-template-columns:minmax(0,1fr)}.step aside{grid-column:1}
+ table{font-size:15.5px}
+ .stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+ .stack tbody th{display:block;border:0;padding:0 0 4px;font-size:17px}
+ .stack td{display:block;border:0;padding:3px 0}
+ .stack td::before{content:attr(data-l);display:block;font-size:14px;color:var(--soft)}
+ .parts th,.parts td{padding-right:10px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header><div class="w">
+  <h1>规则没定全，<br>材料也不全，<br>怎样让系统作决定</h1>
+  <div>
+    <p>依据规则，对大量个案逐个作出决定；依据不够时，说明不能决定。售后判责属于这类问题，内容审核、保险理赔、福利资格认定也属于。</p>
+    <ul class="key">
+      <li><b>是不是最难的一类？</b>在“怎样才算对”上是，在“怎样做到”上不是。</li>
+      <li><b>DSL 在哪里？</b>只占图中一格。它让规则执行一致，也让每个决定可以逐步检查。</li>
+      <li><b>卡在哪里？</b>有两种常见情形，规则和人的答案不一致，没有人规定以哪边为准。</li>
+      <li><b>先做什么？</b>请负责人先定<a href="#first">这两种情形</a>怎样处理，再改答案和程序。</li>
+    </ul>
+  </div>
+</div></header>
+
+<nav aria-label="章节"><div class="w scroll">
+  <a href="#map">全景图</a><a href="#what">是什么问题</a><a href="#why">逐步推导</a><a href="#core">真正的难点</a><a href="#loops">三个闭环</a><a href="#hardest">是不是最难</a><a href="#stuck">卡在哪里</a><a href="#borrow">能借什么</a><a href="#first">先做什么</a><a href="#limits">依据和局限</a>
+</div></nav>
+
+<section id="map" style="padding-top:44px"><div class="w">
+<figure class="map">
+  <div class="g">
+    <h3 class="c1 r1">规则从哪里来</h3>
+    <div class="n c1 r2"><i class="st">负责人</i><b>目的与取舍</b><p>想达到什么，两种错误宁可犯哪一种。只能由负责人选定。</p></div>
+    <div class="v c1 r35">写成文字</div>
+    <div class="n c1 r6"><i class="st">负责人</i><b><a href="#s-write">成文规则</a></b><p>写明出现哪些事实时作哪种决定。写不全，词语也有说不清的地方。</p><p class="x">也规定了要认定哪些事实。</p></div>
+    <div class="v c1 r7">写成程序</div>
+    <div class="n c1 r8"><span class="tag">DSL</span><b><a href="#s-split">可执行的规则</a></b><p>保证同样的事实得到同样的决定，不保证规则本身正确。</p><p class="x">用在下面的“决定”。</p></div>
+    <div class="u c1 r911">改好送回各处，再用新的个案检验</div>
+
+    <div class="h ga r6">查什么</div>
+    <div class="h ga r8">适用</div>
+
+    <h3 class="c2 r1">一个决定怎样作出</h3>
+    <div class="n c2 r2"><b>实际发生的事</b><p>系统和人都无法直接看到。</p></div>
+    <div class="v c2 r3">留下</div>
+    <div class="n c2 r4"><i class="st">当事人</i><b>留下的材料</b><p>照片、对话、单据。事后基本固定，没有留下的信息补不回来。</p><p class="x">给出参照答案的人看的也是这些材料。</p></div>
+    <div class="v c2 r5">观察</div>
+    <div class="n c2 r6"><i class="st">大模型</i><b><a href="#s-split">认定的事实</a></b><p>从材料里看出了什么。会看错，也会看漏。</p></div>
+    <div class="v c2 r7">适用规则</div>
+    <div class="n c2 r8"><i class="st">程序</i><b><a href="#what">决定</a></b><p>由事实和规则共同得出。依据不够时，应当说明不能决定。</p><p class="x">拿去和人的答案比较。</p></div>
+    <div class="v c2 r9">执行</div>
+    <div class="n c2 r10"><b><a href="#s-watch">后果</a></b><p>执行的结果，以及申诉。反馈来得晚，而且不完整。</p></div>
+    <div class="v c2 r11">申诉等反馈</div>
+
+    <div class="h gb r4">给人看</div>
+    <div class="h gb r8">对照</div>
+
+    <h3 class="c3 r1">怎样知道决定对不对</h3>
+    <div class="n c3 r2"><i class="st">程序</i><b><a href="#s-pick">选取个案</a></b><p>人力有限：看哪些，各占多少，用来改进还是用来检验。</p></div>
+    <div class="v c3 r3">交给人</div>
+    <div class="n c3 r4"><i class="st">标注者</i><b><a href="#s-label">人给出答案</a></b><p>人也要看材料、用规则，所以人的答案同样会错。</p></div>
+    <div class="v c3 r5">核对</div>
+    <div class="n c3 r6"><i class="st">人和 AI</i><b><a href="#s-check">检验过的答案</a></b><p>重复判断，换人判断，找独立来源核对。</p></div>
+    <div class="v c3 r7">拿来比较</div>
+    <div class="n c3 r8"><i class="st">程序</i><b><a href="#core">比较两边的决定</a></b><p>只能得到一个信息：一致，或者不一致。</p></div>
+    <div class="v c3 r911">不一致的个案</div>
+  </div>
+  <div class="hub">
+    <h3>分辨原因</h3>
+    <p>两边不一致，至少有五种可能。原因不同，处理办法也不同。</p>
+    <ol class="why5">
+      <li><b>系统看错了事实</b><span>改进观察方式<em>属于改进执行</em></span></li>
+      <li><b>系统的规则缺了或写错了</b><span>修正规则，更新程序<em>属于修正规则</em></span></li>
+      <li><b>人看错了事实</b><span>更正参照答案<em>属于治理数据</em></span></li>
+      <li><b>人依据的规则不同</b><span>负责人统一规定，再更正答案<em>属于修正规则和治理数据</em></span></li>
+      <li><b>两边看的材料不同，或材料不够</b><span>追问；补不到的，由规则写明怎样处理<em>属于补充材料</em></span></li>
+    </ol>
+  </div>
+  <figcaption>三部分依次讲规则、一次决定和检验，在“决定”和“比较”处相接。所有改进都要先经过“分辨原因”，否则会改错地方。每格右上角写的是由谁来做。</figcaption>
+</figure>
+</div></section>
+
+<section id="what" class="alt"><div class="w">
+  <h2>决定由事实和规则共同得出，两者出错的性质不同</h2>
+  <p>任何决定都包含三样东西：<a href="https://plato.stanford.edu/entries/decision-theory/">可以选择的做法、对情况的了解、想要达到的目的</a>。</p>
+  <p>对情况的了解有真假，可以查证。<a href="https://en.wikipedia.org/wiki/Administrative_Behavior">目的和取舍没有真假</a>，只能由有权的人选定。只知道事实，推不出应该怎样决定。中间必须有规则，写明出现哪些事实时作哪种决定。</p>
+  <p>所以，决定要做对，需要两个条件同时成立：事实认定得对，规则定得对。事实错了，可以重新查证；规则错了或缺了，查证没有用，只能重新规定。</p>
+  <h3>对错有两种来源，缺的东西也不一样</h3>
+  <div class="two">
+    <div class="card"><h3>由后来的结果揭晓</h3><p>贷款能不能收回，病人有没有患病。</p><p>答案已经存在，或者将来会出现，只是现在不知道。</p><p><b>缺的是信息。</b>更多数据和更好的观察可以补上。</p></div>
+    <div class="card"><h3>由规则规定</h3><p>内容算不算违规，申请人符不符合资格，责任归哪一方。</p><p>规则没有规定到的地方，还没有公认的答案，要等有权的人作出规定。</p><p><b>缺的是规定。</b>收集再多数据也补不上。</p></div>
+  </div>
+  <p>多数实际问题两种都有。以售后判责为例，衣服在使用之前有没有破，属于前一种；材料证明不了时责任归谁，属于后一种。如果把后一种缺口当成前一种，不断加数据、换模型，问题不会消失。</p>
+  <h3>放到一般的决策问题里看</h3>
+  <table class="stack">
+    <thead><tr><th>决策</th><th>对错由什么来定</th><th>什么时候知道对错</th><th>材料能不能再补</th></tr></thead>
+    <tbody>
+      <tr><th>工厂质量检验</th><td>图纸和公差，事先写明</td><td>当场可以重测</td><td>可以重新测量</td></tr>
+      <tr><th>影像诊断</th><td>病人实际有没有患病</td><td>后续检查或随访</td><td>可以再做检查</td></tr>
+      <tr><th>贷款审批</th><td>后来是否还款</td><td>几个月到几年；没有批准的，永远不知道</td><td>可以要求补件</td></tr>
+      <tr><th>福利资格认定</th><td>法律条文，加上当事人的实际情况</td><td>申诉之后，只有一部分</td><td>可以向当事人询问</td></tr>
+      <tr><th>内容审核</th><td>平台规则，经常修订</td><td>申诉之后，只有一部分</td><td>内容本身就是材料，但常缺上下文</td></tr>
+      <tr><th>售后判责</th><td>平台规则，加上商品使用前的状态</td><td>申诉之后，只有一部分</td><td>事后很难再补</td></tr>
+    </tbody>
+  </table>
+  <p>大致从上到下，对错越来越依赖规则，知道对错越来越难，材料也越来越难补。这张表是我的归纳。</p>
+</div></section>
+
+<section id="why"><div class="w">
+  <h2>从一个人作一个决定开始，逐步推出每个环节</h2>
+  <p>起点是一个有经验的人，每天处理几件。这个人看材料，知道目的，当场决定，不需要任何系统。下面每个环节，都是为了解决上一个环节留下的问题。</p>
+  <p class="small" style="margin-bottom:26px">左边是环节和研究它的学科，右边是可以查证的证据。</p>
+
+  <div class="step" id="s-write">
+    <div><h3>写成文规则</h3><div class="small">组织管理、法学</div></div>
+    <div><p>个案多了，要很多人同时处理，同样的个案会得到不同的决定。于是要把目的写成规则，让所有人照着做。</p><p><b>留下的问题：</b>规则写不全，词语也有说不清的地方。</p></div>
+    <aside class="small">美国一处移民法庭里，同一栋楼的两位法官，对哥伦比亚籍庇护申请的批准率是 <a href="https://www.stanfordlawreview.org/print/article/feature-refugee-roulette-disparities-in-asylum-adjudication/">5% 和 88%</a>。一家保险公司里，两名核保人给同一份保单报价，<a href="https://www.strategy-business.com/article/How-noisy-is-your-company">差异的中位数是 55%</a>。</aside>
+  </div>
+
+  <div class="step" id="s-revise">
+    <div><h3>让规则随个案补充</h3><div class="small">法学、哲学</div></div>
+    <div><p>写不全，就要靠遇到的个案来补。规则用来检查个案的决定，个案也用来检查规则，<a href="https://plato.stanford.edu/entries/reflective-equilibrium/">哪一边不合理就改哪一边</a>，直到互相一致。这需要一个有权作规定的人，也需要记录：规定了什么，依据哪些个案，从什么时候生效。</p><p><b>留下的问题：</b>规定作出之前，这些个案没有公认的正确答案，也就谈不上正确率。</p></div>
+    <aside class="small">法律里写“车辆”，指汽车没有疑问；<a href="https://en.wikipedia.org/wiki/Hart%E2%80%93Fuller_debate">飞机、摩托车算不算，就要由人解释</a>。</aside>
+  </div>
+
+  <div class="step" id="s-prompt">
+    <div><h3>交给大模型处理</h3><div class="small">大模型应用</div></div>
+    <div><p>人逐件处理又慢又贵。于是把规则写进提示词，让大模型看材料，直接给出决定。早期用 Dify 就是这样做的，迭代就是修改提示词。</p><p><b>留下的问题：</b>同一份材料重复运行，结果会变。出错时，看不出是看错了材料、规则没写清，还是推理出了错；改一处提示词，这三样会一起变。</p></div>
+    <aside class="small">一项研究让大模型把同样的题重复做 10 次，<a href="https://arxiv.org/abs/2408.04667">正确率最多相差 15 个百分点</a>。项目里把随机性调到最低，38 件重看，仍有 <a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/cape-v6-nextgen/BENCHMARK_REVIEW.md?plain=1#L38">10 到 11 件前后不同</a>。</aside>
+  </div>
+
+  <div class="step dsl" id="s-split">
+    <div><span class="tag">DSL 在这里出现</span><h3>把认定事实和适用规则分开</h3><div class="small">规则系统、程序语言</div></div>
+    <div><p>大模型只回答材料里看到了什么，规则写成程序来执行。DSL 就是用来写这种程序的语言。它保证两件事：同样的事实一定得到同样的决定；每个决定都有明确的依据。它最大的价值，是出错时可以逐步检查，看到决定用了哪些事实、哪条规则。</p><p><b>留下的问题：</b>事实看得对不对，材料够不够，规则定得对不对，DSL 都不能保证。规则如果错了，它会把错误执行得同样稳定。</p></div>
+    <aside class="small">规则客观时，效果很大：算航空行李费的题，一个模型的正确率从 <a href="https://arxiv.org/abs/2608.11905">0.38 升到 1.00</a>。规则要靠主观判断时，同一项研究没有看到稳定的好处。把决策规则单独写出来，早就有<a href="https://omg.org/intro/DMN.pdf">行业标准</a>。</aside>
+  </div>
+
+  <div class="step" id="s-label">
+    <div><h3>请人给出参照答案</h3><div class="small">心理学、数据标注</div></div>
+    <div><p>要知道决定对不对，必须有可以对照的答案。对错由规则规定时，答案只能由人按规则给出，这就是标注。人力很少时，可以让能力强的大模型从人的标注里归纳规则，再代替人给出大部分答案。</p><p><b>留下的问题：</b>人的答案也是一次决定，同样要看材料、用规则，所以同样会看错，也会用不同的规则。</p></div>
+    <aside class="small">人在评估时，<a href="https://arxiv.org/abs/2404.12272">看到的结果会反过来改变自己的标准</a>。</aside>
+  </div>
+
+  <div class="step" id="s-check">
+    <div><h3>检验答案</h3><div class="small">计量学、医学诊断评估</div></div>
+    <div><p>让同一个人重复判断，再换人判断，可以量出<a href="https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm">答案稳不稳</a>。</p><p><b>留下的问题：</b>稳定不等于正确。十个人按同一条误解去做，结果也会完全一致。要检验正确，需要独立的来源，例如不同的材料或不同的方法。</p></div>
+    <aside class="small">指纹鉴定员隔七个月重看同一对指纹，<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3299696/">约一成的结论变了</a>。十个常用测试集里，<a href="https://arxiv.org/abs/2103.14749">平均至少 3.3% 的标签是错的</a>。</aside>
+  </div>
+
+  <div class="step" id="s-pick">
+    <div><h3>选取个案，分配比例和用途</h3><div class="small">抽样调查、实验设计</div></div>
+    <div><p>人力有限，只能看一小部分。用来改进的，应当多选系统拿不准的个案；用来估计真实成绩的，必须按实际比例随机抽取。两种用途要分开。</p><p><b>留下的问题：</b>比例本身会改变成绩，所以在一批个案上测出的成绩，换一批不一定成立。</p></div>
+    <aside class="small">举例计算：同一个系统，召回率 70%，把 2% 的无责个案误判为有责。有责个案占三分之一时，精确率是 94.5%；只占 5% 时，精确率是 64.8%。</aside>
+  </div>
+
+  <div class="step" id="s-iterate">
+    <div><h3>自动修改，自动检验</h3><div class="small">机器学习、程序搜索</div></div>
+    <div><p>有了可执行的规则和参照答案，程序就可以反复提出修改、重新计算、保留更好的版本。这就是自迭代。</p><p><b>留下的问题：</b>程序只会朝“与答案一致”的方向走。答案里的错误会一起学进去；同一批个案反复使用，偶然的巧合会被当成进步。</p></div>
+    <aside class="small">一项研究用 20 道题自动优化提示词，72 次运行里有 <a href="https://arxiv.org/abs/2604.14585">49% 不如不优化</a>。</aside>
+  </div>
+
+  <div class="step" id="s-accept">
+    <div><h3>独立验收</h3><div class="small">统计学、审计</div></div>
+    <div><p>需要一批从未参与修改的个案，由没有参与修改的一方来检验。每用一次，这批个案的独立性就减少一些。</p><p><b>留下的问题：</b>负责检验的一方如果也希望成绩好看，检验就会失去作用。</p></div>
+    <aside class="small">美国退伍军人上诉委员会随机抽查 5% 到 10% 的决定。研究者分析近 60 万件个案，<a href="https://law.stanford.edu/publications/quality-review-of-mass-adjudication-a-randomized-natural-experiment-at-the-board-of-veterans-appeals-2003-16/">看不出抽查减少了后来的上诉和发回重审</a>，原因是“准确率”考核与纠正错误相冲突。</aside>
+  </div>
+
+  <div class="step" id="s-watch">
+    <div><h3>上线后持续监测</h3><div class="small">博弈论、因果推断</div></div>
+    <div><p>个案的构成会变。有人会<a href="https://arxiv.org/abs/1506.06980">针对规则改变做法</a>。申诉只来自不服的一方，反馈并不完整。</p><p><b>接回开头：</b>监测会发现规则没有规定的新情形，于是回到“让规则随个案补充”，全过程首尾相接。</p></div>
+    <aside class="small">作出决定以后，往往只能看到一部分结果，例如<a href="https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf">被拒绝的人后来会怎样，永远看不到</a>。</aside>
+  </div>
+
+  <div style="border-top:2px solid;padding-top:22px"><p style="font-size:20px;line-height:1.7;margin:0">十个环节里，DSL 只对应一个。它前面的环节决定它执行的内容对不对，后面的环节决定我们能不能知道它对不对。</p></div>
+</div></section>
+
+<section id="core" class="night"><div class="w">
+  <h2>真正的难点：结果不一致时，看不出错在哪里</h2>
+  <p>人给出答案和系统作决定，经过的是同样的步骤：看材料，认定事实，适用规则。所以两边不一致时，五种原因都有可能，而比较只给出一个信息：一致，或者不一致。</p>
+  <p>举一个虚构的例子。有人申请说，衣服收到时就是破的。系统的决定是存疑，人的答案是有责。</p>
+  <table class="stack">
+    <thead><tr><th style="width:32%">可能的原因</th><th>在这个例子里</th></tr></thead>
+    <tbody>
+      <tr><th>系统看错了事实</th><td>照片角落里有吊牌，系统没有看到。</td></tr>
+      <tr><th>系统的规则缺了或写错了</th><td>签收当天就提出申请，规则没有写这算不算证明。</td></tr>
+      <tr><th>人看错了事实</th><td>那是一根线头，人看成了破洞。</td></tr>
+      <tr><th>人依据的规则不同</th><td>这位标注者对 48 小时内的申请一律判有责，别人不这样做。</td></tr>
+      <tr><th>两边看的材料不同</th><td>人读了对话，系统只看了照片。</td></tr>
+    </tbody>
+  </table>
+  <p>五种原因要做的事完全不同，比较得到的却都是同一个“不一致”。</p>
+  <p>这是信息不够，不是算法不够强。统计学里有一个清楚的例子：两个人的错误率都不知道，也没有标准答案。只看一组个案，有 5 个未知数：两人各自的漏判率和误判率，加上真正有责的比例。能观察到的独立比例只有 3 个，算不出来。换成有责比例不同的两组个案，未知数是 6 个，比例也有 6 个，<a href="https://jhanley.biostat.mcgill.ca/bios601/CandH-ch0102/HuiWalter1980.pdf">就能算出来</a>，前提是两人犯错互相独立。</p>
+  <p>所以，各种检验办法的作用，都是补上一条原来没有的信息。</p>
+  <table class="stack">
+    <thead><tr><th>办法</th><th>能分辨什么</th><th>仍然不知道什么</th></tr></thead>
+    <tbody>
+      <tr><th>同一份材料，让系统重复看几次</th><td>看得稳不稳</td><td>看得对不对</td></tr>
+      <tr><th>给单项事实准备参照答案</th><td>是看错了，还是规则有问题</td><td>规则应该怎样定</td></tr>
+      <tr><th>把事实完全相同的个案归成一组，看人的答案是否一致</th><td>不一致时，说明规则没定清，或者有一项事实没有记录</td><td>应该定成哪一边</td></tr>
+      <tr><th>请同一个人隔一段时间重新判断</th><td>人自己稳不稳</td><td>人依据的标准对不对</td></tr>
+      <tr><th>记下人当时看了哪些材料</th><td>两边依据的材料是否相同</td><td>哪一边的结论对</td></tr>
+      <tr><th>去掉一项依据，重新计算</th><td>决定是否真的取决于这项依据</td><td>这项依据是否属实</td></tr>
+      <tr><th>请负责人对一组边界个案作出规定</th><td>以哪种处理为准</td><td>规定的后果，要重新计算以后才知道</td></tr>
+    </tbody>
+  </table>
+  <p>“存疑”也有三种来源，处理办法不同：规则没有规定的，请负责人定；材料里有但没看清的，改进观察；材料里没有的，追问，或者由规则写明查不清时怎样处理。</p>
+</div></section>
+
+<section id="loops"><div class="w">
+  <h2>三个闭环互为参照，一次只能改一样</h2>
+  <p>规则好不好，要看它用在个案上的结果；个案的答案对不对，要按规则判断；执行好不好，要用答案衡量。三样同时改，成绩变了也不知道原因。所以每一轮只改一样，另外两样记下版本，保持不变。</p>
+  <table class="stack">
+    <thead><tr><th style="width:15%"></th><th>修正规则</th><th>治理数据</th><th>改进执行</th></tr></thead>
+    <tbody>
+      <tr><th>改什么</th><td>出现哪些事实时作哪种决定</td><td>参照答案，以及个案的选取、比例和用途</td><td>观察方式和程序</td></tr>
+      <tr><th>怎样算对</th><td>负责人按目的作出的规定就是标准</td><td>与独立来源反复核对，逐步接近</td><td>给定事实和规则以后，可以由程序验证</td></tr>
+      <tr><th>主要困难</th><td>边界情形很难事先想到；负责人的时间少</td><td>人也会错；人力少；选取方式会改变成绩</td><td>会看错看漏；改动会破坏原来正确的部分</td></tr>
+      <tr><th>AI 能承担</th><td>找出边界个案，归成组，写成二选一的问题，预测每种规定的后果</td><td>从人的标注里归纳规则，代替人给出大部分答案，找出可疑的答案</td><td>提出修改，重新计算，检验</td></tr>
+      <tr><th>必须由人做</th><td>作出规定</td><td>给出少量独立的答案，用来量出 AI 自己的错误率</td><td>批准上线</td></tr>
+      <tr><th>一轮多久</th><td>取决于负责人的时间</td><td>几天</td><td>几小时</td></tr>
+    </tbody>
+  </table>
+  <p>整体速度由最慢的一环决定，也就是作出规定。因此，AI 在这里最有价值的工作，是减少每次规定要花的时间。</p>
+</div></section>
+
+<section id="hardest" class="alt"><div class="w">
+  <h2>是不是 Agent 开发中最难的一类？<br>在“怎样才算对”上是，在“怎样做到”上不是</h2>
+  <p>执行的步骤并不复杂：每件个案只需要看几张图、几段话，也不需要长时间连续操作。难在没有可靠的办法判断做对了没有。</p>
+  <p>有研究者归纳过，<a href="https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law">一类任务有多容易用 AI 解决，取决于结果有多容易检验</a>。前四个条件是：好坏有公认的标准，检验很快，可以大批检验，检验的误差小。常用的公开评测几乎都满足这四条，我们基本都不满足。</p>
+  <table class="stack">
+    <thead><tr><th>任务</th><th>怎样判断做对了</th></tr></thead>
+    <tbody>
+      <tr><th>改代码（<a href="https://arxiv.org/abs/2310.06770">SWE-bench</a>）</th><td>运行单元测试</td></tr>
+      <tr><th>操作网页和电脑（<a href="https://arxiv.org/abs/2307.13854">WebArena</a>、<a href="https://arxiv.org/abs/2404.07972">OSWorld</a>）</th><td>用程序检查最后的状态</td></tr>
+      <tr><th>查资料（<a href="https://arxiv.org/abs/2504.12516">BrowseComp</a>）</th><td>答案很短，可以直接核对</td></tr>
+      <tr><th>客服办理业务（<a href="https://arxiv.org/abs/2406.12045">τ-bench</a>）</th><td>与事先标好的数据库状态比较</td></tr>
+      <tr><th>专家工作（<a href="https://arxiv.org/abs/2510.04374">GDPval</a>）</th><td>请专家两两比较，专家之间的一致率是 71%</td></tr>
+      <tr><th>按规则决定个案，规则还没定全</th><td>对照规则和人的答案，而这两样都还在修正</td></tr>
+    </tbody>
+  </table>
+  <p>多数 Agent 开发把规则当作已知条件，难点在执行；我们相反。公开评测的规则其实也有漏洞：<a href="https://arxiv.org/abs/2609.14400">一项检查</a>只读规则文本，就在两个客服评测里找出 17 处，50 道航空题里有 7 道受到影响。</p>
+  <div class="lists">
+    <div><h3>五个困难同时出现</h3><ul>
+      <li>对错由规则规定，而规则还没有定全。</li>
+      <li>材料在事情发生后基本固定，很难再补。</li>
+      <li>两种错误的代价不同，要求很高的精确率。</li>
+      <li>反馈少，来得晚，而且只来自一部分人。</li>
+      <li>当事人会针对规则改变做法。</li>
+    </ul></div>
+    <div><h3>也有四个有利条件</h3><ul>
+      <li>可以说存疑，不必每件都作决定。</li>
+      <li>个案数量大、结构相似，解决一组就能解决很多件。</li>
+      <li>步骤少，每一步都可以单独检查。</li>
+      <li>有负责人有权作出规定。<a href="https://en.wikipedia.org/wiki/Wicked_problem">社会政策一类的问题</a>往往没有公认的定义，也没有最终的检验。</li>
+    </ul></div>
+  </div>
+  <p>每一项困难都有成熟的学科在研究。难在五项同时出现，又要求系统自动改进。这个判断是我的看法，没有找到对各类 Agent 任务作难度排名的研究。行业调查可以作旁证：<a href="https://arxiv.org/abs/2512.04123">已上线的 Agent 系统里，74% 主要靠人评估</a>；<a href="https://www.langchain.com/state-of-agent-engineering?report=2027">1,106 份问卷里，只有 12% 很有把握能发现质量下降</a>。</p>
+</div></section>
+
+<section id="stuck"><div class="w">
+  <h2>卡在哪里：执行已经稳定，缺口在规则、答案和分辨原因</h2>
+  <p>下面是同一张图，标上项目现在的状态。目标是精确率 90%、召回率 70%，可以调整。精确率指系统判有责的个案里，确实有责的比例；召回率指确实有责的个案里，被系统判出来的比例。</p>
+  <figure class="map" style="margin-top:26px">
+    <div class="g">
+      <h3 class="c1 r1">规则从哪里来</h3>
+      <div class="n c1 r2 ok"><i class="st">已明确</i><b>目的与取舍</b><p>精确率 90%，召回率 70%，可以调整。</p></div>
+      <div class="v c1 r35"></div>
+      <div class="n c1 r6 bad"><i class="st">没有解决</i><b>成文规则</b><p>两种常见情形，规则和人的答案不一致，没有规定以哪边为准。</p></div>
+      <div class="v c1 r7"></div>
+      <div class="n c1 r8 ok"><i class="st">已解决</i><b>可执行的规则</b><p>2,724 件用离线计算和正式引擎各算一遍，结果全部相同。</p></div>
+      <div class="u c1 r911"></div>
+      <div class="h ga r6"></div><div class="h ga r8"></div>
+      <h3 class="c2 r1">一个决定怎样作出</h3>
+      <div class="n c2 r2 ok"><b>实际发生的事</b><p>无法直接看到，不属于要解决的环节。</p></div>
+      <div class="v c2 r3"></div>
+      <div class="n c2 r4 half"><i class="st">部分解决</i><b>留下的材料</b><p>46 件证明不了的有责个案里，18 件追问一次可能补齐。</p></div>
+      <div class="v c2 r5"></div>
+      <div class="n c2 r6 half"><i class="st">部分解决</i><b>认定的事实</b><p>改问 8 个小问题后，30 件重看，决定没有变化。看漏仍然存在。</p></div>
+      <div class="v c2 r7"></div>
+      <div class="n c2 r8 half"><i class="st">部分解决</i><b>决定</b><p>首日个案的精确率在 90% 以上，召回率只有 34% 到 50%。</p></div>
+      <div class="v c2 r9"></div>
+      <div class="n c2 r10 bad"><i class="st">没有接上</i><b>后果</b><p>仓库里没有看到申诉或赔付结果的记录。</p></div>
+      <div class="v c2 r11"></div>
+      <div class="h gb r4"></div><div class="h gb r8"></div>
+      <h3 class="c3 r1">怎样知道决定对不对</h3>
+      <div class="n c3 r2 half"><i class="st">部分解决</i><b>选取个案</b><p>已会挑选有分歧的个案。留出来检验的 308 件，已给 10 个版本用过。</p></div>
+      <div class="v c3 r3"></div>
+      <div class="n c3 r4 bad"><i class="st">没有解决</i><b>人给出答案</b><p>人力很少。两套参照答案在 640 件里有 76 件不同。</p></div>
+      <div class="v c3 r5"></div>
+      <div class="n c3 r6 half"><i class="st">部分解决</i><b>检验过的答案</b><p>能列出可疑的答案，独立复核还没有做。</p></div>
+      <div class="v c3 r7"></div>
+      <div class="n c3 r8 ok"><i class="st">已解决</i><b>比较两边的决定</b><p>由程序自动完成。</p></div>
+      <div class="v c3 r911"></div>
+    </div>
+    <div class="hub"><i class="st">没有解决</i><h3>分辨原因</h3><p style="margin:2px 0 0;max-width:52em">现有的 triage 命令请另一个程序对整件再判断一次，把不一致分成程序错、参照答案可疑、说不清三类。它只比较整件的结论，分不出看错事实、规则没有规定和材料不够。</p></div>
+    <figcaption>砖红实心是没有解决的，砖红描边是部分解决的，其余是已经解决或不需要解决的。问题集中在规则、参照答案和分辨原因，程序这一格已经做好。</figcaption>
+  </figure>
+
+  <h3>调整程序和搜索规则，到不了 70%</h3>
+  <p>在历史上的 313 件个案里，<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/cape-v6-nextgen/CAPE_V8_9070_REVIEW.md?plain=1#L11">精确率 97%、召回率 70%</a>，已经达到目标。上线首日的真实申请则没有达到。</p>
+  <p>按<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/cape-v6-nextgen/CAPE_V82_UNIFIED_REVIEW.md?plain=1#L44">复盘里的表</a>计算，从历史个案到首日个案，系统判有责的比例几乎没变，都是约 13%；人判有责的比例却从约 16% 升到约 31%。是个案变了，还是人的标准变了，现在分不出来。可以用已有数据查一次：找出两批里事实相同的个案，比较人判有责的比例。比例相同，说明个案变了；比例不同，说明标准变了，或者有重要的事实没有记录。</p>
+  <p>首日的开发个案有 127 件有责，其中 <a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/cape-v6-nextgen/CAPE_V81_LIVE_9070_REVIEW.md?plain=1#L67">42 件缺少规则要求的至少一项事实</a>。按现有的规则要求和材料，不管怎样挑选和组合，最多只能判出 85 件，也就是 67%，而 70% 需要 89 件。</p>
+
+  <h3>最大的一块漏判，是规则和人的答案不一致</h3>
+  <p>另一组首日个案共 308 件，其中 89 件有责，按停在哪一步分成四类。</p>
+  <div class="part alt" style="padding:20px 24px 8px">
+    <p><b>前三类全部判出，也只有 55 件，到不了目标要的 63 件</b></p>
+    <div class="track">
+      <div class="bar" role="group" aria-label="89 件有责个案的构成">
+        <i class="b1" tabindex="0" style="width:34.8%" aria-label="已经判出，31 件，35%">31</i>
+        <i class="b2" tabindex="0" style="width:18%" aria-label="没有看出异常，16 件，18%">16</i>
+        <i class="b3" tabindex="0" style="width:9%" aria-label="材料不够，8 件，9%">8</i>
+        <i class="b4" tabindex="0" style="width:38.2%" aria-label="看出了异常，按规则只能存疑，34 件，38%">34</i>
+      </div>
+      <span class="goal"></span>
+      <span class="lab t">目标 70%</span><span class="lab d">前三类合计 62%</span>
+    </div>
+    <table class="parts">
+      <thead><tr><th>停在哪一步</th><th class="num">件数</th><th class="num">占比</th></tr></thead>
+      <tbody>
+        <tr><td><span class="sw b1"></span>已经判出</td><td class="num">31</td><td class="num">35%</td></tr>
+        <tr><td><span class="sw b2"></span>没有看出异常<span class="fix">靠改进观察解决</span></td><td class="num">16</td><td class="num">18%</td></tr>
+        <tr><td><span class="sw b3"></span>材料不够<span class="fix">靠追问补充</span></td><td class="num">8</td><td class="num">9%</td></tr>
+        <tr><td><span class="sw b4"></span>看出了异常，按规则只能存疑<span class="fix">先作规定，再改进观察</span></td><td class="num">34</td><td class="num">38%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>最后一类里，人的答案是有责，系统也看出了异常，但按现有规则只能得出存疑。<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/cape-v6-nextgen/BENCHMARK_REVIEW.md?plain=1#L57">复盘把它们归为两种情形</a>：</p>
+  <div class="two">
+    <div class="card"><h3>分不清是什么</h3><p>看得到线头或开口，但分不清是破洞、开缝，还是正常的线头、镂空织法。</p><p>这里有一部分是看得不够稳，换一种问法能改善；剩下的要规定分不清时怎样处理。</p></div>
+    <div class="card"><h3>证明不了时间</h3><p>签收后 48 小时内提出申请，照片只有破损处的特写，没有吊牌或包装，证明不了使用之前就有。</p><p>要么追问材料，要么规定证明不了时怎样处理。</p></div>
+  </div>
+  <p>应该以规则为准，还是以人的答案为准，没有人规定过。不同的规定会得到完全不同的结果：</p>
+  <table class="stack">
+    <thead><tr><th>这 34 件怎样处理</th><th>有责总数</th><th>召回率</th><th>离目标还差</th></tr></thead>
+    <tbody>
+      <tr><th>不作规定</th><td>89 件</td><td>现在 35%，其他两类全部解决也只有 62%</td><td>达不到</td></tr>
+      <tr><th>都规定为有责</th><td>89 件</td><td>最高可到 73%</td><td>要重新检验精确率</td></tr>
+      <tr><th>都规定为存疑</th><td>55 件</td><td>现在就是 56%</td><td>再判出 8 件</td></tr>
+    </tbody>
+  </table>
+  <p>实际的规定多半介于两者之间。但在作出规定之前，“召回率 70%”的含义本身还不确定。</p>
+
+  <h3>参照答案换一套，结论就反过来</h3>
+  <p>同一批 640 件，<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/lemma-iteration/BOTTLENECK_REVIEW.md?plain=1#L180">两套参照答案有 76 件不同</a>，占 12%。换一套答案，<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/lemma-iteration/gate-study/REVIEW.md?plain=1#L13">两份复盘</a>里<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/lemma-iteration/LOCAL_CAPABILITY_REVIEW.md?plain=1#L16">版本比较的结论</a>就反过来。复盘自己也写明，政策边界和答案错误<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/lemma-iteration/BOTTLENECK_REVIEW.md?plain=1#L183">“尚无法区分”</a>。</p>
+</div></section>
+
+<section id="borrow" class="alt"><div class="w">
+  <h2>能借什么：相邻领域各自把一项困难研究得很深</h2>
+  <p>可以借鉴的经验，多半不在 Agent 领域，而在长期作这类决定的行业和研究它们的学科里。</p>
+  <table class="stack">
+    <thead><tr><th style="width:17%">我们缺什么</th><th style="width:13%">谁遇到过</th><th>怎样做，效果如何</th><th style="width:23%">限度</th></tr></thead>
+    <tbody>
+      <tr><th>规则没定全</th><td>内容审核</td><td>Reddit 分析了 6,760 件系统与审核员不一致的个案。<a href="https://arxiv.org/abs/2604.20972">80.6% 里，系统的决定在成文规则中有依据</a>，只有 19.4% 是系统错。把规则写细以后，含糊的比例从 18.2% 降到 7.4%。</td><td>由大模型检查，人只核对了 30 件</td></tr>
+      <tr><th>证明不了时怎样处理</th><td>法律</td><td>不要求每件都查清，而是事先写明查不清时由谁承担。中国民事诉讼规定，<a href="https://zh.wikisource.org/wiki/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E4%BA%8B%E8%AF%89%E8%AE%BC%E6%B3%95%E3%80%8B%E7%9A%84%E8%A7%A3%E9%87%8A">证据不足时，由负有举证责任的一方承担不利后果</a>。欧盟规定，<a href="https://www.legislation.gov.uk/eudr/2019/771/article/11/adopted">交货后一年内出现的问题，推定交货时就存在</a>。</td><td>借的是做法，这些条文不一定适用于我们的个案</td></tr>
+      <tr><th>材料不够，却作了决定</th><td>福利资格认定</td><td>一项失业保险研究里，信息不足时，四种通用 AI 平均只有 15% 会说明不能决定。<a href="https://arxiv.org/abs/2604.19895">先列出必需的事实，逐项核对，再作决定</a>，信息完整和不足的两类都达到 89%。</td><td>250 道题由研究者编写</td></tr>
+      <tr><th>看不准</th><td>组织决策</td><td><a href="https://sloanreview.mit.edu/article/a-structured-approach-to-strategic-decisions/">先定好要评估哪几项，各项独立评估，最后才作总的决定</a>。项目把一个大问题拆成 8 个小问题，能证明的有责个案从 72 件增加到 85 件，与这个做法一致。</td><td>只能减少混淆，不能补上照片里没有的东西</td></tr>
+      <tr><th>没有标准答案</th><td>医学诊断</td><td>用患病比例不同的两组人，同时估计两种检查各自的错误率。</td><td>要求两种检查犯错互相独立，大模型之间不一定满足</td></tr>
+      <tr><th>人的判断不稳定</th><td>心理学</td><td>把一个人的判断方式归纳成固定规则，再用规则代替这个人。<a href="https://econ-papers.upf.edu/papers/1007.pdf">与真实结果的相关程度从 0.55 升到 0.64</a>。这支持“从人的标注里归纳规则”的思路。</td><td>去掉的是不稳定，这个人固有的偏差会保留</td></tr>
+      <tr><th>改规则时破坏原来对的</th><td>规则学习</td><td><a href="https://arxiv.org/abs/2611.36355">原有规则不动，另外保存归纳出来的补充</a>，每条写明什么时候不适用。一组数据上改对 79 件，改坏 37 件，正确率从 60.2% 升到 68.6%。</td><td>假设参照答案都对，只处理文字</td></tr>
+      <tr><th>反馈不完整</th><td>贷款、保释</td><td>利用不同决定者的宽严差异，估计<a href="https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf">没有被观察到的结果</a>。</td><td>个案要随机分给不同的人</td></tr>
+    </tbody>
+  </table>
+  <p>没有找到一个公开案例，同时满足规则没定全、参照答案不一致、精确率 90% 时召回率达到 70%。最接近的是<a href="https://arxiv.org/abs/2606.10457">一家大型物流公司</a>：从专家的处理记录里归纳规则，写成程序，上线 22 天，处理 3,349 件。剩下的错误里，约四成来自标准本身含糊。</p>
+</div></section>
+
+<section id="first" class="act"><div class="w">
+  <h2>先做什么：先定规则，再改答案，最后改程序</h2>
+  <p>次序由“谁是谁的前提”决定。规则没有定，答案就没有标准；答案不可信，任何成绩都不可信。</p>
+  <ol class="do">
+    <li><h3>请负责人定两种情形</h3>
+      <p>提问之前，先用已有数据列出：这两类个案在历史上和首日各有多少件，人判有责的各占多少。这一步不需要新的标注。</p>
+      <div class="two" style="margin-bottom:0">
+        <div class="card"><b>照片里看得到线头或开口，但分不清是破损还是正常工艺。怎样处理？</b><dl><dt>甲</dt><dd>判有责。</dd><dt>乙</dt><dd>存疑，请申请人补一张拉平后的近照。</dd></dl><p class="small" style="margin:12px 0 0">我建议选乙。这类照片重看时，看法本身会变，直接判有责会损失精确率。</p></div>
+        <div class="card"><b>签收后 48 小时内提出申请，只有破损处的特写，没有吊牌或包装。怎样处理？</b><dl><dt>甲</dt><dd>推定使用之前就有，判有责，除非有相反的证据。</dd><dt>乙</dt><dd>存疑，请申请人补一张带吊牌的照片。</dd></dl><p class="small" style="margin:12px 0 0">我建议先按甲在已有个案上算一遍，看会增加多少误判，再决定。</p></div>
+      </div></li>
+    <li><h3>按新规定更正这两类个案的参照答案</h3><p>更正以后，召回率的分母才确定，前后版本才能比较。</p></li>
+    <li><h3>给“分辨原因”补一步：逐项比较两边认定的事实</h3><p>项目已经导出 40 道单项事实的题目，还没有人作答。需要由人回答，是因为大模型之间可能犯同样的错，必须有一个独立的来源。</p></li>
+    <li><h3>用没有参与过修改的个案检验</h3><p>首日的 308 件已经给 10 个版本用过，不适合再作最后的检验。</p></li>
+  </ol>
+  <p style="margin:22px 0 0">扩大规则搜索和更复杂的自动优化可以往后放。现在一次搜索只要 0.1 到 0.25 秒，缺的不是它。</p>
+</div></section>
+
+<section id="limits"><div class="w">
+  <h2>依据和局限</h2>
+  <ul class="lim">
+    <li>项目的数字来自提交 190fbbb 里的复盘文件，我没有看到原始个案。<a href="https://github.com/Rajahn/engine-cli-minimal/blob/190fbbbf1ae3aa2b415283215e1bd9ab94eb5619/tasks/cape-v6-nextgen/BENCHMARK_REVIEW.md?plain=1#L51">89 件的分类</a>是复盘自己做的，完成于改问 8 个小问题之前。</li>
+    <li>历史与首日的比例，由我按复盘表格里的基准版本合计得出：历史 1,495 件，首日 692 件。</li>
+    <li>“规则和人的答案不一致，没有规定以哪边为准”是我对复盘的解读。也可能有一部分，是人看到了系统没有看到的东西。这正是需要逐项比较事实的原因。</li>
+    <li>五个困难、四个有利条件、每个闭环一轮多久，是我的判断。</li>
+    <li>规则没有规定到的地方有没有唯一正确的答案，<a href="https://plato.stanford.edu/entries/law-language/">法学里有争论</a>。对我们来说做法相同：可以让 AI 按目的推出建议，由负责人确认。</li>
+    <li>引用的论文有不少是没有经过同行评审的预印本，而且多数处理文字，不处理图片。</li>
+  </ul>
+</div></section>
+
+<script>{
+ const seg=[...document.querySelectorAll('.bar i')],row=[...document.querySelectorAll('.parts tbody tr')];
+ const set=(k,on)=>{seg[k].classList.toggle('on',on);row[k].classList.toggle('on',on)};
+ for(const list of [seg,row])list.forEach((e,k)=>{
+  e.addEventListener('pointerenter',()=>set(k,true));e.addEventListener('pointerleave',()=>set(k,false));
+  e.addEventListener('focus',()=>set(k,true));e.addEventListener('blur',()=>set(k,false));
+ });
+}</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+== base world of the claim (K=3, J=4)
+  a weakest + 1e-6*sum tie-break (as in code)          recall 0.400  payoff/1000   73.3
+  b weakest, no additive tie-break                     recall 0.400  payoff/1000   73.1
+  c plain sum (their baseline)                         recall 0.320  payoff/1000   60.0
+  d weakest with prior of each fact + tie-break        recall 0.410  payoff/1000   74.7
+  e full posterior with pattern prior (best)           recall 0.405  payoff/1000   74.3
+  f gate every fact >= 2/4, then SUM                   recall 0.331  payoff/1000   60.5
+  f gate every fact >= 3/4, then SUM                   recall 0.381  payoff/1000   70.4
+  g gate every fact >= 2/4, then WEAKEST               recall 0.400  payoff/1000   73.3
+  g gate every fact >= 3/4, then WEAKEST               recall 0.368  payoff/1000   71.0
+  h logistic on fact counts (additive), 1000 labels    recall 0.438  payoff/1000   60.3

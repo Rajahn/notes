@@ -1,0 +1,16 @@
+each kind always wrong on 5% of the pairs, all kinds together on 0.5%
+   kinds 1, all facts alike   , reads per ticket  9.0 (max 9): recall at best line 0.000, N among hits 0.0000, payoff per 1000    0.0
+   kinds 1, all facts alike   , reads per ticket 45.0 (max 45): recall at best line 0.845, N among hits 0.0412, payoff per 1000    7.0
+   kinds 1, weakest fact first, reads per ticket 45.0 (max 45): recall at best line 0.841, N among hits 0.0416, payoff per 1000    3.3
+   kinds 2, weakest fact first, reads per ticket 10.0 (max 18): recall at best line 0.710, N among hits 0.0116, payoff per 1000  153.3
+   kinds 3, all facts alike   , reads per ticket 18.0 (max 18): recall at best line 0.816, N among hits 0.0130, payoff per 1000  166.8
+   kinds 3, weakest fact first, reads per ticket  9.7 (max 18): recall at best line 0.808, N among hits 0.0101, payoff per 1000  181.1
+   kinds 5, weakest fact first, reads per ticket  9.6 (max 24): recall at best line 0.957, N among hits 0.0055, payoff per 1000  242.1
+each kind always wrong on 10% of the pairs, all kinds together on 1.0%
+   kinds 1, all facts alike   , reads per ticket  9.0 (max 9): recall at best line 0.000, N among hits 0.0000, payoff per 1000    0.0
+   kinds 1, all facts alike   , reads per ticket 45.0 (max 45): recall at best line 0.000, N among hits 0.0000, payoff per 1000    0.0
+   kinds 1, weakest fact first, reads per ticket 45.0 (max 45): recall at best line 0.000, N among hits 0.0000, payoff per 1000    0.0
+   kinds 2, weakest fact first, reads per ticket 14.4 (max 18): recall at best line 0.391, N among hits 0.0218, payoff per 1000   57.9
+   kinds 3, all facts alike   , reads per ticket 18.0 (max 18): recall at best line 0.297, N among hits 0.0181, payoff per 1000   51.7
+   kinds 3, weakest fact first, reads per ticket 11.3 (max 18): recall at best line 0.391, N among hits 0.0144, payoff per 1000   76.0
+   kinds 5, weakest fact first, reads per ticket 11.9 (max 24): recall at best line 0.814, N among hits 0.0124, payoff per 1000  170.8

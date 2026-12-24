@@ -1,0 +1,7 @@
+n=308 true gain 0.070 recall
+  recall with zero false N on this set       picks the better one 0.781  (320)
+  payoff at a frozen cut                     picks the better one 0.816  (320)
+  this fact alone, 40 direct answers         picks the better one 0.964  (320)
+  this fact alone, 80 direct answers         picks the better one 0.966  (320)
+  this fact alone, all facts known           picks the better one 0.988  (320)
+  order of whole verdict (M above non-M)     picks the better one 0.966  (320)

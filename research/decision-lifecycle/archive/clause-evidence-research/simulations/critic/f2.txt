@@ -1,0 +1,8 @@
+## same, look-perfect cases stay | helpful 0.3, top-fix 0.0, misleading 0.2 (<= 0.08), keep=1, start trap 0.0, label noise 0.0 | start: recall 0.169 payoff 24.2 runs 30
+  0 today: zero N on 308 at the 700-ticket line, more hits   recall 0.310+-0.021 payoff   47.1+-4.3 accepted  5.4 harmful  1.6 | released after 10,000 fresh: recall 0.235+-0.039 payoff   31.9 | false cases looking perfect 0.019
+  1 recall at zero false N, all 1008                         recall 0.368+-0.021 payoff   61.4+-4.7 accepted  7.5 harmful  1.8 | released after 10,000 fresh: recall 0.341+-0.041 payoff   45.0 | false cases looking perfect 0.025
+  2 recall with 3% let through                               recall 0.413+-0.020 payoff   70.2+-4.9 accepted  9.8 harmful  2.5 | released after 10,000 fresh: recall 0.315+-0.046 payoff   45.9 | false cases looking perfect 0.034
+  3 recall with 10% let through                              recall 0.415+-0.021 payoff   65.3+-4.8 accepted 10.1 harmful  2.8 | released after 10,000 fresh: recall 0.283+-0.044 payoff   41.9 | false cases looking perfect 0.046
+  4 whole ordering                                           recall 0.437+-0.020 payoff   75.1+-4.7 accepted 11.8 harmful  3.0 | released after 10,000 fresh: recall 0.329+-0.053 payoff   45.9 | false cases looking perfect 0.043
+  7 ordering up AND zero-false-N recall not down by >2 pts   recall 0.430+-0.017 payoff   71.2+-4.0 accepted  8.2 harmful  1.8 | released after 10,000 fresh: recall 0.421+-0.039 payoff   54.3 | false cases looking perfect 0.029
+  8 payoff at the best line, 1008                            recall 0.377+-0.023 payoff   65.9+-4.8 accepted  8.0 harmful  1.9 | released after 10,000 fresh: recall 0.317+-0.050 payoff   39.7 | false cases looking perfect 0.024

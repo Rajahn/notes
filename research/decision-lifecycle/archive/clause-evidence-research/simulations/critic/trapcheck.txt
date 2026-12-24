@@ -1,0 +1,6 @@
+start as in iterate5   bigtrap 0.08: 'misleading' really harmful 0.39, mean change payoff   +0.5 recall +0.023 | 'helpful' change payoff   +5.3 recall +0.036, harmful 0.08
+start as in iterate5   bigtrap 0.12: 'misleading' really harmful 0.62, mean change payoff   -3.6 recall -0.013 | 'helpful' change payoff   +6.4 recall +0.037, harmful 0.04
+start as in iterate5   bigtrap 0.20: 'misleading' really harmful 0.80, mean change payoff   -8.5 recall -0.043 | 'helpful' change payoff   +6.3 recall +0.035, harmful 0.10
+mature start           bigtrap 0.08: 'misleading' really harmful 0.51, mean change payoff   -1.7 recall +0.014 | 'helpful' change payoff  +11.4 recall +0.049, harmful 0.01
+mature start           bigtrap 0.12: 'misleading' really harmful 0.73, mean change payoff  -10.4 recall -0.000 | 'helpful' change payoff  +11.2 recall +0.055, harmful 0.03
+mature start           bigtrap 0.20: 'misleading' really harmful 0.89, mean change payoff  -22.8 recall -0.067 | 'helpful' change payoff  +11.3 recall +0.052, harmful 0.03

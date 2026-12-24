@@ -1,0 +1,8 @@
+helpful 0.3, misleading 0.2 (up to 0.08 of false cases look perfect) | start: recall 0.163, payoff per 1000 22.6   runs 48
+  today: zero N on 308 at the 700-ticket line, more hits recall 0.290+-0.017  payoff    48.2+-3.7  accepted  5.6 of which harmful 1.44  payoff at the line set on 700 tickets   21.6, losing 0.29
+  recall at zero false N, all 1008                       recall 0.339+-0.019  payoff    59.5+-3.7  accepted  8.2 of which harmful 2.12  payoff at the line set on 700 tickets   30.1, losing 0.12
+  recall with 3% let through, 1008                       recall 0.508+-0.016  payoff    95.7+-3.5  accepted 12.0 of which harmful 2.67  payoff at the line set on 700 tickets   49.8, losing 0.17
+  recall with 10% let through, 1008                      recall 0.494+-0.010  payoff    93.0+-3.0  accepted 11.4 of which harmful 2.60  payoff at the line set on 700 tickets   78.8, losing 0.00
+  whole ordering, 1008                                   recall 0.553+-0.009  payoff   107.8+-2.4  accepted 14.0 of which harmful 3.25  payoff at the line set on 700 tickets   80.3, losing 0.04
+  3% let through and ordering both up                    recall 0.522+-0.012  payoff   100.8+-2.7  accepted 11.1 of which harmful 2.06  payoff at the line set on 700 tickets   70.1, losing 0.08
+  changed fact 80 answers + guard                        recall 0.479+-0.011  payoff    92.2+-2.7  accepted 12.8 of which harmful 3.10  payoff at the line set on 700 tickets   70.9, losing 0.02

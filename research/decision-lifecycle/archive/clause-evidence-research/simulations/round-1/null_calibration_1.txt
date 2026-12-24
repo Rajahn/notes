@@ -1,0 +1,6 @@
+permuted-label worlds 100 | spurious pair rules passing: min_tp2 median 12203  min_tp5 median 16
+prereg3      95% quantile of best clean TP: 0
+single       95% quantile of best clean TP: 3
+single+veto  95% quantile of best clean TP: 7
+pairs        95% quantile of best clean TP: 6
+pairs+veto   95% quantile of best clean TP: 7

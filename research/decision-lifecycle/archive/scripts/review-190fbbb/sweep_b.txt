@@ -1,0 +1,12 @@
+history read: new rule adds +22/+6
+   zero extra errors (today)      ('FEASIBLE', False, (141, 1, 16), 'P_H 89.2%')
+   not less pure than the parent  ('FEASIBLE', False, (141, 1, 16), 'P_H 89.2%')
+   precision floor 88%            ('FEASIBLE', False, (146, 2, 16), 'P_H 89.0%')
+history read: new rule adds +25/+3
+   zero extra errors (today)      ('FEASIBLE', False, (141, 1, 16), 'P_H 89.2%')
+   not less pure than the parent  ('PARENT_FALLBACK', False, (141, 1, 16), 'P_H 89.2%')
+   precision floor 88%            ('FEASIBLE', True, (166, 4, 16), 'P_H 89.2%')
+history read: new rule adds +27/+1
+   zero extra errors (today)      ('NO_FEASIBLE_PROGRAM', False, (146, 2, 16), 'P_H 89.0%')
+   not less pure than the parent  ('FEASIBLE', True, (168, 2, 16), 'P_H 90.3%')
+   precision floor 88%            ('FEASIBLE', True, (168, 2, 16), 'P_H 90.3%')

@@ -1,0 +1,7 @@
+## stay, it5_b shares | helpful 0.15, top-fix 0.0, misleading 0.5 (<= 0.12), keep=1, start trap 0.0, label noise 0.0 | start: recall 0.163 payoff 22.2 runs 40
+  0 today: zero N on 308 at the 700-ticket line, more hits   recall 0.208+-0.014 payoff   25.7+-2.2 accepted  4.6 harmful  1.9 | released after 10,000 fresh: recall 0.051+-0.019 payoff    5.9 | false cases looking perfect 0.061
+  1 recall at zero false N, all 1008                         recall 0.214+-0.020 payoff   26.5+-2.8 accepted  6.8 harmful  3.0 | released after 10,000 fresh: recall 0.043+-0.021 payoff    5.5 | false cases looking perfect 0.091
+  2 recall with 3% let through                               recall 0.277+-0.019 payoff   36.9+-3.3 accepted  8.2 harmful  2.9 | released after 10,000 fresh: recall 0.079+-0.026 payoff   10.7 | false cases looking perfect 0.104
+  3 recall with 10% let through                              recall 0.242+-0.015 payoff   30.5+-2.5 accepted  8.9 harmful  3.5 | released after 10,000 fresh: recall 0.063+-0.020 payoff    8.6 | false cases looking perfect 0.130
+  4 whole ordering                                           recall 0.285+-0.016 payoff   35.2+-2.5 accepted 10.3 harmful  3.8 | released after 10,000 fresh: recall 0.093+-0.027 payoff    9.8 | false cases looking perfect 0.136
+  7 ordering up AND zero-false-N recall not down by >2 pts   recall 0.217+-0.017 payoff   30.6+-3.2 accepted  7.0 harmful  2.6 | released after 10,000 fresh: recall 0.065+-0.023 payoff    9.2 | false cases looking perfect 0.094

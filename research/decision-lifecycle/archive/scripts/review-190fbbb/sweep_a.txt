@@ -1,0 +1,8 @@
+target precision -> out-of-fold result, recall target set to 1 so the search never stops early
+  P>=80%: 79/12/8  P 79.8% R 62.2%  NO_FEASIBLE_PROGRAM  rules 4  1.6s
+  P>=85%: 74/12/6  P 80.4% R 58.3%  NO_FEASIBLE_PROGRAM  rules 4  1.1s
+  P>=90%: 60/4/3  P 89.6% R 47.2%  NO_FEASIBLE_PROGRAM  rules 0  0.6s
+  P>=93%: 54/1/2  P 94.7% R 42.5%  PARENT_FALLBACK  rules 0  0.3s
+  P>=95%: 54/1/2  P 94.7% R 42.5%  NO_FEASIBLE_PROGRAM  rules 0  0.2s
+  whole sweep 3.9s
+  same data, P>=90% with recall target 50%: (60, 4, 3) met False

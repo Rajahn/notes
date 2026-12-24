@@ -1,0 +1,33 @@
+[s1] the design's own release test (needs >= 20) on the real frozen counts, all hits in ONE band
+   774 holdout tickets 71/0/7   evidence   5.61  payoff +57
+   308 holdout 31/0/1           evidence   2.27  payoff +29
+   45 full-evidence 12/1/1      evidence   0.57  payoff -10
+   hits needed with no bad hit at all: 91; with today's 9% U and still zero N: 126; 95% upper bound on the N share after 0 of 78: 0.038
+[s2] same weakest-fact strength (LR 15-60), different number of facts that weak
+   1 fact(s) that weak: tickets 302686, mean LR of weakest 26, true non-M share 0.036
+   2 fact(s) that weak: tickets 102417, mean LR of weakest 23, true non-M share 0.044
+   3 fact(s) that weak: tickets 10608, mean LR of weakest 21, true non-M share 0.048
+[s3] some tickets are arguable for EVERY reader (each reader 50/50); other hits: N 0.5%, U 1%; flagged hits reread twice, majority
+   arguable 0%: one reader proven by 400/1200 hits 1.00/1.00 (non-M share seen 0.015) | flagged reread 1.00/1.00 (seen 0.015)
+   arguable 5%: one reader proven by 400/1200 hits 0.74/1.00 (non-M share seen 0.039) | flagged reread 0.87/1.00 (seen 0.033)
+   arguable 10%: one reader proven by 400/1200 hits 0.16/0.53 (non-M share seen 0.063) | flagged reread 0.43/0.91 (seen 0.051)
+   arguable 20%: one reader proven by 400/1200 hits 0.01/0.01 (non-M share seen 0.112) | flagged reread 0.02/0.03 (seen 0.087)
+   arguable 42%: one reader proven by 400/1200 hits 0.00/0.00 (non-M share seen 0.219) | flagged reread 0.00/0.00 (seen 0.167)
+[s6] claim C at a target that pays; 1,000 labels, 1,000 new tickets
+   target 0.048: masked: recall 0.255, releases in 0.83 of runs, payoff -7 | best possible weights: recall 0.332, releases in 0.97 of runs, payoff -6
+   target 0.020: masked: recall 0.107, releases in 0.42 of runs, payoff +6 | best possible weights: recall 0.142, releases in 0.50 of runs, payoff +13
+   target 0.010: masked: recall 0.020, releases in 0.05 of runs, payoff +0 | best possible weights: recall 0.013, releases in 0.03 of runs, payoff +1
+## reservoir less pure, median risk 10^-1.0  [assumed reservoir: 83.2% of hits are true M = 25.8 recall points]
+   10000 1 each mechanism alone             + 0.1 pts  net    0.1  released in 0.03  reviewed  266  worst mech   0.00
+   10000 2 shared bands                     + 0.0 pts  net    0.0  released in 0.00  reviewed  380  worst mech   0.00
+   10000 3 one pooled test, strength<= 0.02 + 1.1 pts  net    2.8  released in 0.37  reviewed   92  worst mech   0.05
+   10000 4 one pooled test, strength<= 0.04 + 5.2 pts  net   11.0  released in 0.73  reviewed  158  worst mech   0.16
+   10000 5 one pooled test, strength<= 0.08 + 7.0 pts  net   10.9  released in 0.55  reviewed  290  worst mech  -0.03
+   10000 6 shared bands + guard             + 0.0 pts  net    0.0  released in 0.00  reviewed  380  worst mech   0.00
+## reservoir less pure, median risk 10^-0.3  [assumed reservoir: 63.4% of hits are true M = 19.7 recall points]
+   10000 1 each mechanism alone             + 0.0 pts  net    0.0  released in 0.00  reviewed   31  worst mech   0.00
+   10000 2 shared bands                     + 0.0 pts  net    0.0  released in 0.00  reviewed   68  worst mech   0.00
+   10000 3 one pooled test, strength<= 0.02 + 0.0 pts  net    0.0  released in 0.00  reviewed    5  worst mech   0.00
+   10000 4 one pooled test, strength<= 0.04 + 0.0 pts  net    0.0  released in 0.00  reviewed   21  worst mech   0.00
+   10000 5 one pooled test, strength<= 0.08 + 0.0 pts  net    0.0  released in 0.00  reviewed   68  worst mech   0.00
+   10000 6 shared bands + guard             + 0.0 pts  net    0.0  released in 0.00  reviewed   68  worst mech   0.00

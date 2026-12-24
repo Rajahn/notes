@@ -1,0 +1,11 @@
+clean TPs needed in the pool with no N/U:  {(0.07, 0.05): 12, (0.07, 0.1): 9, (0.13, 0.05): 21, (0.13, 0.1): 17, (0.2, 0.05): 35, (0.2, 0.1): 27, (0.27, 0.05): 53, (0.27, 0.1): 41}
+sparse family 4%/0/.05%      N share   0.0% pool  2500: admit 0.02 reviews  13 | pool  5000: admit 0.81 reviews  22 | pool  8000: admit 1.00 reviews  22 |
+sparse family 4%/.02%/.1%    N share   0.8% pool  2500: admit 0.02 reviews  14 | pool  5000: admit 0.44 reviews  25 | pool  8000: admit 0.63 reviews  32 |
+ROI rule 10%/.05%/.2%        N share   0.8% pool  2500: admit 0.56 reviews  28 | pool  5000: admit 0.78 reviews  39 | pool  8000: admit 0.89 reviews  45 |
+exact break-even 4%/.126%/0  N share   4.8% pool  2500: admit 0.00 reviews  15 | pool  5000: admit 0.04 reviews  30 | pool  8000: admit 0.04 reviews  47 |
+v6.1-like .6%/.3%/.3%        N share  33.9% pool  2500: admit 0.00 reviews   8 | pool  5000: admit 0.00 reviews  17 | pool  8000: admit 0.00 reviews  27 |
+hole channel 5%/4%/.5%       N share  53.4% pool  2500: admit 0.00 reviews  86 | pool  5000: admit 0.00 reviews 172 | pool  8000: admit 0.00 reviews 274 |
+--- current shield: survival of a rule under kill-on-hit with 100 packets, 13% hidden M
+clean 10% rule             N share   0.8%  survives 0.25
+overfit rule .6/.3/.3%     N share  33.9%  survives 0.71
+B2-size policy 35%         N share   0.4%  survives 0.01

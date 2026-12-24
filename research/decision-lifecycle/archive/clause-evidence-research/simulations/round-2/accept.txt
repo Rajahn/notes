@@ -1,0 +1,10 @@
+P(zero FP-N) by per-fire N share q and number of fires
+  q=0.25% {32: 0.923, 56: 0.869, 78: 0.823, 134: 0.715}
+  q=0.50% {32: 0.852, 56: 0.755, 78: 0.676, 134: 0.511}
+  q=1.00% {32: 0.725, 56: 0.57, 78: 0.457, 134: 0.26}
+  q=2.00% {32: 0.524, 56: 0.323, 78: 0.207, 134: 0.067}
+  q=4.76% {32: 0.21, 56: 0.065, 78: 0.022, 134: 0.001}
+fires on all holdouts now 78 -> at 60% recall about 134
+q needed for 90% pass at 134 fires: 0.079% | break-even 4.76% | ratio 61
+fires needed so that the 95% upper bound of N share is below 1/21: {0: 62, 1: 98, 2: 131, 3: 161, 4: 190}
+label noise: expected FP-N of a PERFECT system if x of true M are labelled N: {'1%': 1.3, '2%': 2.7, '3%': 4.0}

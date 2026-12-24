@@ -1,0 +1,14 @@
+true tables                                  recall 0.092 (10%: 0.000)  payoff/1000    7.0  log-error of all-yes false rate 0.00
+true tables, additive                        recall 0.048 (10%: 0.000)  payoff/1000    4.3  log-error of all-yes false rate 0.00
+verdicts only                                recall 0.023 (10%: 0.000)  payoff/1000    1.7  log-error of all-yes false rate 2.93
+blame, verdicts only                         recall 0.385 (10%: 0.235)  payoff/1000    0.0  log-error of all-yes false rate 0.00
+verdicts + 40 fact answers, random           recall 0.035 (10%: 0.000)  payoff/1000    2.5  log-error of all-yes false rate 2.58
+blame, + 40 random                           recall 0.463 (10%: 0.335)  payoff/1000    0.0  log-error of all-yes false rate 0.00
+verdicts + 40 fact answers, near line        recall 0.041 (10%: 0.000)  payoff/1000    2.7  log-error of all-yes false rate 1.74
+blame, + 40 near line                        recall 0.395 (10%: 0.320)  payoff/1000    0.0  log-error of all-yes false rate 0.00
+40 fact answers only, random                 recall 0.085 (10%: 0.000)  payoff/1000    6.5  log-error of all-yes false rate 1.88
+verdicts + 120 fact answers, random          recall 0.091 (10%: 0.000)  payoff/1000    6.7  log-error of all-yes false rate 2.21
+blame, + 120 random                          recall 0.726 (10%: 0.558)  payoff/1000    0.0  log-error of all-yes false rate 0.00
+verdicts + 120 fact answers, near line       recall 0.092 (10%: 0.000)  payoff/1000    6.9  log-error of all-yes false rate 0.77
+blame, + 120 near line                       recall 0.448 (10%: 0.408)  payoff/1000    0.0  log-error of all-yes false rate 0.00
+120 fact answers only, random                recall 0.089 (10%: 0.000)  payoff/1000    6.9  log-error of all-yes false rate 1.30

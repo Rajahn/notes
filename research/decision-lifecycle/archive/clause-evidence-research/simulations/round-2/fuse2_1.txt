@@ -1,0 +1,8 @@
+13 prompts, same base     no refuter   L=600: TPR 3% (worst tenth 0%), over budget 0% | L=1200: TPR 7% (worst tenth 0%), over budget 2% | L=2400: TPR 12% (worst tenth 0%), over budget 0%
+13 prompts, same base     with refuter L=600: TPR 8% (worst tenth 0%), over budget 2% | L=1200: TPR 16% (worst tenth 0%), over budget 0% | L=2400: TPR 23% (worst tenth 17%), over budget 0%
+5 sources x3, between .1  no refuter   L=600: TPR 38% (worst tenth 17%), over budget 0% | L=1200: TPR 46% (worst tenth 35%), over budget 0% | L=2400: TPR 54% (worst tenth 48%), over budget 2%
+5 sources x3, between .1  with refuter L=600: TPR 47% (worst tenth 32%), over budget 4% | L=1200: TPR 54% (worst tenth 43%), over budget 2% | L=2400: TPR 61% (worst tenth 54%), over budget 0%
+5 sources x3, between .3  no refuter   L=600: TPR 21% (worst tenth 7%), over budget 6% | L=1200: TPR 30% (worst tenth 20%), over budget 4% | L=2400: TPR 34% (worst tenth 27%), over budget 4%
+5 sources x3, between .3  with refuter L=600: TPR 23% (worst tenth 8%), over budget 4% | L=1200: TPR 30% (worst tenth 17%), over budget 2% | L=2400: TPR 37% (worst tenth 29%), over budget 2%
+3 sources x3, between .1  no refuter   L=600: TPR 23% (worst tenth 8%), over budget 0% | L=1200: TPR 31% (worst tenth 19%), over budget 2% | L=2400: TPR 37% (worst tenth 31%), over budget 2%
+3 sources x3, between .1  with refuter L=600: TPR 27% (worst tenth 7%), over budget 2% | L=1200: TPR 37% (worst tenth 26%), over budget 2% | L=2400: TPR 45% (worst tenth 36%), over budget 0%

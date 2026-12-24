@@ -1,0 +1,14 @@
+repeated looks share 0.0 of their noise
+   need 2.5 per fact, round robin            M proven 0.022  non-M let through 0.0007  looks per ticket 11.0 (M: 11.8)
+   need 2.5 per fact, strongest fact first   M proven 0.064  non-M let through 0.0021  looks per ticket 11.7 (M: 11.8)
+   need 2.5 per fact, weakest fact first     M proven 0.067  non-M let through 0.0028  looks per ticket 10.2 (M: 11.7)
+   need 3.5 per fact, round robin            M proven 0.009  non-M let through 0.0001  looks per ticket 11.0 (M: 11.9)
+   need 3.5 per fact, strongest fact first   M proven 0.024  non-M let through 0.0003  looks per ticket 11.8 (M: 11.9)
+   need 3.5 per fact, weakest fact first     M proven 0.026  non-M let through 0.0002  looks per ticket 10.3 (M: 11.8)
+repeated looks share 0.5 of their noise
+   need 2.5 per fact, round robin            M proven 0.029  non-M let through 0.0044  looks per ticket 10.8 (M: 11.6)
+   need 2.5 per fact, strongest fact first   M proven 0.064  non-M let through 0.0124  looks per ticket 11.6 (M: 11.7)
+   need 2.5 per fact, weakest fact first     M proven 0.067  non-M let through 0.0130  looks per ticket 9.4 (M: 10.5)
+   need 3.5 per fact, round robin            M proven 0.012  non-M let through 0.0010  looks per ticket 10.8 (M: 11.6)
+   need 3.5 per fact, strongest fact first   M proven 0.028  non-M let through 0.0038  looks per ticket 11.7 (M: 11.9)
+   need 3.5 per fact, weakest fact first     M proven 0.027  non-M let through 0.0039  looks per ticket 9.4 (M: 10.7)

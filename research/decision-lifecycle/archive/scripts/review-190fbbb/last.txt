@@ -1,0 +1,17 @@
+new rule +9 M / +3 N, as v8.2 is configured      ('FEASIBLE', (('g', 'new'),), (61, 4, 2))
+same rule with a cap of 0 extra N on the target  ('FEASIBLE', (), (54, 1, 2))
+new rule +9 M / +0 N with the same cap           ('FEASIBLE', (('g', 'new'),), (63, 1, 2))
+best shrinkage score, solver against brute force: instances 200 mismatches 0
+break-even share of N among hits 1/21 = 4.76%
+Auto90 purged, D       new +9/+3/+0: N share 25.0%, one-sided 95% lower 7.2%, payoff -51, chance of seeing this many N if the true share were break-even 0.017
+Auto90 purged, D+308   new +12/+3/+1: N share 18.8%, one-sided 95% lower 5.3%, payoff -50, chance of seeing this many N if the true share were break-even 0.038
+Auto90 group, D+308    new +9/+3/+1: N share 23.1%, one-sided 95% lower 6.6%, payoff -53, chance of seeing this many N if the true share were break-even 0.022
+Strict purged, D+308   new +9/+2/+0: N share 18.2%, one-sided 95% lower 3.3%, payoff -31, chance of seeing this many N if the true share were break-even 0.094
+Strict group, D+308    new +9/+3/+0: N share 25.0%, one-sided 95% lower 7.2%, payoff -51, chance of seeing this many N if the true share were break-even 0.017
+one more false hit: Auto90 group 60/67 = 89.55%, purged 63/70 = 90.00%, two more 63/71 = 88.73%
+308 Auto90       new-hit rate 1.30%: tickets for 62 new hits 4774
+308 Strict       new-hit rate 1.95%: tickets for 62 new hits 3183
+D Auto90         new-hit rate 2.34%: tickets for 62 new hits 2645
+D Auto90 purged  new-hit rate 3.12%: tickets for 62 new hits 1984
+D Strict         new-hit rate 1.30%: tickets for 62 new hits 4762
+history at a tenth of the target rate, chance of no firing at all in 1,024 undecided cases: [0.209, 0.152, 0.059, 0.023]  at the full rate: ['1e-07', '6e-09', '4e-13', '2e-17']

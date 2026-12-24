@@ -1,0 +1,20 @@
+inside    0 verdicts only                                            0.035  payoff/1000    3.0  blame 0.397
+inside    20 fully answered tickets, reassign                        0.286  payoff/1000   25.9  blame 0.924
+inside    20 fully answered tickets: swapped observers flagged       0.972  payoff/1000    0.0  blame 0.000
+inside    40 fully answered tickets, reassign                        0.291  payoff/1000   26.7  blame 0.931
+inside    40 fully answered tickets: swapped observers flagged       0.994  payoff/1000    0.0  blame 0.000
+none      0 verdicts only                                            0.421  payoff/1000   70.3  blame 0.939
+none      20 fully answered tickets, reassign                        0.432  payoff/1000   70.6  blame 0.939
+none      20 fully answered tickets: swapped observers flagged       nan  payoff/1000    0.0  blame 0.000
+none      40 fully answered tickets, reassign                        0.416  payoff/1000   71.0  blame 0.938
+none      40 fully answered tickets: swapped observers flagged       nan  payoff/1000    0.0  blame 0.000
+outside   0 verdicts only                                            0.175  payoff/1000   16.5  blame 0.888
+outside   20 fully answered tickets, reassign                        0.176  payoff/1000   17.1  blame 0.887
+outside   20 fully answered tickets: swapped observers flagged       0.011  payoff/1000    0.0  blame 0.004
+outside   40 fully answered tickets, reassign                        0.183  payoff/1000   17.7  blame 0.891
+outside   40 fully answered tickets: swapped observers flagged       0.011  payoff/1000    0.0  blame 0.000
+subgroup  0 verdicts only                                            0.051  payoff/1000    1.3  blame 0.912
+subgroup  20 fully answered tickets, reassign                        0.054  payoff/1000    1.4  blame 0.916
+subgroup  20 fully answered tickets: swapped observers flagged       nan  payoff/1000    0.0  blame 0.001
+subgroup  40 fully answered tickets, reassign                        0.047  payoff/1000    1.3  blame 0.920
+subgroup  40 fully answered tickets: swapped observers flagged       nan  payoff/1000    0.0  blame 0.000

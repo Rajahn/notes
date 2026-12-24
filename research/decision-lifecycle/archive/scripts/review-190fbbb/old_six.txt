@@ -1,0 +1,14 @@
+1. unread veto
+   search hits 0 | runtime fires 0 (v7: 8 and 0)
+2. smallest clean count that is certified, nominal min_tp 5
+   {'3 folds': 5, '5 folds': 5} (v7: 7 and 6)
+3. certified optimal but beaten
+   hand case: ['B', 'A'] {'tp': 12, 'fp_n': 0, 'fp_u': 0} (v7: only B, 10 TP; best is 12)
+   random instances 400 | certified optimal but beaten 0 | not certified 0 (v7: 361 beaten)
+4. vote free-riding
+   certified ['Y'] (v7: X got in on a fold with none of its own hits)
+5. verdict decided by a prior
+   erasure True | new isolation check (program_ast_or_rules, prior_keys: 'Iterable[str]') -> 'dict'
+isolation call failed: TypeError verify_prior_isolation() takes 2 positional arguments but 3 were given
+6. unread veto on an external packet
+   admitted [('c', ('v',))] {'support_passed': 1, 'eligible': 1} (v7: none admitted)

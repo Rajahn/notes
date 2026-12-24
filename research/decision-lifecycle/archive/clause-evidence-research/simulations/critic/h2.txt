@@ -1,0 +1,6 @@
+[s4] as published (worlds 110, skipped because nothing helps 0): random 0.60 | blame lowest fact on missed M 0.88 | highest error rate, 80 tickets answered 0.84
+[s4] improvability differs, U(0,2) (worlds 110, skipped because nothing helps 0): random 0.54 | blame lowest fact on missed M 0.71 | highest error rate, 80 tickets answered 0.66
+[s4] 41% of facts input-limited (worlds 106, skipped because nothing helps 4): random 0.42 | blame lowest fact on missed M 0.60 | highest error rate, 80 tickets answered 0.55
+[s4] tables off by sd 1.25 (worlds 109, skipped because nothing helps 1): random 0.58 | blame lowest fact on missed M 0.86 | highest error rate, 80 tickets answered 0.83
+[s4] several clauses (worlds 110, skipped because nothing helps 0): random 0.40 | blame, clause guessed by the score 0.96 | blame, clause recorded with the verdict 0.97
+[s5] miss rate of a defect fact: true 0.101; read off M tickets when the clause is guessed 0.089; when every fact is taken as true on every M ticket 0.639

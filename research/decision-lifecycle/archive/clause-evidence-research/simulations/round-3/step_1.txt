@@ -1,0 +1,9 @@
+worlds 60, true gain 0.075 recall, decisions differ on 0.031 of tickets
+  n=  308 whole verdict, frozen lines                          proven at 5%: 0.57   at 1.25% (first step of a corrected series): 0.35   at 0.1%: 0.09
+  n=  308 changed fact only, M tickets + 0 direct answers      proven at 5%: 0.79   at 1.25% (first step of a corrected series): 0.64   at 0.1%: 0.35
+  n=  308 changed fact only, M tickets + 40 direct answers     proven at 5%: 0.84   at 1.25% (first step of a corrected series): 0.70   at 0.1%: 0.43
+  n=  308 changed fact only, M tickets + 80 direct answers     proven at 5%: 0.87   at 1.25% (first step of a corrected series): 0.74   at 0.1%: 0.50
+  n= 1000 whole verdict, frozen lines                          proven at 5%: 0.98   at 1.25% (first step of a corrected series): 0.92   at 0.1%: 0.75
+  n= 1000 changed fact only, M tickets + 0 direct answers      proven at 5%: 0.99   at 1.25% (first step of a corrected series): 0.97   at 0.1%: 0.91
+  n= 1000 changed fact only, M tickets + 40 direct answers     proven at 5%: 0.99   at 1.25% (first step of a corrected series): 0.98   at 0.1%: 0.92
+  n= 1000 changed fact only, M tickets + 80 direct answers     proven at 5%: 0.99   at 1.25% (first step of a corrected series): 0.98   at 0.1%: 0.93

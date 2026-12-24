@@ -1,0 +1,63 @@
+--- a/engine/runtime/src/main/java/dsl/runtime/compile/Compiler.java
++++ b/engine/runtime/src/main/java/dsl/runtime/compile/Compiler.java
+@@ -424,8 +424,8 @@
+     Set<Value.State> on = new LinkedHashSet<>();
+     for (Object x : list(payload.get(ON.wireName), path)) {
+       String state = text(x, path);
+-      if (!state.equals("absent") && !state.equals("unknown"))
+-        fail(path, "default only accepts absent/unknown");
++      if (!state.equals("absent") && !state.equals("unknown") && !state.equals("error"))
++        fail(path, "default only accepts absent/unknown/error");
+       if (!on.add(Value.State.fromWire(state))) fail(path, "duplicate default state");
+     }
+     if (on.isEmpty()) fail(path, "empty default states");
+--- a/engine/dsl-language/src/main/java/dsl/language/AuthorSyntax.java
++++ b/engine/dsl-language/src/main/java/dsl/language/AuthorSyntax.java
+@@ -69,6 +69,7 @@
+           "otherwise",
+           "if_absent",
+           "if_unknown",
++          "if_error",
+           "where",
+           "satisfies",
+           "of",
+@@ -162,7 +163,8 @@
+         AuthorRenderer::defaultConstruct,
+         Role.EXPRESSION,
+         optional("if_absent", Role.EXPRESSION),
+-        optional("if_unknown", Role.EXPRESSION)),
++        optional("if_unknown", Role.EXPRESSION),
++        optional("if_error", Role.EXPRESSION)),
+     ANY("$any", "satisfies"),
+     ALL("$all", "satisfies"),
+     COUNT("$count", (String) null),
+--- a/engine/dsl-language/src/main/java/dsl/language/Authoring.java
++++ b/engine/dsl-language/src/main/java/dsl/language/Authoring.java
+@@ -739,7 +739,9 @@
+     Object value = node.get(op);
+     String primary = pointer(author, op);
+     boolean absent = node.containsKey("if_absent"), unknown = node.containsKey("if_unknown");
+-    require(absent || unknown, author, "$default requires if_absent or if_unknown");
++    boolean error = node.containsKey("if_error");
++    require(absent || unknown || error, author, "$default requires a fallback");
++    require(!error || !(absent || unknown), author, "if_error stands alone; nest it");
+     if (absent && unknown) {
+       Lowered a = lowerFallback(node.get("if_absent"), author + "/if_absent");
+       Lowered u = lowerFallback(node.get("if_unknown"), author + "/if_unknown");
+@@ -780,14 +782,14 @@
+           Trees.object(
+               VALUE.wireName, first, ON.wireName, List.of("unknown"), USE.wireName, u.value));
+     }
+-    String use = absent ? "if_absent" : "if_unknown";
++    String state = absent ? "absent" : unknown ? "unknown" : "error", use = "if_" + state;
+     return Trees.object(
+         CoreSyntax.DEFAULT.wireName,
+         Trees.object(
+             VALUE.wireName,
+             expr(value, primary, CoreSyntax.DEFAULT.at(core, VALUE)),
+             ON.wireName,
+-            List.of(absent ? "absent" : "unknown"),
++            List.of(state),
+             USE.wireName,
+             expr(node.get(use), author + "/" + use, CoreSyntax.DEFAULT.at(core, USE))));
+   }

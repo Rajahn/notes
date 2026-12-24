@@ -1,0 +1,26 @@
+{
+  "policy": {
+    "id": "duty",
+    "clauses": {"hole": "...", "unused": "...", "design": "..."},
+    "bases": {"http://127.0.0.1:9/x|vision-a": "vlm", "http://127.0.0.1:9/x|patch-b": "texture"},
+    "inputs": {
+      "tagSeen": {"type": "Bool", "family": "ocr"}, "admits": {"type": "Bool", "family": "chat"},
+      "periodic": {"type": "Bool", "family": "signal"}, "samePattern": {"type": "Bool", "family": "page"},
+      "paperShows": {"type": "Bool", "family": "buyer"}, "skuCluster": {"type": "Integer", "flow": "prior"}},
+    "facts": {"through_hole": {"clause": "hole"}, "unused": {"clause": "unused"}, "design_feature": {"clause": "design"}},
+    "mechanisms": {"hole": {"clause": "hole", "all": ["through_hole", "unused"], "none": ["design_feature"]}}
+  },
+  "reading": {
+    "readings": {
+      "through_hole": {
+        "accept": 5, "reject": 3,
+        "for": [
+          {"reads": ["=effects.zoom1.hole", "=effects.zoom2.hole", "=effects.zoom3.hole"], "score": [0, 0, 1, 2]},
+          {"reads": ["=effects.texture.hole"], "score": [0, 3]},
+          {"reads": ["=inputs.paperShows"], "score": [0, 4]}],
+        "against": [{"reads": ["=inputs.periodic"], "score": [0, 3]}]},
+      "unused": {"accept": 2, "reject": 1, "for": [{"reads": ["=inputs.tagSeen"], "score": [0, 1]}, {"reads": ["=inputs.admits"], "score": [0, 1]}, {"reads": ["=inputs.paperShows"], "score": [0, 1]}], "against": []},
+      "design_feature": {"accept": 3, "reject": 1, "for": [{"reads": ["=inputs.periodic"], "score": [0, 2]}, {"reads": ["=inputs.samePattern"], "score": [0, 2]}], "against": []}},
+    "plan": {"paper_photo": {"resolves": ["through_hole", "unused"], "value": {"$if": "=inputs.skuCluster >= 3", "then": 120, "else": -15}}}
+  }
+}

@@ -1,0 +1,7 @@
+BH vs screening mismatches 0 of 60; mean selected 103.25
+max |grad| at optimum 5.367520625505778e-12
+shift 0.5 oracle recall at share 1/21: 0.029 selected share 0.009
+shift 0.6 oracle recall at share 1/21: 0.148 selected share 0.045
+shift 0.7 oracle recall at share 1/21: 0.290 selected share 0.088
+shift 0.8 oracle recall at share 1/21: 0.472 selected share 0.144
+shift 0.95 oracle recall at share 1/21: 0.686 selected share 0.208

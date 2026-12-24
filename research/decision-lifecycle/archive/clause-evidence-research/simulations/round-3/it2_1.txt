@@ -1,0 +1,9 @@
+start: recall 0.138, payoff per 1000 19.2   runs 90
+  recall at zero false N                     recall 0.360+-0.016  payoff    61.6+-3.7  accepted  9.0 of which harmful 2.19  payoff at the line set on 700 tickets   45.5, losing 0.10
+  payoff on the 308                          recall 0.302+-0.015  payoff    49.4+-3.2  accepted  7.1 of which harmful 1.83  payoff at the line set on 700 tickets   24.7, losing 0.27
+  more correct decisions                     recall 0.338+-0.014  payoff    56.8+-3.1  accepted  8.3 of which harmful 1.90  payoff at the line set on 700 tickets   -7.1, losing 0.47
+  correct decisions, sign test 5%            recall 0.185+-0.009  payoff    27.0+-1.6  accepted  2.0 of which harmful 0.50  payoff at the line set on 700 tickets  -18.2, losing 0.63
+  changed fact, 80 answers, test 5%          recall 0.347+-0.013  payoff    57.1+-2.8  accepted  4.8 of which harmful 0.61  payoff at the line set on 700 tickets   39.1, losing 0.08
+  changed fact + guard on high false cases   recall 0.341+-0.013  payoff    56.3+-2.8  accepted  4.7 of which harmful 0.58  payoff at the line set on 700 tickets   40.1, losing 0.07
+  changed fact + guard + not fewer correct   recall 0.277+-0.012  payoff    43.9+-2.2  accepted  3.3 of which harmful 0.34  payoff at the line set on 700 tickets   18.2, losing 0.23
+  truth (upper bound)                        recall 0.572+-0.014  payoff   125.2+-4.2  accepted 15.0 of which harmful 0.00  payoff at the line set on 700 tickets  109.5, losing 0.01

@@ -1,0 +1,11 @@
+== five facts per clause
+  a weakest + 1e-6*sum tie-break (as in code)          recall 0.286  payoff/1000   46.9
+  b weakest, no additive tie-break                     recall 0.293  payoff/1000   46.5
+  c plain sum (their baseline)                         recall 0.206  payoff/1000   29.7
+  d weakest with prior of each fact + tie-break        recall 0.315  payoff/1000   49.6
+  e full posterior with pattern prior (best)           recall 0.291  payoff/1000   47.7
+  f gate every fact >= 2/4, then SUM                   recall 0.252  payoff/1000   31.5
+  f gate every fact >= 3/4, then SUM                   recall 0.224  payoff/1000   41.6
+  g gate every fact >= 2/4, then WEAKEST               recall 0.286  payoff/1000   46.9
+  g gate every fact >= 3/4, then WEAKEST               recall 0.224  payoff/1000   41.6
+  h logistic on fact counts (additive), 1000 labels    recall 0.180  payoff/1000   13.5

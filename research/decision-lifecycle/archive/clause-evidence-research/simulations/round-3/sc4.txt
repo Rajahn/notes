@@ -1,0 +1,6 @@
+versions 8, helpful 0.1, misleading 0.7, worlds 40 | first version recall 0.151, best of the versions 0.261
+  recall at zero false N         agree 0.524 (sd over worlds 0.082; above zero-N in 0.00)   payB   -2.0 (above zero-N in 0.00)   true recall of the pick 0.197
+  area up to 5%                  agree 0.599 (sd over worlds 0.089; above zero-N in 0.72)   payB    3.0 (above zero-N in 0.53)   true recall of the pick 0.206
+  area up to 10%                 agree 0.666 (sd over worlds 0.083; above zero-N in 0.85)   payB    2.0 (above zero-N in 0.55)   true recall of the pick 0.205
+  whole ordering                 agree 0.759 (sd over worlds 0.074; above zero-N in 0.97)   payB   -0.5 (above zero-N in 0.42)   true recall of the pick 0.205
+  payoff at the 700-ticket line  agree 0.552 (sd over worlds 0.105; above zero-N in 0.65)   payB   10.2 (above zero-N in 0.68)   true recall of the pick 0.191

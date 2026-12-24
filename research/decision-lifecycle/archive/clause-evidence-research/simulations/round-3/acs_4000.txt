@@ -1,0 +1,4 @@
+n=4000 0 best possible weights              false share 0.046 (se 0.001)  recall 0.354 (10%: 0.231)
+n=4000 1 reuse everything                   false share 0.075 (se 0.002)  recall 0.393 (10%: 0.273)
+n=4000 2 half to search, half to certify    false share 0.045 (se 0.002)  recall 0.250 (10%: 0.101)
+n=4000 3 mask high-scoring non-M tickets    false share 0.044 (se 0.001)  recall 0.334 (10%: 0.201)

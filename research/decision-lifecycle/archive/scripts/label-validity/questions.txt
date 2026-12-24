@@ -1,0 +1,26 @@
+dev P.L2: 288 reading patterns, 122 liable + 518 other; mixed 25 patterns = 197 tickets with 53 liable
+   top  3 by size:  86 tickets (13%), 12 liable (10%)
+   top  5 by size: 108 tickets (17%), 16 liable (13%)
+   top 10 by size: 146 tickets (23%), 33 liable (27%)
+   top 15 by size: 170 tickets (27%), 40 liable (33%)
+   top 20 by size: 187 tickets (29%), 48 liable (39%)
+   top 25 by size: 197 tickets (31%), 53 liable (43%)
+   largest: [(4, 36), (4, 28), (4, 10), (3, 9), (1, 9), (2, 6), (6, 2), (1, 7), (3, 4), (5, 2)]
+dev Ao.L2: 446 reading patterns, 122 liable + 518 other; mixed 11 patterns = 37 tickets with 13 liable
+   top  3 by size:  21 tickets (3%),  5 liable (4%)
+   top  5 by size:  25 tickets (4%),  7 liable (6%)
+   top 10 by size:  35 tickets (5%), 12 liable (10%)
+   top 11 by size:  37 tickets (6%), 13 liable (11%)
+   largest: [(1, 7), (2, 5), (2, 4), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1)]
+dev Bo.L2: 433 reading patterns, 122 liable + 518 other; mixed 15 patterns = 69 tickets with 21 liable
+   top  3 by size:  29 tickets (5%),  5 liable (4%)
+   top  5 by size:  42 tickets (7%),  7 liable (6%)
+   top 10 by size:  57 tickets (9%), 14 liable (11%)
+   top 15 by size:  69 tickets (11%), 21 liable (17%)
+   top 15 by size:  69 tickets (11%), 21 liable (17%)
+   largest: [(2, 9), (2, 7), (1, 8), (1, 6), (1, 5), (1, 2), (1, 2), (1, 2), (2, 1), (2, 1)]
+review P.L2: 112 reading patterns, 30 liable + 130 other; mixed 6 patterns = 25 tickets with 7 liable
+   top  3 by size:  18 tickets (11%),  4 liable (13%)
+   top  5 by size:  23 tickets (14%),  6 liable (20%)
+   top  6 by size:  25 tickets (16%),  7 liable (23%)
+   largest: [(2, 8), (1, 4), (1, 2), (1, 2), (1, 1), (1, 1)]

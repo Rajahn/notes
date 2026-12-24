@@ -1,0 +1,3 @@
+today    all tools answered -> resolved U []
+today    one zoom reading failed -> error None ['tool_failed', 'undecided:design_feature', 'undecided:seam_open', 'undecided:stained']
+today    one zoom reading not taken -> resolved U []

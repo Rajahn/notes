@@ -1,0 +1,13 @@
+== sd1 2000 runs
+   everything in scope: A M 61.8 net 41.9 ; B by band M [20.8 17.2 18.4 14.5] net [18.8 12.8  9.2  0.5] ; null mechanisms (e<=.05) per world 0.74
+  A   1000  M/1k  0.00±0.00  net/1k  0.00±0.00  P(loss) 0.0000  released 0.00 (any 0.00)  worst net/1k   nan±nan  worst per hit   nan  P(worst<0) 0.000  min over runs worst nan  reviewed    64  wrongly proven units/run 0.000
+  A   2000  M/1k  0.00±0.00  net/1k  0.00±0.00  P(loss) 0.0000  released 0.00 (any 0.00)  worst net/1k   nan±nan  worst per hit   nan  P(worst<0) 0.000  min over runs worst nan  reviewed   127  wrongly proven units/run 0.000
+  A   5000  M/1k  0.41±0.07  net/1k  0.37±0.06  P(loss) 0.0000  released 0.02 (any 0.02)  worst net/1k 19.89±0.85  worst per hit  0.88  P(worst<0) 0.000  min over runs worst 12.6  reviewed   316  wrongly proven units/run 0.000
+  A  10000  M/1k  6.04±0.18  net/1k  5.17±0.15  P(loss) 0.0000  released 0.48 (any 0.42)  worst net/1k 10.69±0.12  worst per hit  0.84  P(worst<0) 0.000  min over runs worst 2.9  reviewed   620  wrongly proven units/run 0.000
+  A  20000  M/1k 21.22±0.21  net/1k 17.74±0.18  P(loss) 0.0000  released 2.55 (any 0.97)  worst net/1k  5.58±0.06  worst per hit  0.75  P(worst<0) 0.001  min over runs worst -0.3  reviewed  1116  wrongly proven units/run 0.001
+  B   1000  M/1k  0.00±0.00  net/1k  0.00±0.00  P(loss) 0.0000  released 0.00 (any 0.00)  worst net/1k   nan±nan  worst per hit   nan  P(worst<0) 0.000  min over runs worst nan  reviewed    74  wrongly proven units/run 0.000
+  B   2000  M/1k  0.00±0.00  net/1k  0.00±0.00  P(loss) 0.0000  released 0.00 (any 0.00)  worst net/1k   nan±nan  worst per hit   nan  P(worst<0) 0.000  min over runs worst nan  reviewed   147  wrongly proven units/run 0.000
+  B   5000  M/1k 11.98±0.26  net/1k 10.77±0.23  P(loss) 0.0000  released 0.58 (any 0.54)  worst net/1k  0.32±0.01  worst per hit  0.61  P(worst<0) 0.017  min over runs worst -1.4  reviewed   360  wrongly proven units/run 0.000
+  B  10000  M/1k 33.33±0.35  net/1k 27.72±0.26  P(loss) 0.0000  released 1.72 (any 0.95)  worst net/1k  0.29±0.02  worst per hit  0.39  P(worst<0) 0.106  min over runs worst -11.0  reviewed   591  wrongly proven units/run 0.000
+  B  20000  M/1k 47.19±0.32  net/1k 36.65±0.23  P(loss) 0.0000  released 2.50 (any 1.00)  worst net/1k  0.11±0.02  worst per hit  0.17  P(worst<0) 0.252  min over runs worst -11.0  reviewed   891  wrongly proven units/run 0.001
+time 3.4

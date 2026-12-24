@@ -1,0 +1,5 @@
+5. prior isolation ('prior.low_risk_shop',) -> {'passed': False, 'violations': ['prior.low_risk_shop']}
+5. prior isolation ('strong_exempt',) -> {'passed': True, 'violations': []}
+asks: touched {'ask_a': 10, 'ask_b': 10, 'ask_c': 4} | closes alone {'ask_a': 0, 'ask_b': 0, 'ask_c': 4} | actionable rate 1.0 | one-step closure rate 0.4
+   plan order ['ask_a', 'ask_b', 'ask_c'] | on the last ticket, flags {'gap_ask_a': True, 'gap_ask_b': True, 'gap_ask_c': True} -> asks ask_a although only ask_c alone would settle it
+selected runs 46 of 60; of these with optimism-adjusted precision under 0.90: 19 e.g. [(0.907, 0.878), (0.905, 0.833), (0.936, 0.883)]

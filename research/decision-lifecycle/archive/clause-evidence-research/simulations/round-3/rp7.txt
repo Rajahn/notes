@@ -1,0 +1,6 @@
+facts 3, readings per fact 2, shared noise 0.1, quality 2.4, runs 30
+  rules                                  big: recall 0.211, false share 0.034, payoff/1000   24.8 | 774: recall 0.212, N 1.53, U 1.87
+  ledger, zero N on 700                  big: recall 0.189, false share 0.016, payoff/1000   38.7 | 774: recall 0.197, N 0.80, U 0.63
+  ledger, best payoff on 700             big: recall 0.298, false share 0.033, payoff/1000   48.1 | 774: recall 0.308, N 1.63, U 1.70
+  ledger at the rules' own false share   big: recall 0.172, false share 0.023, payoff/1000   24.0 | 774: recall 0.169, N 1.10, U 1.07
+  774 tickets, same number of wrong hits: ledger finds 17.3 more M and loses 12.7; net 4.6 (10th-90th pct -9..49); p<.05 in 0.27

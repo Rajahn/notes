@@ -1,0 +1,8 @@
+pick at random                       fact answers    0  share of best gain 0.61  best picked 0.25  (runs 900)
+blame the lowest fact on missed M    fact answers    0  share of best gain 0.91  best picked 0.64  (runs 900)
+highest error rate                   fact answers   40  share of best gain 0.81  best picked 0.50  (runs 900)
+replace by the true answer           fact answers   40  share of best gain 0.92  best picked 0.69  (runs 900)
+highest error rate                   fact answers   80  share of best gain 0.83  best picked 0.54  (runs 900)
+replace by the true answer           fact answers   80  share of best gain 0.93  best picked 0.71  (runs 900)
+highest error rate                   fact answers  160  share of best gain 0.86  best picked 0.59  (runs 900)
+replace by the true answer           fact answers  160  share of best gain 0.92  best picked 0.70  (runs 900)

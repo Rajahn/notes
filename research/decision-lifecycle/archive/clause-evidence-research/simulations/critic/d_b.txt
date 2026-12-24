@@ -1,0 +1,39 @@
+## reviewer calls 5% of true-M hits non-M  [assumed reservoir: 94.4% of hits are true M = 29.3 recall points]
+    5000 1 each mechanism alone             + 0.0 pts  net    0.0  released in 0.00  reviewed  315  worst mech   0.00
+    5000 2 shared bands                     + 0.2 pts  net    0.5  released in 0.03  reviewed  366  worst mech   0.01
+    5000 3 one pooled test, strength<= 0.02 + 0.9 pts  net    2.2  released in 0.07  reviewed  187  worst mech   0.04
+    5000 4 one pooled test, strength<= 0.04 + 1.6 pts  net    3.7  released in 0.08  reviewed  279  worst mech   0.07
+    5000 5 one pooled test, strength<= 0.08 + 0.8 pts  net    1.7  released in 0.03  reviewed  362  worst mech   0.03
+    5000 6 shared bands + guard             + 0.2 pts  net    0.5  released in 0.03  reviewed  366  worst mech   0.01
+   10000 1 each mechanism alone             + 0.2 pts  net    0.5  released in 0.05  reviewed  627  worst mech   0.00
+   10000 2 shared bands                     + 0.6 pts  net    1.6  released in 0.08  reviewed  719  worst mech   0.03
+   10000 3 one pooled test, strength<= 0.02 + 1.8 pts  net    4.7  released in 0.14  reviewed  355  worst mech   0.08
+   10000 4 one pooled test, strength<= 0.04 + 2.0 pts  net    4.6  released in 0.10  reviewed  382  worst mech   0.08
+   10000 5 one pooled test, strength<= 0.08 + 1.0 pts  net    2.0  released in 0.04  reviewed  394  worst mech   0.03
+   10000 6 shared bands + guard             + 0.6 pts  net    1.6  released in 0.08  reviewed  719  worst mech   0.03
+## reviewer calls 10% of true-M hits non-M  [assumed reservoir: 94.4% of hits are true M = 29.3 recall points]
+    5000 1 each mechanism alone             + 0.0 pts  net    0.0  released in 0.00  reviewed  315  worst mech   0.00
+    5000 2 shared bands                     + 0.0 pts  net    0.0  released in 0.00  reviewed  367  worst mech   0.00
+    5000 3 one pooled test, strength<= 0.02 + 0.0 pts  net    0.0  released in 0.00  reviewed  191  worst mech   0.00
+    5000 4 one pooled test, strength<= 0.04 + 0.1 pts  net    0.3  released in 0.01  reviewed  286  worst mech   0.01
+    5000 5 one pooled test, strength<= 0.08 + 0.0 pts  net    0.0  released in 0.00  reviewed  365  worst mech   0.00
+    5000 6 shared bands + guard             + 0.0 pts  net    0.0  released in 0.00  reviewed  367  worst mech   0.00
+   10000 1 each mechanism alone             + 0.0 pts  net    0.1  released in 0.01  reviewed  629  worst mech   0.00
+   10000 2 shared bands                     + 0.0 pts  net    0.0  released in 0.00  reviewed  731  worst mech   0.00
+   10000 3 one pooled test, strength<= 0.02 + 0.0 pts  net    0.0  released in 0.00  reviewed  380  worst mech   0.00
+   10000 4 one pooled test, strength<= 0.04 + 0.1 pts  net    0.3  released in 0.01  reviewed  398  worst mech   0.01
+   10000 5 one pooled test, strength<= 0.08 + 0.0 pts  net    0.0  released in 0.00  reviewed  397  worst mech   0.00
+   10000 6 shared bands + guard             + 0.0 pts  net    0.0  released in 0.00  reviewed  731  worst mech   0.00
+## most frequent mechanism is 10x riskier  [assumed reservoir: 90.3% of hits are true M = 28.0 recall points]
+    5000 1 each mechanism alone             + 0.0 pts  net    0.0  released in 0.00  reviewed  315  worst mech   0.00
+    5000 2 shared bands                     + 3.0 pts  net    7.2  released in 0.41  reviewed  361  worst mech   0.15
+    5000 3 one pooled test, strength<= 0.02 + 6.6 pts  net   13.7  released in 0.51  reviewed  154  worst mech  -0.18
+    5000 4 one pooled test, strength<= 0.04 + 8.4 pts  net   13.6  released in 0.44  reviewed  230  worst mech  -2.90
+    5000 5 one pooled test, strength<= 0.08 + 5.9 pts  net    6.4  released in 0.25  reviewed  323  worst mech  -3.88
+    5000 6 shared bands + guard             + 3.0 pts  net    7.2  released in 0.41  reviewed  361  worst mech   0.14  bad one caught 0.02
+   10000 1 each mechanism alone             + 0.5 pts  net    1.1  released in 0.14  reviewed  627  worst mech   0.00
+   10000 2 shared bands                     + 8.0 pts  net   17.9  released in 0.88  reviewed  634  worst mech  -0.07
+   10000 3 one pooled test, strength<= 0.02 +10.9 pts  net   22.6  released in 0.84  reviewed  209  worst mech  -0.30
+   10000 4 one pooled test, strength<= 0.04 +11.6 pts  net   18.6  released in 0.61  reviewed  282  worst mech  -4.04
+   10000 5 one pooled test, strength<= 0.08 + 6.6 pts  net    7.1  released in 0.27  reviewed  347  worst mech  -4.25
+   10000 6 shared bands + guard             + 7.6 pts  net   18.0  released in 0.88  reviewed  634  worst mech   0.13  bad one caught 0.21

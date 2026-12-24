@@ -1,0 +1,13 @@
+sources 2 x1 reads, blind 0.05, look-alike 0.02, label noise 0.05, silent 0.1, useless sources 0.3, false-yes x1.0, n 700, runs 8: today hits 0.27, right 0.87, recall 0.40, M left out 248
+  votes, weakest fact                          M among strongest 20/60/100: 0.92 0.85 0.80  (se 0.030)
+  M-vs-rest tables, weakest fact               M among strongest 20/60/100: 0.86 0.82 0.81  (se 0.018)
+  tables where the other facts hold, weakest   M among strongest 20/60/100: 0.87 0.84 0.82  (se 0.017)
+  EM tables, weakest fact                      M among strongest 20/60/100: 0.83 0.84 0.80  (se 0.022)
+  factorised EM tables, weakest fact           M among strongest 20/60/100: 0.76 0.80 0.76  (se 0.024)
+  PRODUCT: chance a clause is complete         M among strongest 20/60/100: 0.95 0.92 0.91  (se 0.013)
+    same, labels wrong 5%                      M among strongest 20/60/100: 0.94 0.92 0.91  (se 0.014)
+    same, labels wrong 20%                     M among strongest 20/60/100: 0.95 0.94 0.91  (se 0.012)
+    same model, weakest fact's chance          M among strongest 20/60/100: 0.91 0.90 0.89  (se 0.017)
+  EM posterior of M                            M among strongest 20/60/100: 0.91 0.93 0.90  (se 0.013)
+  add everything up (control)                  M among strongest 20/60/100: 0.88 0.89 0.87  (se 0.011)
+  true facts known (ceiling)                   M among strongest 20/60/100: 1.00 1.00 1.00  (se 0.000)

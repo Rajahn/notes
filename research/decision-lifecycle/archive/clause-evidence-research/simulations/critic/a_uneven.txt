@@ -1,0 +1,11 @@
+== one fact causes most failures (weights .8/.15/.05)
+  a weakest + 1e-6*sum tie-break (as in code)          recall 0.464  payoff/1000   88.3
+  b weakest, no additive tie-break                     recall 0.464  payoff/1000   88.1
+  c plain sum (their baseline)                         recall 0.369  payoff/1000   68.6
+  d weakest with prior of each fact + tie-break        recall 0.495  payoff/1000   92.8
+  e full posterior with pattern prior (best)           recall 0.498  payoff/1000   93.2
+  f gate every fact >= 2/4, then SUM                   recall 0.386  payoff/1000   69.6
+  f gate every fact >= 3/4, then SUM                   recall 0.388  payoff/1000   79.5
+  g gate every fact >= 2/4, then WEAKEST               recall 0.464  payoff/1000   88.3
+  g gate every fact >= 3/4, then WEAKEST               recall 0.388  payoff/1000   79.5
+  h logistic on fact counts (additive), 1000 labels    recall 0.462  payoff/1000   79.5

@@ -1,0 +1,40 @@
+== denominators
+19 0.2088 M total ~ 91.0
+27 0.2967 M total ~ 91.0
+31 0.3407 M total ~ 90.99
+31 0.3483 M total ~ 89.0
+26 0.2857 M total ~ 91.0
+33 0.7021 M total ~ 47.0
+== third holdout by subtraction (assumes the three sets are disjoint)
+(153, 7, 0, 5) precision 0.5833333333333334 net -3
+FP share 5/12 vs 2/66, Fisher two-sided p = 0.0006664198445020362
+precision overall 0.9102564102564102  pooled net 57
+== 45-case dialogue slice net: before -15 after -10  M total ~ 17.994858611825194 17.991004497751124
+== FP-N upper bounds, per fire (95% one-sided)
+main 31+0+1 0 32 0.0894
+all three holdouts 0 78 0.0377
+dialogue slice 1 14 0.2967
+three holdouts + slice if disjoint 1 92 0.0505
+seam+stain+hw 0 8 0.3123
+seam 0 4 0.5271
+stain 0 2 0.7764
+break-even FP-N share per fire, no U 0.047619047619047616  clean fires for 95%: 62  90%: 48
+  with U share 0 break-even N share 0.0476 clean-of-N fires for 95% 62
+  with U share 0.03 break-even N share 0.0433 clean-of-N fires for 95% 68
+  with U share 0.09 break-even N share 0.0348 clean-of-N fires for 95% 85
+== P(0 FP-N seen) when the true marginal N share is theta, over the new fires needed
+14 {0.02: 0.754, 0.05: 0.488, 0.1: 0.229}
+27 {0.02: 0.58, 0.05: 0.25, 0.1: 0.058}
+== reread bounds
+dev flips 0.09375 CI95 one-sided 0.026 0.225
+holdout flips 0.0 CI95 one-sided 0.0 0.162
+form 0.2631578947368421 CI95 one-sided 0.15 0.405
+clarity 0.2894736842105263 CI95 one-sided 0.172 0.433
+zoom explains 3 of 3 flipped cases: lower 95% 0.368
+== recall targets on 89 M: {0.5: 45, 0.6: 54, 0.65: 58} extra over 31: {0.5: 14, 0.6: 23, 0.65: 27}
+main holdout blocked 34..39 = 0.38202247191011235 0.43820224719101125  perception 16..17 0.1797752808988764 0.19101123595505617  input 0.0898876404494382
+== external shield, kill-on-hit: P(kill | rule family that never fires on a true N), 100 packets
+hidden M share 0.07 {0.02: 0.132, 0.05: 0.302, 0.1: 0.522, 0.35: 0.951}  at 1000 packets {0.02: 0.757, 0.05: 0.972, 0.1: 0.999, 0.35: 1.0}
+hidden M share 0.13 {0.02: 0.231, 0.05: 0.487, 0.1: 0.746, 0.35: 0.996}  at 1000 packets {0.02: 0.928, 0.05: 0.999, 0.1: 1.0, 0.35: 1.0}
+hidden M share 0.2 {0.02: 0.332, 0.05: 0.642, 0.1: 0.878, 0.35: 1.0}  at 1000 packets {0.02: 0.982, 0.05: 1.0, 0.1: 1.0, 0.35: 1.0}
+== screened 100-packet pool with 0 hits: upper bound on fire rate 0.0295

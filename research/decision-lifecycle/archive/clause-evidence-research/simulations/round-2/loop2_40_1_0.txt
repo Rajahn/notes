@@ -1,0 +1,5 @@
+=== 40 ideas over 60,000 new tickets, pA 1.0, good ideas 7.9, 200 runs
+dev gate, reused holdout: in service  13.8 | losing 72.3% | net/10k   -2605.3 | FP-N/10k 158.47 | extra M  53.6%
+shared ledger, restarts  : in service   0.0 | losing  0.0% | net/10k       1.8 | FP-N/10k   0.01 | extra M   0.2% | hits judged 759
+facts first, then batches: in service   1.4 | losing  0.0% | net/10k      56.7 | FP-N/10k   0.31 | extra M   5.8%
+    C detail: fact checks 391, hits judged 187, batches released 1.06 (losing batches 0.000), demoted later 0.14, real FP-N suffered in service 0.69

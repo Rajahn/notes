@@ -1,0 +1,5 @@
+near-miss both clauses (one false each): P(M),P(N split),P(N no split)= (0.001105, 0.53245, 0.53245)
+clause 1 satisfied, clause 2 all false:  P(M),P(N split),P(N no split)= (0.386725, 0.0033, 0.0033)
+3 facts, all true, 2 readings, no split: P(some fact falsely refuted)=0.030
+10 facts, all true, 2 readings, no split: P(some fact falsely refuted)=0.096
+30 facts, all true, 2 readings, no split: P(some fact falsely refuted)=0.260

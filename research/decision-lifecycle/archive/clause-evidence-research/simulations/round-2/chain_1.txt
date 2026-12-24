@@ -1,0 +1,3 @@
+learned scores {'vlm': [0, 2, 4, 6], 'patch': [0, 2, 3, 5], 'page': [0, 2, 4], 'signal': [0, 3, 4], 'match': [0, 2, 4, 5]}, accept 19
+pass 1: engine equals the score computed outside 1000 / 1000 {'U': 933, 'M': 67} asks 456
+true holes 311 | M right/wrong: pass 1 (np.int64(66), 1) -> pass 2 (np.int64(137), 3) | M taken back by the answer 0 | verdicts moved by swapping the prior in replay 0

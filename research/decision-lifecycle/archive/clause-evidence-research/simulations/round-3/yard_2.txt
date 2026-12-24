@@ -1,0 +1,16 @@
+trap 0.0: mean change of recall at the best line +0.076
+   1 recall with zero false N on this set       n=308: 0.74  n=1000: 0.78  n=3000: 0.75
+   2 payoff at frozen lines                     n=308: 0.79  n=1000: 0.68  n=3000: 0.78
+   3 correct decisions at frozen lines          n=308: 0.97  n=1000: 1.00  n=3000: 1.00
+   4 recall with 10% of non-M let through       n=308: 0.85  n=1000: 0.96  n=3000: 1.00
+   4 recall with 3% of non-M let through        n=308: 0.84  n=1000: 0.95  n=3000: 0.99
+   5 whole ordering, M above non-M              n=308: 0.94  n=1000: 0.99  n=3000: 1.00
+   6 changed fact alone, 40 direct answers      n=308: 0.94  n=1000: 0.94  n=3000: 0.95
+trap 0.06: mean change of recall at the best line -0.049
+   1 recall with zero false N on this set       n=308: 0.43  n=1000: 0.41  n=3000: 0.54
+   2 payoff at frozen lines                     n=308: 0.64  n=1000: 0.57  n=3000: 0.63
+   3 correct decisions at frozen lines          n=308: 0.87  n=1000: 0.97  n=3000: 1.00
+   4 recall with 10% of non-M let through       n=308: 0.15  n=1000: 0.04  n=3000: 0.00
+   4 recall with 3% of non-M let through        n=308: 0.26  n=1000: 0.20  n=3000: 0.09
+   5 whole ordering, M above non-M              n=308: 0.07  n=1000: 0.01  n=3000: 0.00
+   6 changed fact alone, 40 direct answers      n=308: 0.22  n=1000: 0.20  n=3000: 0.20

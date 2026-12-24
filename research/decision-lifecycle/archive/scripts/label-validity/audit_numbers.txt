@@ -1,0 +1,49 @@
+== two label sets on the same tickets (older system)
+384 outer folds: original 72, majority 95, both 60; one as answer for the other: precision/recall 83.3%/63.2% or 63.2%/83.3%; agreement on liable 71.9%; overall agreement 87.8%; kappa 0.64; ratio 1.32
+160 review: original 30, majority 33, both 23; one as answer for the other: precision/recall 76.7%/69.7% or 69.7%/76.7%; agreement on liable 73.0%; overall agreement 89.4%; kappa 0.66; ratio 1.10
+together [544, 102, 128, 83] 81.4%/64.8%, agreement on liable 72.2%, ratio 1.25
+fold 1 alone: 24 against 38 of 128, ratio 1.58
+missed by all six versions: 48, liable in both label sets 30, disputed 37.5%
+
+== what if the gap is only a matter of scale
+history share 16.3%, first day 31.5%
+first day on the history scale: 113 liable instead of 218, B2 recall 75%; 105 of 133 missed would turn, i.e. 79%
+history on the first-day scale: 471 liable instead of 244, so 227 of 1251 non-liable = 18.1% were under-called; B2 recall there 37%
+
+== re-reading only the misses
+Auto90: recall 49.6%; if 24 of 64 misses are re-read as undecided: 61.2%
+Strict: recall 45.7%; if 26 of 69 misses are re-read as undecided: 57.4%
+
+== can 60 tickets per group tell the cases apart
+history non-liable, true under-called share 2.0%: at least 6 of 60 seen with prob 0.1%; at most 3 of 60 96.8%
+history non-liable, true under-called share 5.0%: at least 6 of 60 seen with prob 7.9%; at most 3 of 60 64.7%
+history non-liable, true under-called share 18.1%: at least 6 of 60 seen with prob 97.2%; at most 3 of 60 0.3%
+first-day misses, share that stays liable 21%: fewer than 30 of 60 stay 100.0%; at least 48 of 60 stay -0.0%; 95% half-width 10%
+first-day misses, share that stays liable 60%: fewer than 30 of 60 stay 4.4%; at least 48 of 60 stay 0.1%; 95% half-width 12%
+first-day misses, share that stays liable 90%: fewer than 30 of 60 stay 0.0%; at least 48 of 60 stay 99.4%; 95% half-width 8%
+
+== hidden settled tickets: catching a reader who drifts
+20 undecided tickets, alarm at 4 called liable: a sound reader (5%) alarmed 1.6%, a loose reader (15%) caught 35%
+20 undecided tickets, alarm at 4 called liable: a sound reader (5%) alarmed 1.6%, a loose reader (20%) caught 59%
+20 undecided tickets, alarm at 4 called liable: a sound reader (5%) alarmed 1.6%, a loose reader (30%) caught 89%
+30 undecided tickets, alarm at 5 called liable: a sound reader (5%) alarmed 1.6%, a loose reader (15%) caught 48%
+30 undecided tickets, alarm at 5 called liable: a sound reader (5%) alarmed 1.6%, a loose reader (20%) caught 74%
+30 undecided tickets, alarm at 5 called liable: a sound reader (5%) alarmed 1.6%, a loose reader (30%) caught 97%
+40 undecided tickets, alarm at 5 called liable: a sound reader (5%) alarmed 4.8%, a loose reader (15%) caught 74%
+40 undecided tickets, alarm at 5 called liable: a sound reader (5%) alarmed 4.8%, a loose reader (20%) caught 92%
+40 undecided tickets, alarm at 5 called liable: a sound reader (5%) alarmed 4.8%, a loose reader (30%) caught 100%
+
+== how much label error 90/70 can stand; true system 95/75, liable share 20%
+liable called other 0.0%, other called liable 0.00% (0.0% of liable labels): measured 95.0%/75.0%; two such readers agree on liable 100.0%
+liable called other 3.0%, other called liable 0.50% (2.0% of liable labels): measured 92.2%/73.5%; two such readers agree on liable 95.1%
+liable called other 3.0%, other called liable 1.25% (4.9% of liable labels): measured 92.2%/71.4%; two such readers agree on liable 92.3%
+liable called other 5.0%, other called liable 1.25% (5.0% of liable labels): measured 90.3%/71.3%; two such readers agree on liable 90.3%
+liable called other 5.0%, other called liable 2.00% (7.8% of liable labels): measured 90.3%/69.3%; two such readers agree on liable 87.8%
+liable called other 10.0%, other called liable 2.50% (10.0% of liable labels): measured 85.6%/67.6%; two such readers agree on liable 81.3%
+
+== four facts, two readers agree on each with q -> on the verdict
+{0.9: 0.656, 0.95: 0.815, 0.97: 0.885}
+
+== clean liable labels: errors allowed in a random re-read to show error share <=5% / <=3%
+0.05 [(59, 0), (93, 1), (99, 1), (124, 2), (150, 2), (200, 4)]
+0.03 [(59, None), (93, None), (99, 0), (124, 0), (150, 0), (200, 1)]

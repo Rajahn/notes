@@ -1,0 +1,1 @@
+example accepted by the engine: True  {'hole': 'auto'}

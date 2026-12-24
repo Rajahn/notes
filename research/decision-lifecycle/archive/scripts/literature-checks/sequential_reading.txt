@@ -1,0 +1,9 @@
+per true fact: P(proven)=0.9878 mean readings=2.439
+2 P(M|all true)=0.9758 P(M|one false)=0.0120 mean readings <=4.88
+3 P(M|all true)=0.9639 P(M|one false)=0.0119 mean readings <=7.32
+4 P(M|all true)=0.9521 P(M|one false)=0.0118 mean readings <=9.76
+5 P(M|all true)=0.9405 P(M|one false)=0.0116 mean readings <=12.20
+sim m=4 all true (0.951915, 9.50815)  one false (0.01208, 2.8687)
+c=0.02 residual FPR 0.0816: n=1 true LR 9.0 (naive 9); n=2 true LR 30.5 (naive 81); n=3 true LR 35.5 (naive 729); n=5 true LR 29.5 (naive 59049); n=10 true LR 17.4 (naive 3486784401) ; one-fact false proof rate naive barrier: 0.0277
+c=0.05 residual FPR 0.0526: n=1 true LR 9.0 (naive 9); n=2 true LR 15.4 (naive 81); n=3 true LR 14.5 (naive 729); n=5 true LR 11.8 (naive 59049); n=10 true LR 7.0 (naive 3486784401) ; one-fact false proof rate naive barrier: 0.0531
+c=0.08 residual FPR 0.0217: n=1 true LR 9.0 (naive 9); n=2 true LR 10.1 (naive 81); n=3 true LR 9.1 (naive 729); n=5 true LR 7.4 (naive 59049); n=10 true LR 4.4 (naive 3486784401) ; one-fact false proof rate naive barrier: 0.0806

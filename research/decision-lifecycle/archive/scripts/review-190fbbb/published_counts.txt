@@ -1,0 +1,57 @@
+== D = Day1-Dev-384 out of fold (127 M)
+B2 (G-fitted)                      54/1/2  P 94.74% (95% lower 87.0%)  R 42.52%  +1/-20/-2  +30  surplus T-9F +27
+B2 (v8.1 table, E0)                57/2/2  P 93.44% (95% lower 85.6%)  R 44.88%  +1/-20/-2  +13  surplus T-9F +21
+v8.1 purged                        59/3/2  P 92.19% (95% lower 84.3%)  R 46.46%  +1/-20/-2   -5  surplus T-9F +14  | new +5/+2/+0 purity 71% N share 29% (95% upper 66%) payoff change -35
+Auto90 group                       60/4/2  P 90.91% (95% lower 82.8%)  R 47.24%  +1/-20/-2  -24  surplus T-9F +6  | new +6/+3/+0 purity 67% N share 33% (95% upper 66%) payoff change -54
+Auto90 purged                      63/4/2  P 91.30% (95% lower 83.6%)  R 49.61%  +1/-20/-2  -21  surplus T-9F +9  | new +9/+3/+0 purity 75% N share 25% (95% upper 53%) payoff change -51
+Strict group                       58/3/2  P 92.06% (95% lower 84.0%)  R 45.67%  +1/-20/-2   -6  surplus T-9F +13  | new +4/+2/+0 purity 67% N share 33% (95% upper 73%) payoff change -36
+Strict purged                      58/2/2  P 93.55% (95% lower 85.8%)  R 45.67%  +1/-20/-2  +14  surplus T-9F +22  | new +4/+1/+0 purity 80% N share 20% (95% upper 66%) payoff change -16
+   v8.2 against the other B2 fit of the same table:
+Auto90 group                       60/4/2  P 90.91% (95% lower 82.8%)  R 47.24%  +1/-20/-2  -24  surplus T-9F +6  | new +3/+2/+0 purity 60% N share 40% (95% upper 81%) payoff change -37
+Auto90 purged                      63/4/2  P 91.30% (95% lower 83.6%)  R 49.61%  +1/-20/-2  -21  surplus T-9F +9  | new +6/+2/+0 purity 75% N share 25% (95% upper 60%) payoff change -34
+Strict group                       58/3/2  P 92.06% (95% lower 84.0%)  R 45.67%  +1/-20/-2   -6  surplus T-9F +13  | new +1/+1/+0 purity 50% N share 50% (95% upper 97%) payoff change -19
+Strict purged                      58/2/2  P 93.55% (95% lower 85.8%)  R 45.67%  +1/-20/-2  +14  surplus T-9F +22  | new +1/+0/+0 purity 100% N share 0% (95% upper 95%) payoff change +1
+== G out of fold (324 M) and what H therefore contributed
+Auto90 group   D change (6, 3, 0)  G change (6, 3, 0)  => H change (0, 0, 0)   G precision 89.73%
+Auto90 purged  D change (9, 3, 0)  G change (9, 3, 0)  => H change (0, 0, 0)   G precision 89.87%
+Strict group   D change (4, 2, 0)  G change (4, 2, 0)  => H change (0, 0, 0)   G precision 90.05%
+Strict purged  D change (4, 1, 0)  G change (4, 1, 0)  => H change (0, 0, 0)   G precision 90.45%
+H: M = 197  B2 hits on H (141, 1, 16)  missed M on H 56
+== Day1-308 (91 M, card A)
+B2                                 31/0/1  P 96.88% (95% lower 86.0%)  R 34.07%  +1/-20/-2  +29  surplus T-9F +22
+v8.0 Auto90                        27/0/2  P 93.10% (95% lower 79.8%)  R 29.67%  +1/-20/-2  +23  surplus T-9F +9  | new -4/+0/+1 payoff change -6
+v8.1                               35/0/3  P 92.11% (95% lower 80.8%)  R 38.46%  +1/-20/-2  +29  surplus T-9F +8  | new +4/+0/+2 purity 67% N share 0% (95% upper 39%) payoff change +0
+v8.2 Auto90                        34/0/2  P 94.44% (95% lower 83.5%)  R 37.36%  +1/-20/-2  +30  surplus T-9F +16  | new +3/+0/+1 purity 75% N share 0% (95% upper 53%) payoff change +1
+v8.2 Strict                        36/1/1  P 94.74% (95% lower 84.3%)  R 39.56%  +1/-20/-2  +14  surplus T-9F +18  | new +5/+1/+0 purity 83% N share 17% (95% upper 58%) payoff change -15
+== Unseen-232 (69 M)
+B2                                 24/0/1  P 96.00% (95% lower 82.4%)  R 34.78%  +1/-20/-2  +22  surplus T-9F +15
+v8.1                               28/0/3  P 90.32% (95% lower 76.8%)  R 40.58%  +1/-20/-2  +22  surplus T-9F +1  | new +4/+0/+2 purity 67% N share 0% (95% upper 39%) payoff change +0
+v8.2 Auto90                        27/0/2  P 93.10% (95% lower 79.8%)  R 39.13%  +1/-20/-2  +23  surplus T-9F +9  | new +3/+0/+1 purity 75% N share 0% (95% upper 53%) payoff change +1
+v8.2 Strict                        29/1/1  P 93.55% (95% lower 81.1%)  R 42.03%  +1/-20/-2   +7  surplus T-9F +11  | new +5/+1/+0 purity 83% N share 17% (95% upper 58%) payoff change -15
+== history slices
+Hist-313 B2 = v8.2 both            33/0/1  P 97.06% (95% lower 86.8%)  R 70.21%  +1/-20/-2  +31  surplus T-9F +24
+new153 B2 = v8.2 both              7/0/5  P 58.33% (95% lower 31.5%)  R 50.00%  +1/-20/-2   -3  surplus T-9F -38
+Hist-313 v8.1                      33/0/5  P 86.84% (95% lower 74.3%)  R 70.21%  +1/-20/-2  +23  surplus T-9F -12  | new +0/+0/+4 purity 0% N share 0% (95% upper 53%) payoff change -8
+new153 v8.1                        8/0/8  P 50.00% (95% lower 27.9%)  R 57.14%  +1/-20/-2   -8  surplus T-9F -64  | new +1/+0/+3 purity 25% N share 0% (95% upper 53%) payoff change -5
+== how many firings to expect on unread history
+Auto90 group   fires on D 9/384 = 2.34%; expected on H 1182: 28; on Hist-313+new153 10.9; chance of none at all 9.3e-13 / 1.8e-05
+Auto90 purged  fires on D 12/384 = 3.12%; expected on H 1182: 37; on Hist-313+new153 14.6; chance of none at all 9.1e-17 / 4.7e-07
+Strict group   fires on D 6/384 = 1.56%; expected on H 1182: 18; on Hist-313+new153 7.3; chance of none at all 9.5e-09 / 6.9e-04
+Strict purged  fires on D 5/384 = 1.30%; expected on H 1182: 15; on Hist-313+new153 6.1; chance of none at all 2.1e-07 / 2.3e-03
+Auto90         fires on Day1-308 4/308 = 1.30%; expected on H 15; on Hist-313+new153 6.1; none 2.2e-07 / 2.4e-03
+Strict         fires on Day1-308 6/308 = 1.95%; expected on H 23; on Hist-313+new153 9.1; none 1.0e-10 / 1.1e-04
+== what 70% recall at 90% precision still needs on D
+need TP 89 and at most 9 false hits
+B2             needs +35 M with at most +6 false: marginal precision >= 85.4%
+Auto90 group   needs +29 M with at most +3 false: marginal precision >= 90.6%
+Auto90 purged  needs +26 M with at most +3 false: marginal precision >= 89.7%
+Strict group   needs +31 M with at most +4 false: marginal precision >= 88.6%
+Strict purged  needs +31 M with at most +5 false: marginal precision >= 86.1%
+== 90/70 against +1/-20/-2
+89 M, 0 N, 9 U: +71; 89 M, 1 N, 8 U: +53; 89 M, 2 N, 7 U: +35; 89 M, 3 N, 6 U: +17; 89 M, 4 N, 5 U: -1; 89 M, 5 N, 4 U: -19; 89 M, 6 N, 3 U: -37; 89 M, 7 N, 2 U: -55; 89 M, 8 N, 1 U: -73; 89 M, 9 N, 0 U: -91; 
+hits needed for 95% confidence, no error: P>=90%: 29.0  N share<1/21: 62.0
+  P>=90% with 2 errors needs 61 hits (96.7% observed)
+  P>=90% with 4 errors needs 89 hits (95.5% observed)
+  P>=90% with 6 errors needs 116 hits (94.8% observed)
+== ceiling numbers
+v8.1: provable 85, unprovable 42, sum 127  v8.2: unprovable 46 -> provable 81 (63.8%); one-step 18 -> best case 99/127 = 78.0%

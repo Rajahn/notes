@@ -1,0 +1,15 @@
+same B2 on every slice, per 100 tickets
+H (1182)   labelled M  16.7  caught  11.9  missed   4.7   recall 71.6%  precision 89.2%
+Hist-313   labelled M  15.0  caught  10.5  missed   4.5   recall 70.2%  precision 97.1%
+new153     labelled M   9.2  caught   4.6  missed   4.6   recall 50.0%  precision 58.3%
+D (384)    labelled M  33.1  caught  14.1  missed  19.0   recall 42.5%  precision 94.7%
+Day1-308   labelled M  29.5  caught  10.1  missed  19.5   recall 34.1%  precision 96.9%
+all history    n 1648 labelled M 258 = 15.7  caught 181 = 11.0  missed 4.7  recall 70.2%
+all first-day  n 692 labelled M 218 = 31.5  caught 85 = 12.3  missed 19.2  recall 39.0%
+recall history against first day: p = 9.4e-12; caught per ticket: p = 0.39; labelled M per ticket: p = 3.8e-17
+four facts all readable, if each is readable with q: {0.8: 0.41, 0.85: 0.522, 0.9: 0.656, 0.95: 0.815, 0.975: 0.904}
+implied average per fact: 308 old readings 83.4%, D old 86.8%, D after zoomed re-read 90.4%
+to have 89 of 127 caught at the present 68-74% conversion, provable must be 120-130, i.e. per fact 98.6%-100.0%
+Strict caught 58 | provable not caught 23 to 27 | not provable 42 to 46
+Auto90 caught 63 | provable not caught 18 to 22 | not provable 42 to 46
+308, v8.0: missed 64 = 38 in branches switched off + 23 fixed by texture and exemption (8 texture alone, 12 both, 3 rest) + 3 other; v7 count of misses: 8 no usable material, 16-17 nobody saw it, 34-39 seen but not certain
