@@ -4,7 +4,7 @@
 
 ## 这里有什么，没有什么
 
-**有：** 14 个可以直接运行的 Python 脚本、它们的输出，以及一个共用的小工具文件 `common.py`。脚本的输入只有三类：
+**有：** 15 个可以直接运行的 Python 脚本、它们的输出，以及一个共用的小工具文件 `common.py`。脚本的输入只有三类：
 
 1. 手写的小例子，例如一张虚构的决策表；
 2. 按固定随机种子生成的合成数据；
@@ -32,6 +32,7 @@
 | [11_acceptance.py](11_acceptance.py) · [输出](11_acceptance.out) | 第 11 章 | 反复挑选的虚高，验收件数，边查边看，精度召回同时过关 |
 | [12_diagnosis.py](12_diagnosis.py) · [输出](12_diagnosis.out) | 第 12 章 | 差距分解，分组检验，多个障碍怎样分摊 |
 | [13_monitoring.py](13_monitoring.py) · [输出](13_monitoring.out) | 第 13 章 | 控制图，累计和，只按申诉改规则的后果 |
+| [16_llm_training.py](16_llm_training.py) · [输出](16_llm_training.out) | 第 16 章 16.4、16.7–16.9 节 | 照着 AI 答案改得太久会怎样，每处改动请人看几件，几个 AI 的分歧能找出多少没写清的条文，扣分和把握怎样换算 |
 
 正文里写着“前几轮做过模拟”的数字，脚本在[归档的五轮研究](../archive/clause-evidence-research/simulations/README.md)里，不在这个目录。
 

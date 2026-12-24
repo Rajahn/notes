@@ -1,14 +1,14 @@
 # 引用来源总表
 
-各章一共引用 201 个来源。这张表按章列出每一个来源讲什么、这次读到什么程度，方便你决定要不要去读原文。
+各章一共引用 227 个来源。这张表按章列出每一个来源讲什么、这次读到什么程度，方便你决定要不要去读原文。
 
 **“读到”一栏的含义**
 
 | 标记 | 含义 | 件数 |
 |---|---|---:|
-| 正文 | 取到全文，核对了与引用有关的段落；不等于逐字通读 | 124 |
-| 摘要 | 只读了摘要或介绍页，引用只限于那里写明的内容 | 63 |
-| 网页 | 读了百科、机构介绍等网页中有关的部分 | 10 |
+| 正文 | 取到全文，核对了与引用有关的段落；不等于逐字通读 | 146 |
+| 摘要 | 只读了摘要或介绍页，引用只限于那里写明的内容 | 65 |
+| 网页 | 读了百科、机构介绍等网页中有关的部分 | 12 |
 | 未读 | 按通行评价推荐的书，这次没有重读 | 4 |
 
 使用时请注意三点：
@@ -30,7 +30,6 @@
 | [Measurement and Fairness](https://arxiv.org/abs/1912.05511) | Jacobs 与 Wallach 2019 | 把看不见的概念变成指标时，怎样检查量得对不对 | 正文 |  |
 | [Wicked problem](https://en.wikipedia.org/wiki/Wicked_problem) | 维基百科 | 没有明确终点和对错标准的问题 | 网页 |  |
 | [Measuring Progress on Scalable Oversight for Large Language Models](https://arxiv.org/abs/2211.03540) | Bowman 等 2022 | 任务超出人的能力时怎样监督 AI，提出今天就能做的实验办法 | 正文 |  |
-| [Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision](https://arxiv.org/abs/2312.09390) | Burns 等 2023 | 用较弱的监督者教较强的模型，学生能超过老师多少 | 摘要 |  |
 | [Asymmetry of verification and verifier’s law](https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law) | Jason Wei 2025 | 任务越容易验证，AI 越容易学会 | 正文 |  |
 | [Towards CRISP-ML(Q): A Machine Learning Process Model with Quality Assurance Methodology](https://arxiv.org/abs/2003.05155) | Studer 等 2020 | 机器学习项目的六个阶段，每一步配上质量检查 | 正文 | 第 14 章 |
 | [Using GPT-4 for content moderation](https://openai.com/index/using-gpt-4-for-content-moderation/) | OpenAI 2023 | 人和大模型不一致时，先看政策哪里写得不清楚 | 正文 |  |
@@ -182,6 +181,7 @@
 | [Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance](https://arxiv.org/abs/2403.16952) | Ye 等 2024 | 配比方法四：用公式从小规模外推到大规模 | 正文 |  |
 | [Aioli: A Unified Optimization Framework for Language Model Data Mixing](https://arxiv.org/abs/2411.05735) | Chen 等 2024 | 重新比较几种配比方法：没有一种稳定胜过平均分配 | 正文 |  |
 | [Topic Over Source: The Key to Effective Data Mixing for Language Models Pre-training](https://arxiv.org/abs/2502.16802) | Peng 等 2025 | 同样的配比方法，按主题划分来源比按出处划分更好 | 摘要 |  |
+| [DataComp-LM: In search of the next generation of training sets for language models](https://arxiv.org/abs/2406.11794) | Li 等 2024 | 网页数据怎样筛选；筛得好以后，再掺入公认的好来源反而变差 | 正文 | 第 16 章 |
 | [A Survey on Data Selection for Language Models](https://arxiv.org/abs/2402.16827) | Albalak 等 2024 | 大模型训练数据的挑选综述，配比是其中一节 | 正文 |  |
 | [How Abilities in Large Language Models are Affected by Supervised Fine-tuning Data Com…](https://arxiv.org/abs/2310.05492) | Dong 等 2023 | 后训练数据的数量、比例和先后顺序各有什么影响 | 正文 |  |
 | [LIMA: Less Is More for Alignment](https://arxiv.org/abs/2305.11206) | Zhou 等 2023 | 1000 条精选示例能做到什么程度 | 摘要 |  |
@@ -282,6 +282,37 @@
 | [The Executive Mind and Double-Loop Learning](https://www.uky.edu/~gmswan3/575/Argyris_1982.pdf) | Argyris 1982 | 按标准纠正做法，和检查标准本身，是两种学习 | 正文 |  |
 | [Escaping the Agreement Trap: Defensibility Signals for Evaluating Rule-Governed AI](https://arxiv.org/abs/2604.20972) | O'Herlihy 与 Català 2026 | 内容审核：系统与审核员不一致，多数是规则允许几种结论 | 正文 |  |
 | [Statistically Reliable LLM-Based Ranking Evaluation via Prediction-Powered Inference](https://arxiv.org/abs/2606.05308) | Divekar 2026 | 用 100 条人工加大量 AI 答案，从三个版本里选对最好的 | 正文 |  |
+
+## 第 16 章　和大模型训练对照
+
+| 来源 | 作者与年份 | 讲什么 | 读到 | 也用在 |
+|---|---|---|---|---|
+| [Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision](https://arxiv.org/abs/2312.09390) | Burns 等 2023 | 用较弱的监督者教较强的模型，学生能超过老师多少 | 正文 | 第 1 章 |
+| [Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2307.15217) | Casper 等 2023 | 基于人的反馈的训练有哪些问题，哪些能改进，哪些是根本性的 | 正文 | 第 1 章 |
+| [Rule Based Rewards for Language Model Safety](https://arxiv.org/abs/2411.01111) | Mu 等 2024 | 把政策拆成是否题，由大模型判断，再用规则合并成奖励 | 正文 |  |
+| [Stress-Testing Model Specs Reveals Character Differences among Language Models](https://arxiv.org/abs/2510.07686) | Zhang 等 2025 | 让 12 个模型回答 30 万个情景，用分歧找出规范没写清的地方 | 正文 |  |
+| [Scaling Laws for Reward Model Overoptimization](https://arxiv.org/abs/2210.10760) | Gao 等 2022 | 照着奖励模型优化，真实分数先升后降，给出经验公式 | 正文 |  |
+| [Let's Verify Step by Step](https://arxiv.org/abs/2305.20050) | Lightman 等 2023 | 解数学题：逐步检查比只看最后答案效果好，附 80 万条逐步标注 | 正文 |  |
+| [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783) | Grattafiori 等 2024 | 一个大模型的完整训练报告：预训练、六轮后训练、数据清洗与配比 | 正文 |  |
+| [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) | Ouyang 等 2022 | 用约 40 名标注人员的示范和比较，教模型按人的要求回答 | 正文 |  |
+| [Llama 2: Open Foundation and Fine-Tuned Chat Models](https://arxiv.org/abs/2307.09288) | Touvron 等 2023 | 每周收集比较数据，奖励模型与对话模型轮流更新 | 正文 |  |
+| [Claude’s Constitution](https://www.anthropic.com/constitution) | Anthropic | 一份公开的 AI 行为准则：少数硬规则，其余写明价值和理由 | 网页 |  |
+| [Model Spec](https://model-spec.openai.com/) | OpenAI | 一份按日期发布版本的模型行为规范 | 网页 |  |
+| [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the B…](https://arxiv.org/abs/2504.13837) | Yue 等 2025 | 强化学习多半只让模型更常给出它本来就会的正确答案 | 摘要 |  |
+| [LLM Critics Help Catch LLM Bugs](https://arxiv.org/abs/2407.00215) | McAleese 等 2024 | 让 AI 给回答挑错，帮助人发现标注时漏掉的问题 | 正文 |  |
+| [Collective alignment: public input on our Model Spec](https://openai.com/index/collective-alignment-aug-2025-updates/) | OpenAI 2025 | 请一千人评判具体回答，再据此修改规范 | 正文 |  |
+| [Diverging Preferences: When do Annotators Disagree and do Models Know?](https://arxiv.org/abs/2410.14632) | Zhang 等 2024 | 人的偏好为什么不一致：多数不是标错，而是问题没说清或各有所好 | 正文 |  |
+| [CoPE: A Small Language Model for Steerable and Scalable Content Labeling](https://arxiv.org/abs/2512.18027) | Chakrabarti 等 2025 | 同一份政策换一种写法再标一遍，用不一致来修改政策 | 正文 |  |
+| [Deliberative Alignment: Reasoning Enables Safer Language Models](https://arxiv.org/abs/2412.16339) | Guan 等 2024 | 把政策条文教给模型，让它先对照条文推理再回答 | 正文 |  |
+| [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073) | Bai 等 2022 | 用十几条写出来的原则，让 AI 代替人判断哪个回答更无害 | 正文 |  |
+| [Solving math word problems with process- and outcome-based feedback](https://arxiv.org/abs/2211.14275) | Uesato 等 2022 | 只看答案和检查过程：最后答案差不多，推理错误相差很大 | 正文 |  |
+| [Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2204.05862) | Bai 等 2022 | 把比较数据分成两半，用另一半训练的奖励模型发现过度优化 | 正文 |  |
+| [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548) | Sharma 等 2023 | 人和奖励模型有时更喜欢迎合自己的回答，而不是正确的回答 | 摘要 |  |
+| [Why Language Models Hallucinate](https://arxiv.org/abs/2509.04664) | Kalai 等 2025 | 只按对错计分会奖励猜测，建议写明答错扣几分 | 正文 |  |
+| [Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and…](https://arxiv.org/abs/2404.01413) | Gerstgrasser 等 2024 | 只用生成的数据会越训越差，和真实数据一起累积就不会 | 摘要 |  |
+| [Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models](https://arxiv.org/abs/2312.06585) | Singh 等 2023 | 让模型用自己做对的题再训练自己，收获递减，数据少时会过拟合 | 正文 |  |
+| [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948) | DeepSeek-AI 等 2025 | 推理题用规则核对答案当奖励，不用容易被钻空子的奖励模型 | 正文 |  |
+| [Technical Report: Research Preview of gpt-oss-safeguard](https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf) | OpenAI 2025 | 照着政策推理的内容分类模型，以及它不如专门分类器的地方 | 正文 |  |
 
 ## 推荐的书
 

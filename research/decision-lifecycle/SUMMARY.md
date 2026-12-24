@@ -33,6 +33,7 @@
 
 - [第 14 章　接成一个可以执行的流程](14-playbook.md)
 - [第 15 章　分级文献导读](15-reading-guide.md)
+- [第 16 章　和大模型训练的对照](16-llm-training.md)
 
 # 附录
 

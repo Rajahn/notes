@@ -1,6 +1,6 @@
 # 第 15 章　分级文献导读
 
-**这一章要做什么。** 前面各章引用了两百个左右的来源，不需要全读。这一章告诉你先读哪几篇、带着什么问题读，给出一份八周的学习安排，并说明怎样判断一篇论文的结论能不能用到自己的问题上。
+**这一章要做什么。** 这套文档引用了两百多个来源，不需要全读。这一章告诉你先读哪几篇、带着什么问题读，给出一份八周的学习安排，并说明怎样判断一篇论文的结论能不能用到自己的问题上。
 
 **读完这一章你会知道**
 
@@ -54,6 +54,7 @@
 | 11 怎样验收 | [赢家诅咒](https://arxiv.org/abs/2610.09239)；[工业抽样验收](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc22.htm) | [先学习后检验](https://arxiv.org/abs/2110.01052)；[随时有效的推断](https://arxiv.org/abs/2210.01948)；[只标变化的部分](https://arxiv.org/abs/1903.00278) | acceptance sampling; holdout reuse; sequential testing; risk control; external validation |
 | 12 原因怎样分清 | [DISDE](https://arxiv.org/abs/2303.02011)；[第一处错误为什么会误导](https://neurips.cc/virtual/2026/178229) | [先模拟修好再决定](https://arxiv.org/abs/1611.08309)；[切片发现](https://arxiv.org/abs/2203.14960)；[谱效应](https://pmc.ncbi.nlm.nih.gov/articles/PMC4916916/) | error analysis; distribution shift attribution; Kitagawa decomposition; slice discovery |
 | 13 上线后怎样监测 | [选择性标签](https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf)；[概念漂移综述](https://arxiv.org/abs/2004.05785) | [策略性行为](https://arxiv.org/abs/1506.06980)；[反馈循环](https://arxiv.org/abs/1706.09847)；[上线检查清单](https://research.google/pubs/the-ml-test-score-a-rubric-for-ml-production-readiness-and-technical-debt-reduction/) | concept drift; CUSUM; selective labels; verification bias; performative prediction |
+| 16 和大模型训练对照 | [基于规则的奖励](https://arxiv.org/abs/2411.01111)；[人的反馈训练有哪些问题](https://arxiv.org/abs/2307.15217)（先读第 3 节） | [用分歧检验规范](https://arxiv.org/abs/2510.07686)；[奖励过度优化](https://arxiv.org/abs/2210.10760)；[由弱到强的泛化](https://arxiv.org/abs/2312.09390)；[过程监督](https://arxiv.org/abs/2305.20050) | RLHF; rule-based rewards; reward over-optimization; weak-to-strong generalization; process supervision |
 
 **检索的窍门。** 同一件事在不同领域名字不同。先用中文说清楚，在[术语对照表](00-terms.md)里找到两三个英文名，分别搜索；找到一篇合适的综述以后，看它引用了谁、谁又引用了它，比继续换关键词更快。
 
@@ -72,7 +73,7 @@
 | 5 | 第 8、9 章 | 第 6、7 篇 | 给每批数据写明抽中概率和用途 |
 | 6 | 第 10、11 章 | 第 8、9 篇 | 写一张验收单 |
 | 7 | 第 12、13 章 | 第 10 篇 | 做一次上限分析；比较历史和首日两批 |
-| 8 | 第 14 章 | 重读觉得没有懂的一篇 | 完成头 3 组裁定，对照停止信号 |
+| 8 | 第 14、16 章 | 重读觉得没有懂的一篇 | 完成头 3 组裁定，对照停止信号 |
 
 **只想尽快推进项目的话**：先读第 14 章，按它做；遇到不明白的环节，再回到对应的章。
 

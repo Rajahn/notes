@@ -28,7 +28,7 @@
 | 上线后监测 | 概念漂移（concept drift）、统计过程控制（statistical process control）、选择性标签（selective labels） | 工业质量管理、机器学习、信贷与司法研究 | 随机抽查、控制图、累计和、影子运行 | [13.9 节](13-monitoring.md)报警后查的次序；第 13 章末 |
 | 接成一个流程 | 机器学习过程模型（machine learning process model）、数据治理（data governance） | 软件工程、数据管理、管理学 | CRISP-ML(Q)、人在回路中的学习、变更管理 | [14.5 节](14-playbook.md)一轮怎么走；14.6 节模板 |
 
-**整件事叫什么。** 没有一个现成的名字覆盖全部环节。最接近的四个说法是：**以数据为中心的人工智能**（data-centric AI）、**可扩展监督**（scalable oversight）、**临床决策规则的开发与验证**，以及**内容审核中的政策与模型对账**。第 1 章 1.7 节比较了它们各自管到哪里。
+**整件事叫什么。** 没有一个现成的名字覆盖全部环节。最接近的五个说法是：**以数据为中心的人工智能**（data-centric AI）、**可扩展监督**（scalable oversight）、**临床决策规则的开发与验证**、**内容审核中的政策与模型对账**，以及**大模型的后训练与对齐**（post-training, alignment）。第 1 章 1.7 节比较了几个领域各自管到哪里，第 16 章专门和最后一个对照。
 
 ---
 
@@ -230,6 +230,23 @@
 | 人和 AI 怎样分工 | 人在回路中的学习（human-in-the-loop learning） | 人裁定，AI 归纳和执行 | 14.3 |
 | 不只改做法，还检查标准 | 双环学习（double-loop learning） | 恒温器会问“为什么定在这个温度” | 14.1 |
 
+### 和大模型训练对照（第 16 章）
+
+| 平时怎么说 | 学术名称 | 一句话解释 | 在哪里讲 |
+|---|---|---|---|
+| 教模型按人的意图做事 | 对齐（alignment）；后训练（post-training） | 和我们的流程是同一类问题 | 16.1 |
+| 用“哪个更好”的比较来训练 | 偏好数据（preference data）、奖励模型（reward model）；基于人类反馈的强化学习（reinforcement learning from human feedback，RLHF） | 奖励模型代替人打分，是一种代理信号 | 16.1 |
+| 把原则写出来，让 AI 照着评 | 宪法式 AI（constitutional AI） | 标准从数据里移到条文里 | 16.5 |
+| 拆成是否题，再用规则合并 | 基于规则的奖励（rule-based rewards） | 和看、判分离几乎一样，前提是政策已定 | 16.5 |
+| 让模型先对照条文再回答 | 审慎对齐（deliberative alignment） | 只给相关的一节条文，判几次取最低分 | 16.5 |
+| 只看结论，还是检查每一步 | 结果监督（outcome supervision）、过程监督（process supervision） | 理由错了，结论也可能碰巧对 | 16.6 |
+| 和 AI 越来越一致，真实成绩却在下降 | 奖励过度优化（reward over-optimization）；奖励作弊（reward hacking） | 照着代理信号改得太久 | 16.3、16.7 |
+| 从强 AI 的答案里总结规则 | 知识蒸馏（knowledge distillation）、规则提炼（rule extraction） | 学生换成了规则程序 | 16.8 |
+| 学了新的，旧的变差 | 灾难性遗忘（catastrophic forgetting）、对齐代价（alignment tax） | 对应我们的负向翻转 | 16.3 |
+| 评测题混进了训练数据 | 基准污染（benchmark contamination） | 成绩虚高 | 16.3 |
+| 用自己做对的结果再训练自己 | 自训练（self-training） | 头一两轮有用，数据少时会过拟合 | 16.10 |
+| 只用 AI 生成的数据，越训越差 | 模型坍缩（model collapse） | 真实答案要保留并累积 | 16.10 |
+
 ---
 
 ## 三、同名不同义，检索时小心
@@ -251,6 +268,7 @@
 | active learning | 主动挑选要标注的数据 | 教育学里指学生主动参与的学习方式 |
 | ground truth、gold standard | 参照答案。它可能有错，本文因此不叫“真值” | 有的论文默认它没有错 |
 | label shift | 标签偏移：各类的占比变了 | 不是标签标错；标错叫标签噪声（label noise） |
+| alignment | 对齐：让系统按人的意图做事 | 机器翻译和知识图谱里，指把两边相同的词或实体对上 |
 
 还有几组**意思相近、必须分清**的概念：
 
